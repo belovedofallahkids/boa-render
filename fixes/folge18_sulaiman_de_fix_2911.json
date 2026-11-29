@@ -1,0 +1,47 @@
+{
+ "_note": "Sulaiman 18 – German fix package 29.11.2026 for WIOwVHgL_os. 'old' = exact TTS text in scripts/folge18_sulaiman.json (recorded after the H52 release; local transcript out/transcripts/folge18_sulaiman_ton.json matches); times from that transcript (±2 s). Bubenheim deu-frankbubenheima. Only changed segments. Needs owner approval before recording.",
+ "voice": "FEM3ZC2atorRe8Nrrq01",
+ "segments": {
+  "s1a": {
+   "time": "00:00",
+   "old": "[whispers] Noah… Ilyas… stellt euch vor, ihr könntet verstehen, was die Vögel singen. [curious] Was würden sie wohl sagen?",
+   "de": "[whispers] Noah… Ilyas… stellt euch vor, ihr könntet verstehen, was die Vögel singen. [curious] Was würden sie wohl sagen?",
+   "tts_text": "[whispers] Noah… Il-jas… stellt euch vor, ihr könntet verstehen, was die Vögel singen. [curious] Was würden sie wohl sagen?",
+   "why": "ASR doubt: unprompted ASR (YouTube captions) hears 'Elias' at the opening; the prompted local transcript writes 'Ilyas'. Listen; if 'Elias' is audible, re-generate this text with tts_text.",
+   "listen_first": true
+  },
+  "s4c": {
+   "time": "04:09",
+   "old": "[chuckles] Ja, der schnellste Briefträger der Welt! [warmly] Die Königin beriet sich mit ihren Leuten und schickte Sulaiman ein Geschenk. [softly] Aber Sulaiman sagte: Wollt ihr mich mit Reichtum unterstützen? Was Allah mir gegeben hat, ist besser als das, was Er euch gegeben hat. Vielmehr freut ihr euch über euer Geschenk. Und er schickte das Geschenk zurück. Er wollte keine Schätze, sondern dass sie sich Allah ergeben.",
+   "de": "[chuckles] Ja, ein ganz besonderer Briefträger! [warmly] Die Königin beriet sich mit ihren Leuten und schickte Sulaiman ein Geschenk. [softly] Aber Sulaiman sagte: Wollt ihr mich mit Reichtum unterstützen? Was Allah mir gegeben hat, ist besser als das, was Er euch gegeben hat. Vielmehr freut ihr euch über euer Geschenk. Und er schickte das Geschenk zurück. Er wollte keine Schätze, sondern dass sie sich Allah ergeben.",
+   "why": "'der schnellste Briefträger der Welt' = exaggerated claim stated as fact (not in 27:28-31). Only this sentence changes; 27:36 part unchanged.",
+   "listen_first": false
+  },
+  "s5c": {
+   "time": "05:51",
+   "old": "[curious] Sulaiman ließ ihren Thron verändern, um zu sehen, ob sie ihn erkennt. Als sie kam, wurde sie gefragt: Ist dein Thron so? Sie sagte: Es ist, als wäre er es. Und Sulaiman sagte: Wir hatten schon vorher Wissen erhalten und waren Allah ergeben. [softly] Bisher hatte sie anderes statt Allah angebetet. Dann kam sie in einen Palast. Der Boden war aus glattem, durchsichtigem Glas. Sie dachte, es wäre tiefes Wasser! [warmly] Sulaiman sagte: Das ist ein Palast mit einem glatten Boden aus Glas. Da sagte sie: Mein Herr, ich habe mir selbst Unrecht getan. Ich unterwerfe mich gemeinsam mit Sulaiman Allah, dem Herrn der Welten.",
+   "de": "[curious] Sulaiman ließ ihren Thron verändern, um zu sehen, ob sie ihn erkennt. Als sie kam, wurde sie gefragt: Ist dein Thron so? Sie sagte: Es ist, als wäre er es. Und Sulaiman sagte: Wir hatten schon vorher Wissen erhalten und waren Allah ergeben. [softly] Bisher hatte sie anderes statt Allah angebetet. Dann kam sie in einen Palast. Der Boden war ganz glatt und mit Glas ausgelegt. Sie dachte, es wäre tiefes Wasser! [warmly] Sulaiman sagte: Das ist ein Palast mit einem glatten Boden aus Glas. Da sagte sie: Mein Herr, ich habe mir selbst Unrecht getan. Ich unterwerfe mich gemeinsam mit Sulaiman Allah, dem Herrn der Welten.",
+   "why": "'durchsichtig' is added; 27:44 صرح ممرد من قوارير = Bubenheim 'Es ist ein mit Glas ausgelegter Prachtbau' (smooth, laid with glass). Only this sentence changes.",
+   "listen_first": false
+  },
+  "s7b": {
+   "time": "07:59",
+   "old": "[whispers] Und nächstes Mal erzähle ich euch von einem Propheten, der genauso heißt wie einer von euch… Prophet Ilyas. [pause] Und du, der du gerade zuschaust: Wenn dir die Geschichte gefallen hat, dann frag deine Eltern, ob sie unseren Kanal abonnieren. So verpasst du die nächste Geschichte nicht. [long pause] Schlaft gut, meine Lieben. Allah beschütze euch.",
+   "de": "[whispers] Und nächstes Mal erzähle ich euch von einem Propheten, der genauso heißt wie einer von euch… Prophet Ilyas. [pause] [warmly] Und ihr, liebe Väter und Mütter: Abonniert unseren Kanal und teilt diese Geschichten mit denen, die ihr liebt, damit wir gemeinsam die schöne Botschaft des Islam an unsere Kinder weitergeben. [long pause] Schlaft gut, meine Lieben. Allah beschütze euch.",
+   "tts_text": "[whispers] Und nächstes Mal erzähle ich euch von einem Propheten, der genauso heißt wie einer von euch… Prophet Il-jas. [pause] [warmly] Und ihr, liebe Väter und Mütter: Abonniert unseren Kanal und teilt diese Geschichten mit denen, die ihr liebt, damit wir gemeinsam die schöne Botschaft des Islam an unsere Kinder weitergeben. [long pause] Schlaft gut, meine Lieben. Allah beschütze euch.",
+   "why": "SERIOUS: Direct call to the watching child to subscribe ('Und du, der du gerade zuschaust … frag deine Eltern …') removed (YouTube Made-for-Kids / channel rule, owner order 29.11.); replaced by the fixed parents' version. Prophet's name spoken 'Elias' – even the prompted local transcript (out/transcripts/folge18_sulaiman_ton.json, 491 s) writes 'Elias' here while it writes 'Ilyas' at the opening; contradicts the child's name and 37:123/6:85 (Bubenheim 'Ilyas'). tts_text.",
+   "listen_first": false
+  },
+  "05:59": {
+   "time": "05:59",
+   "old": "Suleiman (05:59–07:39, YouTube captions)",
+   "de": "Sulaiman",
+   "why": "ASR doubt: only YouTube captions hear 'Suleiman'; the local transcript hears 'Sulaiman'. Listen; re-generate only if 'Suleiman' is audible.",
+   "listen_first": true
+  }
+ },
+ "needs_owner": [
+  "s3a (02:15) 'Ich werde ihn streng bestrafen oder ihm sogar das Leben nehmen …' – reviewer: a threat to kill a bird is not suitable for a bedtime story for 3–8 year olds. NOT changed: it is the Qur'an text (Bubenheim 27:21 'Ich werde ihn ganz gewiß strengstens strafen, oder ich werde ihn ganz gewiß hinrichten (lassen), es sei denn, er bringt mir fürwahr eine deutliche Ermächtigung'), and H55 forbids omission inside a quoted verse. Owner: keep, or tell the scene in Oma's words without quoting 27:21 (e.g. 'Sulaiman war streng: Der Wiedehopf musste einen klaren Grund bringen.')?",
+  "No Arabic mother text exists yet for ep. 18 (dub/folge18_sulaiman_ar.json missing); this package is checked against Bubenheim only."
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "_note": "Adam 01 – German fix package 29.11.2026. Only changed segments; all others stay as published (OXgZKt6u8Jo). 'old' = published audio as heard by faster-whisper medium (out/transcripts/folge01_adam_published.json); ASR spelling/punctuation kept, so a word in 'old' may be an ASR error. Keys and times per jobs/folge01_adam_v2_keyed.json. Arabic mother text dub/folge01_adam_ar.json (_meta: German v2: Elias→Ilyas, 'wunderten sich' removed, 7:23 complete). Bubenheim deu-frankbubenheima (fawazahmed0/quran-api), brackets removed, modern spelling (ß→ss). Needs owner approval before recording with Oma voice.",
+ "voice": "FEM3ZC2atorRe8Nrrq01",
+ "segments": {
+  "s03": {
+   "time": "00:28",
+   "old": "Vor sehr, sehr langer Zeit, bevor es überhaupt einen Menschen gab, sprach Allah zu den Engeln, Ich werde auf der Erde einen Nachfolger einsetzen.",
+   "de": "[softly] Vor sehr, sehr langer Zeit, bevor es überhaupt einen Menschen gab, sprach Allah zu den Engeln: Ich bin dabei, auf der Erde einen Statthalter einzusetzen.",
+   "why": "khalifa ≠ 'Nachfolger' (suggests Adam succeeded someone). Bubenheim 2:30: 'Ich bin dabei, auf der Erde einen Statthalter einzusetzen'. Arabic s03: إني سأجعل في الأرض خليفة.",
+   "listen_first": false
+  },
+  "s04": {
+   "time": "00:43",
+   "old": "Die Engel wunderten sich und fragten nach. Doch Allah sprach, Ich weiß, was Ihr nicht wisst.",
+   "de": "[softly] Da fragten die Engel Allah danach. Doch Allah sprach: Ich weiß, was ihr nicht wisst.",
+   "why": "'wunderten sich' = unstated feeling, already removed in the Arabic mother text (H55, _meta). Arabic s04: فسألت الملائكة الله عن ذلك. فقال الله: أنا أعلم ما لا تعلمون. Bubenheim 2:30 end: 'Ich weiß, was ihr nicht wisst'.",
+   "listen_first": false
+  },
+  "s10": {
+   "time": "01:59",
+   "old": "Dann befahl Allah den Engeln, Werft Euch vor Adam nieder. Das war eine Ehre für Adam, weil Allah es so befohlen hat. Wir Menschen werfen uns nur vor Allah nieder.",
+   "de": "[warmly] Dann befahl Allah den Engeln: Werft euch vor Adam nieder! Das war eine Ehre für Adam, weil Allah es so befohlen hatte. [softly] Wir Menschen werfen uns nur vor Allah nieder.",
+   "why": "Tense inside past narration ('befohlen hat' → 'befohlen hatte'). Command literal Bubenheim 2:34 'Werft euch vor Adam nieder!'. Arabic s10 unchanged in meaning. Re-recording also removes the throat-clearing artefact that YouTube captions marked at 1:59.",
+   "listen_first": false
+  },
+  "s18": {
+   "time": "04:20",
+   "old": "Und wisst Ihr, was sie dann taten? Sie sagten nicht, das war nicht meine Schuld. Nein, sie bereuten von ganzem Herzen und beteten, unser Herr, wir haben uns selbst Unrecht getan. Wenn Du uns nicht vergibst und dich nicht unser erbarmst, dann gehören wir zu den Verlierern.",
+   "de": "[softly] Und wisst ihr, was sie dann taten? Sie sagten nicht: Das war nicht meine Schuld. Nein, sie bereuten von ganzem Herzen. [warmly] Und Allah sagt über sie im Koran: Sie sagten: Unser Herr, wir haben uns selbst Unrecht zugefügt. Wenn Du uns nicht vergibst und Dich unser erbarmst, werden wir ganz gewiss zu den Verlorenen gehören.",
+   "why": "Verse 7:23 now complete and literal (Bubenheim: 'Sie sagten: Unser Herr, wir haben uns selbst Unrecht zugefügt. Wenn Du uns nicht vergibst und Dich unser erbarmst, werden wir ganz gewiß zu den Verlorenen gehören'); old 'dich nicht unser erbarmst' reversed the negation. Arabic s18 quotes 7:23 complete with وقال الله عنهما في القرآن. Covers the [räuspern] mark at 4:36.",
+   "listen_first": false
+  },
+  "s22": {
+   "time": "05:23",
+   "old": "Nur, Elias, sie schlafen schon.",
+   "de": "[whispers] Noah? Ilyas? Sie schlafen schon.",
+   "tts_text": "[whispers] Noah? Il-jas? Sie schlafen schon.",
+   "why": "Child's name spoken 'Elias' (and 'Noah' heard as 'Nur'); names.json: never 'Elias'. Arabic s22: نوح؟ إلياس؟ لقد ناما.",
+   "listen_first": false
+  },
+  "02:59": {
+   "time": "02:59",
+   "old": "Von diesem Tag an wurde er der Feind der Menschen. Wir nennen ihn auch Shaitan.",
+   "de": "Von diesem Tag an wurde er der Feind der Menschen. Wir nennen ihn auch Shaitan.",
+   "why": "Text correct (Arabic s13). YouTube captions mark [räuspern]/[schnauben] here: possible TTS breath artefact. Listen; if audible, cut or re-generate the same text.",
+   "listen_first": true
+  },
+  "05:39": {
+   "time": "05:39",
+   "old": "Hochmut ist schlimm, so wie bei Iblis. Aber wenn wir einen Fehler machen, sagen wir ehrlich, es tut mir leid und bitten Allah um Vergebung, denn Allah vergibt so gerne.",
+   "de": "Hochmut ist schlimm, so wie bei Iblis. Aber wenn wir einen Fehler machen, sagen wir ehrlich, es tut mir leid und bitten Allah um Vergebung, denn Allah vergibt so gerne.",
+   "why": "Text correct (Arabic s23). YouTube captions mark [räuspern] here: possible TTS artefact. Listen; if audible, cut or re-generate the same text.",
+   "listen_first": true
+  }
+ },
+ "needs_owner": [
+  "s11 (02:22) 'Und alle Engel warfen sich nieder. Alle. Bis auf einen. Iblis.' – reviewer: sounds as if Iblis were an angel, then s12 says he was not. NOT changed: the approved Arabic s11 has the same exception (فسجد الملائكة كلهم… إلا واحدًا: إبليس), like the Qur'an itself (2:34 فسجدوا إلا إبليس; 18:50 كان من الجن). Proposal if wanted (Arabic + German together): 'Alle Engel warfen sich nieder. Nur Iblis nicht – denn Iblis war kein Engel, er war ein Dschinn.'",
+  "s19 (04:48) 'Und Allah, der Allvergebende, der Barmherzige, nahm ihre Reue an' – reviewer: 2:37 ends with at-Tawwab ar-Rahim (Bubenheim: 'der Reue-Annehmende und Barmherzige'). NOT changed: approved Arabic s19 says الغفور الرحيم, not presented as a verse, and both are true names of Allah. Proposal (Arabic + German together): 'Und Allah, der die Reue annimmt, der Barmherzige, nahm ihre Reue an und vergab ihnen.'"
+ ]
+}

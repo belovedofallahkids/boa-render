@@ -1,0 +1,46 @@
+{
+ "_note": "Ishaq 09 – German fix package 29.11.2026 for WPsbvEsJ4S8 (meta/folge09_ishaq.json lists Tuhv7nrBSo8 – the reviewer checked WPsbvEsJ4S8). No full written German text of the published audio exists in the repo (dub/align/folge09_ishaq_de_keys.json has only the first words of each key; the Notion 'Full Script' was not opened). 'old' = the published passage as quoted from the YouTube auto-captions in the review (scratchpad textreview_7-12.md), so spelling may be ASR. Keys and times per jobs/folge09_ishaq_v3_keyed.json; 'de' follows the approved Arabic mother text dub/folge09_ishaq_ar.json (v2 06.11.2026) for that key. Where 'old' is marked 'key …', replace the whole key; otherwise replace only the quoted sentence(s). Bubenheim deu-frankbubenheima. Needs owner approval before recording.",
+ "voice": "FEM3ZC2atorRe8Nrrq01",
+ "segments": {
+  "s1a": {
+   "time": "00:00",
+   "old": "Noah, Elias, habt ihr schon mal … ein Baby …, mit dem niemand mehr gerechnet hatte. (key s1a, 00:00–00:26)",
+   "de": "[whispers] Noah… Ilyas… habt ihr schon einmal eine wunderbare Nachricht bekommen, die ihr kaum glauben konntet? [curious] Heute erzähle ich euch von so einer Nachricht. Besondere Gäste brachten sie, und es war eine frohe Botschaft von einem Kind.",
+   "tts_text": "[whispers] Noah… Il-jas… habt ihr schon einmal eine wunderbare Nachricht bekommen, die ihr kaum glauben konntet? [curious] Heute erzähle ich euch von so einer Nachricht. Besondere Gäste brachten sie, und es war eine frohe Botschaft von einem Kind.",
+   "why": "'mit dem niemand mehr gerechnet hatte' = unstated feeling (the episode itself says at 01:26 'was wir nicht wissen, erfinden wir nicht'); removed in Arabic (_meta v2 'removed «a child nobody waited for anymore»'). Arabic s1a. Name heard 'Elias' (ASR) – tts_text. Replace the whole key s1a.",
+   "listen_first": false
+  },
+  "s2a": {
+   "time": "00:47",
+   "old": "…wohnten in einem gesegneten Land mit grünen Hügeln und Olivenbäumen. (key s2a, 00:47–01:16)",
+   "de": "[warmly] Allah rettete Ibrahim in das gesegnete Land, und seine Frau Sara war bei ihm. Ibrahim hatte einen Sohn, Ismail, weit weg im Tal von Makka. [softly] Aber Sara hatte kein Kind bekommen, und die beiden waren schon sehr alt geworden.",
+   "why": "'grüne Hügel und Olivenbäume' = invented description; source: 21:71 'Und Wir erretteten ihn und Lut in das Land, das Wir für (all) die Weltenbewohner gesegnet haben'. Arabic s2a (_meta v2 'blessed land per al-Anbiya 21:71; Sara with him'). Replace the whole key s2a.",
+   "listen_first": false
+  },
+  "s4c": {
+   "time": "03:29",
+   "old": "Darauf haben die Engel geantwortet: Wunderst du dich über den Befehl Allahs? … ihr Leute des Hauses. Wenn Allah etwas will, dann geschieht es. Für Allah ist nichts zu schwer.",
+   "de": "[warmly] Die Engel sagten: Wunderst du dich über den Befehl Allahs? Die Barmherzigkeit Allahs und Seine Segnungen seien auf euch, Angehörige des Hauses! Er ist lobenswürdig und ruhmvoll. [pause] [softly] Wenn Allah etwas will, dann geschieht es. Für Allah ist nichts zu schwer.",
+   "why": "Verse 11:73 ended without 'Er ist lobenswürdig und ruhmvoll' and Oma's two sentences ran on as if the angels said them. Bubenheim 11:73 literal ('Er ist Lobenswürdig und Ruhmvoll'), then a pause and Oma's words, as in Arabic s4c (_meta v2 '11:73 incl. «إنه حميد مجيد»').",
+   "listen_first": false
+  },
+  "s7b": {
+   "time": "07:41",
+   "old": "Und du? Der du gerade zuschaust … Dann fragt deine Eltern … ob sie unseren Kanal abonnieren.",
+   "de": "[warmly] Und ihr, liebe Väter und Mütter: Abonniert unseren Kanal und teilt diese Geschichten mit denen, die ihr liebt, damit wir gemeinsam die schöne Botschaft des Islam an unsere Kinder weitergeben.",
+   "why": "SERIOUS: Direct call to the watching child to subscribe ('Und du, der du gerade zuschaust … frag deine Eltern …') removed (YouTube Made-for-Kids / channel rule, owner order 29.11.); replaced by the fixed parents' version. (ASR also heard 'fragt' with 'deine'.) The rest of s7b ('Und nächstes Mal … Yaqub …', 'Schlaft gut …') stays.",
+   "listen_first": false
+  },
+  "06:18": {
+   "time": "06:18",
+   "old": "Mohammed (06:18 / 06:51)",
+   "de": "Muhammad",
+   "why": "ASR doubt only (YouTube captions). Listen to s6c and s6e; re-generate only if 'Mohammed' is audible.",
+   "listen_first": true
+  }
+ },
+ "needs_owner": [
+  "Arabic s7b of the mother text still contains the call to the child to subscribe; the dubbed tracks need the same parents' version.",
+  "Arabic v2 (06.11.) also quotes 11:69, 11:70, 11:72, 51:27, 15:54-56, 38:45, 21:73, 37:112 complete; whether the published German already has these complete cannot be checked without the full German text. Only the reviewed errors are fixed here."
+ ]
+}

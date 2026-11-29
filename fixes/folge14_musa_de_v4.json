@@ -1,0 +1,892 @@
+{
+ "_note": "Musa 14 – German narration v4-SHORT (29.11.2026), owner decisions 29.11 (length ≈10 min = ≤ ~960 words at Oma's 96 wpm; 28:9 in Oma words; Aschura 10th Muharram; box scene as v4; 26:63 in Oma words; Arabic v3 1:1). Long version kept as fixes/folge14_musa_de_v4_long.json. Literal Bubenheim only for mercy/rescue/dua/Allah's-speech verses that remain: 28:7, 28:16, 20:11-12, 20:14, 20:25-30, 20:36, 26:62, 26:65 (+ 4:164 clause as Oma sentence). Everything else in Oma's words. Arabic counterpart (same ids, same verses): dub/folge14_musa_ar_v3_draft.json. DRAFT – owner approval before recording. Not committed.",
+ "voice_oma": "FEM3ZC2atorRe8Nrrq01",
+ "segments": [
+  {
+   "id": "open",
+   "speaker": "oma",
+   "de": "[warmly] Bismillah. As-salamu alaikum, meine Lieben.",
+   "tts_text": "[warmly] Bismillah. Assalamu alaikum, meine Lieben.",
+   "src": "Oma words = Arabic mother text 'open'",
+   "image_need": "Oma's cosy room at night: an open storybook on the blanket, warm lamp light."
+  },
+  {
+   "id": "s1a",
+   "speaker": "oma",
+   "de": "[whispers] Noah… Ilyas… erinnert ihr euch? Ich habe euch eine Geschichte versprochen: von einem Baby in einer Kiste auf einem Fluss. [curious] Wer legt denn ein Baby in einen Fluss?",
+   "tts_text": "[whispers] Noah… Il-jas… erinnert ihr euch? Ich habe euch eine Geschichte versprochen: von einem Baby in einer Kiste auf einem Fluss. [curious] Wer legt denn ein Baby in einen Fluss?",
+   "src": "Oma words (interaction); episode 13 s7b only promised this story",
+   "image_need": "Noah and Ilyas in bed listening; a small wooden chest on a wide river drawn in the open storybook."
+  },
+  {
+   "id": "s1b",
+   "speaker": "ilyas",
+   "de": "[childlike voice] [surprised] Ja, wer macht denn so was? Das ist doch gefährlich!",
+   "src": "Child interaction (H55)",
+   "image_need": "Ilyas (blue pyjamas) sitting up in bed, surprised."
+  },
+  {
+   "id": "s1c",
+   "speaker": "oma",
+   "de": "[softly] Heute erzähle ich euch von Prophet Musa, Friede sei mit ihm.",
+   "src": "Oma words",
+   "image_need": "The two boys snuggled under the blanket, Oma's storybook open."
+  },
+  {
+   "id": "s2a",
+   "speaker": "oma",
+   "de": "[warmly] Prophet Yaqub, Friede sei mit ihm, hieß auch Israil. Darum heißen seine Nachkommen die Kinder Israils. [serious] In Ägypten unterdrückte Pharao die Kinder Israils und wollte nicht, dass ihre kleinen Jungen groß werden. [softly] Da bekam eine Mutter von ihnen ein Baby: Musa.",
+   "tts_text": "[warmly] Prophet Ja-quub, Friede sei mit ihm, hieß auch Is-ra-iil. Darum heißen seine Nachkommen die Kinder Is-ra-iils. [serious] In Ägypten unterdrückte Pharao die Kinder Is-ra-iils und wollte nicht, dass ihre kleinen Jungen groß werden. [softly] Da bekam eine Mutter von ihnen ein Baby: Musa.",
+   "src": "Oma words based on 3:93, 19:58 (Israil = Yaqub) and 28:4 (owner wording, no violent verse)",
+   "image_need": "Ancient Egyptian palace by the Nile under a grey sky, seen from far away; no people."
+  },
+  {
+   "id": "s2b",
+   "speaker": "oma",
+   "de": "[warmly] Allah gab der Mutter Musas ein: Stille ihn. Und wenn du um ihn fürchtest, dann setze ihn in das Wasser und fürchte dich nicht und sei nicht traurig. Wir werden ihn dir zurückbringen und ihn zu einem der Gesandten machen. [softly] Da legte die Mutter ihr Baby in eine Kiste und setzte sie auf den Fluss.",
+   "src": "28:7 (literal; rescue/mercy); Oma words based on 20:39 (box on the river)",
+   "image_need": "A small closed wooden chest gently floating on the calm Nile among reeds at dawn; no people."
+  },
+  {
+   "id": "s2c",
+   "speaker": "noah",
+   "de": "[childlike voice] [nervous] Und wohin ist die Kiste geschwommen?",
+   "src": "Child interaction (H55)",
+   "image_need": "Noah (green pyjamas) hugging his pillow, curious."
+  },
+  {
+   "id": "s2d",
+   "speaker": "oma",
+   "de": "[excited] Das Wasser trug die Kiste ans Ufer, und Pharaos Familie nahm das Baby auf! [warmly] Pharaos Frau sagte: Tut ihm nichts! Vielleicht wird er uns eine Freude sein.",
+   "src": "Oma words based on 20:39, 28:8 and 28:9 (owner decision 2: not marked as a verse)",
+   "image_need": "The chest resting safely on the river bank before a palace garden, a soft blanket inside; no people."
+  },
+  {
+   "id": "s2e",
+   "speaker": "oma",
+   "de": "[warmly] Musas Schwester folgte der Kiste heimlich. Das Baby wollte bei keiner Frau trinken, so hatte Allah es bestimmt. Da zeigte die Schwester ihnen eine Familie für ihn: seine eigene Mutter! [softly] So war die Mutter nicht mehr traurig. Allahs Versprechen ist wahr.",
+   "src": "Oma words based on 28:11-13",
+   "image_need": "A simple warm home at sunset: a cradle with a soft blanket and a lit oil lamp; no people."
+  },
+  {
+   "id": "s2f",
+   "speaker": "ilyas",
+   "de": "[childlike voice] [excited] Wow! Allah hat ihn zu seiner Mama zurückgebracht!",
+   "src": "Child interaction (H55)",
+   "image_need": "Ilyas smiling happily in bed."
+  },
+  {
+   "id": "s3a",
+   "speaker": "oma",
+   "de": "[softly] Musa wuchs im Palast auf. [serious] Eines Tages wollte er einem Mann helfen und stieß einen anderen Mann weg. Da starb der Mann, obwohl Musa das nicht wollte. [sad] Musa tat das sehr leid, und er sagte: Mein Herr, ich habe mir selbst Unrecht zugefügt; so vergib mir. Da vergab Er ihm, denn Er ist ja der Allvergebende und Barmherzige. [softly] Das heißt: Ich habe einen Fehler gemacht.",
+   "src": "26:18; Oma words based on 28:14-15 (owner's gentle wording, rule 2); 28:16 literal (dua, forgiveness)",
+   "image_need": "Quiet empty street of an ancient town at dusk, one small lamp glowing in a window under the stars; no people, no fight."
+  },
+  {
+   "id": "s3a_2",
+   "speaker": "oma",
+   "de": "[serious] Bald wollten die Anführer Musa etwas Böses antun. Ein Mann warnte ihn. [softly] So verließ Musa voller Angst Ägypten und ging nach Madyan.",
+   "src": "Oma words based on 28:20-22 (why Musa left Egypt, rule 3)",
+   "image_need": "A lonely desert road leading from the town to far mountains at sunrise; no people, no footprints."
+  },
+  {
+   "id": "s3b",
+   "speaker": "oma",
+   "de": "[warmly] In Madyan warteten zwei Frauen mit ihren Schafen an einem Brunnen, bis die Hirten fertig waren, denn ihr Vater war sehr alt. [softly] Musa gab ihren Tieren Wasser und bat Allah im Schatten um Gutes.",
+   "src": "Oma words based on 28:23-24 (the two women and their very old father, rule 3)",
+   "image_need": "A stone well in Madyan: many sheep at the trough, a small flock waiting apart, a shady tree; no people."
+  },
+  {
+   "id": "s3c",
+   "speaker": "noah",
+   "de": "[childlike voice] [curious] Und? Hat Allah ihm etwas Gutes geschickt?",
+   "src": "Child interaction (H55)",
+   "image_need": "Noah leaning forward, curious."
+  },
+  {
+   "id": "s3d",
+   "speaker": "oma",
+   "de": "[chuckles] Und wie! [warmly] Bald kam eine der beiden ganz schüchtern und sagte: Mein Vater ruft dich, er will dich belohnen. Ihr Vater sagte: Fürchte dich nicht; du bist dem ungerechten Volk entkommen. [softly] Musa heiratete eine seiner Töchter und sollte acht Jahre bei ihm arbeiten; zehn durfte er freiwillig daraus machen.",
+   "src": "Oma words based on 28:25 (came shyly; father's words) and 28:27 (8 years = condition, 10 = Musa's free choice)",
+   "image_need": "Path from the well to a simple tent home in Madyan with warm light inside, a flock of sheep nearby; no people."
+  },
+  {
+   "id": "s4a",
+   "speaker": "oma",
+   "de": "[curious] Nach diesen Jahren zog Musa mit seiner Familie fort. An der Seite des Berges sah er ein Feuer und sagte: Bleibt hier! Vielleicht bringe ich euch etwas Feuer zum Wärmen.",
+   "src": "Oma words based on 28:29 and 20:10 (completed the term, left with his family, rule 3)",
+   "image_need": "Night desert with a small travel tent, a fire glowing far away on the side of a mountain; no people."
+  },
+  {
+   "id": "k_s4a",
+   "speaker": "noah",
+   "de": "[childlike voice] [curious] Ein Feuer? Und was ist dann passiert?",
+   "src": "Child interaction (H55); creed wording (rule 4)",
+   "image_need": "Noah with wide curious eyes (record with the child voice, not the Oma voice)."
+  },
+  {
+   "id": "s4a_2",
+   "speaker": "oma",
+   "de": "[dramatically] Als er dort hinkam, wurde ihm zugerufen: O Musa! Gewiss, Ich bin dein Herr, so ziehe deine Schuhe aus. Du befindest dich im geheiligten Tal Tuwa. [softly] Und Allah sagte: Gewiss, Ich bin Allah. Es gibt keinen Gott außer Mir. So diene Mir und verrichte das Gebet zu Meinem Gedenken.",
+   "src": "20:11-12 and 20:14 literal (Allah's speech to Musa)",
+   "image_need": "A quiet valley at night under stars, a pair of simple sandals on the ground, the fire far on the mountainside; NO light beam or figure that could look like a depiction of Allah."
+  },
+  {
+   "id": "s4b",
+   "speaker": "ilyas",
+   "de": "[childlike voice] [whispers] Allah hat mit ihm gesprochen?",
+   "src": "Child interaction (H55)",
+   "image_need": "Ilyas whispering in amazement."
+  },
+  {
+   "id": "s4c",
+   "speaker": "oma",
+   "de": "[warmly] Ja, mein Schatz. Zu Musa hat Allah unmittelbar gesprochen, das heißt: direkt. Darum nennt man ihn Kalimullah.",
+   "src": "Oma words with the Bubenheim wording of 4:164 (last clause), as in the Arabic",
+   "image_need": "An open Qur'an with soft lamp light on Oma's blanket; Ilyas listening."
+  },
+  {
+   "id": "s4d",
+   "speaker": "oma",
+   "de": "[softly] Dann schickte Allah Musa zu Pharao. [warmly] Und Musa betete: Mein Herr, weite mir meine Brust und mache mir meine Angelegenheit leicht. Und löse den Knoten in meiner Zunge, so dass sie meine Worte verstehen. Und bestelle mir von meinen Angehörigen einen, der die Last mitträgt: Harun, meinen Bruder.",
+   "src": "Oma words based on 20:24; 20:25-30 literal (dua; same wording as episode 15)",
+   "image_need": "Night sky over the desert with a crescent moon; no people."
+  },
+  {
+   "id": "s4d_2",
+   "speaker": "oma",
+   "de": "[warmly] Und Allah sagte: Deine Bitte ist dir ja gewährt, o Musa.",
+   "src": "20:36 literal",
+   "image_need": "Sunrise over the desert, warm golden sky; no people."
+  },
+  {
+   "id": "s5a",
+   "speaker": "oma",
+   "de": "[warmly] Allah machte Harun, Friede sei mit ihm, auch zu einem Propheten und schickte beide zu Pharao. Sie sollten freundlich mit ihm reden, vielleicht denkt er nach oder bekommt Ehrfurcht vor Allah.",
+   "src": "Oma words based on 19:53, 20:42-44",
+   "image_need": "Two staffs standing side by side on a path towards the distant palace; no people."
+  },
+  {
+   "id": "s5a_2",
+   "speaker": "oma",
+   "de": "[serious] Musa zeigte Pharao Allahs Zeichen: Sein Stock wurde zur Schlange, und seine Hand kam weiß heraus, ohne Krankheit. Doch Pharao glaubte nicht. Er nannte es Zauberei und holte die besten Zauberer.",
+   "src": "Oma words based on 20:17-22, 20:47, 20:56-57, 7:107-109, 26:34-37 (two signs; first to Pharao, then the sorcerers – rule 3)",
+   "image_need": "Pharao's grand empty throne hall; a staff on the floor turning into a gentle serpent of soft light and a pure white glow beside it; no people, no hand."
+  },
+  {
+   "id": "s5b",
+   "speaker": "oma",
+   "de": "[dramatically] Die Zauberer fragten: Wirfst du zuerst, oder wir? Musa sagte: Werft ihr! Durch Zauberei sah es aus, als ob ihre Stricke und Stöcke sich bewegten. [excited] Da gab Allah Musa ein, seinen Stock zu werfen, und er verschlang alles, was sie vorgetäuscht hatten!",
+   "src": "Oma words based on 20:65-66 and 7:117 (rule 3: who throws first; Allah inspired Musa)",
+   "image_need": "A palace courtyard: ropes and sticks on the ground with wavy lines, then only Musa's staff glowing; no people."
+  },
+  {
+   "id": "s5c",
+   "speaker": "noah",
+   "de": "[childlike voice] [excited] Ha! Gegen Allahs Zeichen hilft kein Zaubertrick!",
+   "src": "Child interaction (H55)",
+   "image_need": "Noah cheering in bed."
+  },
+  {
+   "id": "s5d",
+   "speaker": "oma",
+   "de": "[warmly] Genau! Da legten die Zauberer ihre Stirn auf den Boden und sagten: Wir glauben an den Herrn von Harun und Musa. [softly] Pharao drohte ihnen, aber sie blieben standhaft.",
+   "src": "Oma words based on 20:70-72 (threat not detailed, rule 2)",
+   "image_need": "The empty courtyard at sunrise with prayer rugs laid in a row; no people."
+  },
+  {
+   "id": "s6a",
+   "speaker": "oma",
+   "de": "[whispers] Dann zog Musa auf Allahs Befehl nachts mit den Kindern Israils fort. [nervous] Pharao und sein Heer kamen hinterher. Vor ihnen lag das Meer. Musas Leute riefen: Gleich holen sie uns ein!",
+   "tts_text": "[whispers] Dann zog Musa auf Allahs Befehl nachts mit den Kindern Is-ra-iils fort. [nervous] Pharao und sein Heer kamen hinterher. Vor ihnen lag das Meer. Musas Leute riefen: Gleich holen sie uns ein!",
+   "src": "Oma words based on 20:77, 26:52, 26:60-61",
+   "image_need": "The sea shore at sunrise, dust clouds far behind on the horizon; no people, no soldiers."
+  },
+  {
+   "id": "s6b",
+   "speaker": "ilyas",
+   "de": "[childlike voice] [nervous] Oh nein! Und was hat Musa gemacht?",
+   "src": "Child interaction (H55)",
+   "image_need": "Ilyas holding his blanket, a little worried."
+  },
+  {
+   "id": "s6c",
+   "speaker": "oma",
+   "de": "[warmly] Aber Musa sagte: Keineswegs! Denn mit mir ist mein Herr; Er wird mich leiten. [dramatically] Auf Allahs Befehl schlug Musa mit dem Stock auf das Meer. Da teilte sich das Meer, und jede Seite war wie ein riesiger Berg, mit einem trockenen Weg dazwischen.",
+   "src": "26:62 literal (trust in Allah); Oma words based on 26:63 (owner decision 5) and 20:77",
+   "image_need": "The sea split into two huge walls of water like mountains, a dry sandy path in the middle; no people."
+  },
+  {
+   "id": "s6d",
+   "speaker": "oma",
+   "de": "[softly] Musa und die Kinder Israils gingen sicher hindurch. Als Pharao mit seinem Heer folgte, schloss sich das Meer, und Pharao und sein Heer konnten Musa nicht mehr erreichen. [warmly] Allah sagt: Und Wir retteten Musa und diejenigen, die mit ihm waren, allesamt.",
+   "tts_text": "[softly] Musa und die Kinder Is-ra-iils gingen sicher hindurch. Als Pharao mit seinem Heer folgte, schloss sich das Meer, und Pharao und sein Heer konnten Musa nicht mehr erreichen. [warmly] Allah sagt: Und Wir retteten Musa und diejenigen, die mit ihm waren, allesamt.",
+   "src": "Oma words (owner wording, rule 2, no description of dying); 26:65 literal (rescue)",
+   "image_need": "Calm sea in the morning, the water closed and peaceful, packed tents on a dry far shore; no people, nothing drowning."
+  },
+  {
+   "id": "s6e",
+   "speaker": "noah",
+   "de": "[childlike voice] [excited] Das Meer hat sich geteilt! Was für ein Wunder!",
+   "src": "Child interaction (H55)",
+   "image_need": "Noah amazed with open arms."
+  },
+  {
+   "id": "s6f",
+   "speaker": "oma",
+   "de": "[warmly] Aschura ist der zehnte Tag im Monat Muharram. An diesem Tag hat Allah die Kinder Israils vor ihrem Feind gerettet. [softly] Unser Prophet Muhammad, Allah segne ihn und schenke ihm Frieden, fastete an diesem Tag und befahl, an ihm zu fasten. Heute ist es ein freiwilliges Fasten.",
+   "tts_text": "[warmly] Aschura ist der zehnte Tag im Monat Muharram. An diesem Tag hat Allah die Kinder Is-ra-iils vor ihrem Feind gerettet. [softly] Unser Prophet Muhammad, Allah segne ihn und schenke ihm Frieden, fastete an diesem Tag und befahl, an ihm zu fasten. Heute ist es ein freiwilliges Fasten.",
+   "src": "Tirmidhi 755 (يوم العاشر); Sahih al-Bukhari 2004 (هذا يوم نجّى الله بني إسرائيل من عدوهم … فصامه وأمر بصيامه); Sahih al-Bukhari 2002 (after Ramadan: فمن شاء صامه ومن شاء تركه)",
+   "image_need": "Madina at dawn: date palms, simple mud-brick houses, a low table with dates and water; no people."
+  },
+  {
+   "id": "s7a",
+   "speaker": "oma",
+   "de": "[whispers] Oh… sie schlafen schon. [softly] [slowly] Und ihr, die ihr zuhört: Wenn ihr Angst habt, dann sagt wie Musa: Mit mir ist mein Herr. Und wenn etwas schwer ist, dann betet: Mein Herr, weite mir meine Brust und mache mir meine Angelegenheit leicht.",
+   "src": "Oma words (lesson to the viewers, rule 6); recalls 26:62 and 20:25-26 (same wording as s6c/s4d)",
+   "image_need": "Noah and Ilyas asleep in their beds, night light."
+  },
+  {
+   "id": "s7b",
+   "speaker": "oma",
+   "de": "[whispers] Und nächstes Mal erzähle ich euch von Harun, Friede sei mit ihm… Musas Bruder.",
+   "src": "Oma words (teaser episode 15) based on 28:34",
+   "image_need": "Oma at the window at night, the moon outside."
+  },
+  {
+   "id": "close",
+   "speaker": "oma",
+   "de": "[warmly] Und ihr, liebe Väter und Mütter: Abonniert unseren Kanal und teilt diese Geschichten mit denen, die ihr liebt, damit wir gemeinsam die schöne Botschaft des Islam an unsere Kinder weitergeben.",
+   "src": "Fixed channel sentence (owner 29.11.2026)",
+   "image_need": "Closed storybook with the channel logo on the cover, warm lamp."
+  },
+  {
+   "id": "final",
+   "speaker": "oma",
+   "de": "[long pause] [softly] Schlaft gut, meine Lieben. Allah beschütze euch.",
+   "src": "Fixed channel sentence (owner 29.11.2026)",
+   "image_need": "Window with the night sky and stars; the lamp goes dim."
+  }
+ ],
+ "arabic_changes_needed": [
+  {
+   "file": "dub/folge14_musa_ar_v3_draft.json",
+   "note": "Complete corrected Arabic mother text v3 written 1:1 to this German version (replaces the 15-point list of v4-long). Owner approval, then Mona re-recording."
+  }
+ ],
+ "verification": [
+  {
+   "check": "verse_de",
+   "segment": "s2b",
+   "ref": "28:7",
+   "quote": "Stille ihn. Und wenn du um ihn fürchtest, dann setze ihn in das Wasser und fürchte dich nicht und sei nicht traurig. Wir werden ihn dir zurückbringen und ihn zu einem der Gesandten machen",
+   "match_deu-frankbubenheima": true,
+   "match_deu-asfbubenheimand": true,
+   "result": "PASS – complete verse, literal; speech frame ('gaben mutter musas ein') given as Oma's frame"
+  },
+  {
+   "check": "verse_de",
+   "segment": "s3a",
+   "ref": "28:16",
+   "quote": "Mein Herr, ich habe mir selbst Unrecht zugefügt; so vergib mir. Da vergab Er ihm, denn Er ist ja der Allvergebende und Barmherzige",
+   "match_deu-frankbubenheima": true,
+   "match_deu-asfbubenheimand": true,
+   "result": "PASS – complete verse, literal; speech frame ('sagte') given as Oma's frame"
+  },
+  {
+   "check": "verse_de",
+   "segment": "s4a_2",
+   "ref": "20:11",
+   "quote": "Als er dort hinkam, wurde ihm zugerufen: O Musa",
+   "match_deu-frankbubenheima": true,
+   "match_deu-asfbubenheimand": true,
+   "result": "PASS – complete verse, literal"
+  },
+  {
+   "check": "verse_de",
+   "segment": "s4a_2",
+   "ref": "20:12",
+   "quote": "Gewiss, Ich bin dein Herr, so ziehe deine Schuhe aus. Du befindest dich im geheiligten Tal Tuwa",
+   "match_deu-frankbubenheima": true,
+   "match_deu-asfbubenheimand": true,
+   "result": "PASS – complete verse, literal"
+  },
+  {
+   "check": "verse_de",
+   "segment": "s4a_2",
+   "ref": "20:14",
+   "quote": "Gewiss, Ich bin Allah. Es gibt keinen Gott außer Mir. So diene Mir und verrichte das Gebet zu Meinem Gedenken",
+   "match_deu-frankbubenheima": true,
+   "match_deu-asfbubenheimand": true,
+   "result": "PASS – complete verse, literal"
+  },
+  {
+   "check": "verse_de",
+   "segment": "s4c",
+   "ref": "4:164",
+   "quote": "Zu Musa hat Allah unmittelbar gesprochen",
+   "match_deu-frankbubenheima": true,
+   "match_deu-asfbubenheimand": true,
+   "result": "PASS – literal last clause, used as Oma sentence (Arabic also in Oma words)"
+  },
+  {
+   "check": "verse_de",
+   "segment": "s4d",
+   "ref": "20:25",
+   "quote": "Mein Herr, weite mir meine Brust",
+   "match_deu-frankbubenheima": true,
+   "match_deu-asfbubenheimand": true,
+   "result": "PASS – complete verse, literal; speech frame ('er sagte') given as Oma's frame"
+  },
+  {
+   "check": "verse_de",
+   "segment": "s4d",
+   "ref": "20:26",
+   "quote": "und mache mir meine Angelegenheit leicht",
+   "match_deu-frankbubenheima": true,
+   "match_deu-asfbubenheimand": true,
+   "result": "PASS – complete verse, literal"
+  },
+  {
+   "check": "verse_de",
+   "segment": "s4d",
+   "ref": "20:27",
+   "quote": "Und löse den Knoten in meiner Zunge",
+   "match_deu-frankbubenheima": true,
+   "match_deu-asfbubenheimand": true,
+   "result": "PASS – complete verse, literal"
+  },
+  {
+   "check": "verse_de",
+   "segment": "s4d",
+   "ref": "20:28",
+   "quote": "so dass sie meine Worte verstehen",
+   "match_deu-frankbubenheima": true,
+   "match_deu-asfbubenheimand": true,
+   "result": "PASS – complete verse, literal"
+  },
+  {
+   "check": "verse_de",
+   "segment": "s4d",
+   "ref": "20:29",
+   "quote": "Und bestelle mir von meinen Angehörigen einen, der die Last mitträgt",
+   "match_deu-frankbubenheima": true,
+   "match_deu-asfbubenheimand": true,
+   "result": "PASS – complete verse, literal"
+  },
+  {
+   "check": "verse_de",
+   "segment": "s4d",
+   "ref": "20:30",
+   "quote": "Harun, meinen Bruder",
+   "match_deu-frankbubenheima": true,
+   "match_deu-asfbubenheimand": true,
+   "result": "PASS – complete verse, literal"
+  },
+  {
+   "check": "verse_de",
+   "segment": "s4d_2",
+   "ref": "20:36",
+   "quote": "Deine Bitte ist dir ja gewährt, o Musa",
+   "match_deu-frankbubenheima": true,
+   "match_deu-asfbubenheimand": true,
+   "result": "PASS – complete verse, literal; speech frame ('er sagte') given as Oma's frame"
+  },
+  {
+   "check": "verse_de",
+   "segment": "s6c",
+   "ref": "26:62",
+   "quote": "Keineswegs! Denn mit mir ist mein Herr; Er wird mich leiten",
+   "match_deu-frankbubenheima": true,
+   "match_deu-asfbubenheimand": true,
+   "result": "PASS – complete verse, literal; speech frame ('sagte') given as Oma's frame"
+  },
+  {
+   "check": "verse_de",
+   "segment": "s6d",
+   "ref": "26:65",
+   "quote": "Und Wir retteten Musa und diejenigen, die mit ihm waren, allesamt",
+   "match_deu-frankbubenheima": true,
+   "match_deu-asfbubenheimand": true,
+   "result": "PASS – complete verse, literal"
+  },
+  {
+   "check": "verse_de",
+   "segment": "s7a",
+   "ref": "20:25",
+   "quote": "Mein Herr, weite mir meine Brust",
+   "match_deu-frankbubenheima": true,
+   "match_deu-asfbubenheimand": true,
+   "result": "PASS – complete verse, literal; speech frame ('er sagte') given as Oma's frame"
+  },
+  {
+   "check": "verse_de",
+   "segment": "s7a",
+   "ref": "20:26",
+   "quote": "und mache mir meine Angelegenheit leicht",
+   "match_deu-frankbubenheima": true,
+   "match_deu-asfbubenheimand": true,
+   "result": "PASS – complete verse, literal"
+  },
+  {
+   "check": "verse_ar",
+   "segment": "s2b",
+   "ref": "28:7",
+   "letters": 206,
+   "identical_to_source": true,
+   "source_artefacts_removed": false,
+   "result": "PASS – identical letter by letter (incl. all diacritics) to ara-quranuthmanihaf"
+  },
+  {
+   "check": "istiadha",
+   "segment": "s2b",
+   "result": "PASS"
+  },
+  {
+   "check": "verse_ar",
+   "segment": "s3a",
+   "ref": "28:16",
+   "letters": 104,
+   "identical_to_source": true,
+   "source_artefacts_removed": false,
+   "result": "PASS – identical letter by letter (incl. all diacritics) to ara-quranuthmanihaf"
+  },
+  {
+   "check": "istiadha",
+   "segment": "s3a",
+   "result": "PASS"
+  },
+  {
+   "check": "verse_ar",
+   "segment": "s4a_2",
+   "ref": "20:11",
+   "letters": 40,
+   "identical_to_source": true,
+   "source_artefacts_removed": false,
+   "result": "PASS – identical letter by letter (incl. all diacritics) to ara-quranuthmanihaf"
+  },
+  {
+   "check": "verse_ar",
+   "segment": "s4a_2",
+   "ref": "20:12",
+   "letters": 84,
+   "identical_to_source": true,
+   "source_artefacts_removed": true,
+   "result": "PASS – identical letter by letter (incl. all diacritics) to ara-quranuthmanihaf after removing the source's stray space after the open-tanween mark / RLM"
+  },
+  {
+   "check": "verse_ar",
+   "segment": "s4a_2",
+   "ref": "20:14",
+   "letters": 102,
+   "identical_to_source": true,
+   "source_artefacts_removed": false,
+   "result": "PASS – identical letter by letter (incl. all diacritics) to ara-quranuthmanihaf"
+  },
+  {
+   "check": "istiadha",
+   "segment": "s4a_2",
+   "result": "PASS"
+  },
+  {
+   "check": "istiadha",
+   "segment": "s4a_2",
+   "result": "PASS"
+  },
+  {
+   "check": "verse_ar",
+   "segment": "s4d",
+   "ref": "20:25",
+   "letters": 31,
+   "identical_to_source": true,
+   "source_artefacts_removed": false,
+   "result": "PASS – identical letter by letter (incl. all diacritics) to ara-quranuthmanihaf"
+  },
+  {
+   "check": "verse_ar",
+   "segment": "s4d",
+   "ref": "20:26",
+   "letters": 23,
+   "identical_to_source": true,
+   "source_artefacts_removed": false,
+   "result": "PASS – identical letter by letter (incl. all diacritics) to ara-quranuthmanihaf"
+  },
+  {
+   "check": "verse_ar",
+   "segment": "s4d",
+   "ref": "20:27",
+   "letters": 33,
+   "identical_to_source": true,
+   "source_artefacts_removed": false,
+   "result": "PASS – identical letter by letter (incl. all diacritics) to ara-quranuthmanihaf"
+  },
+  {
+   "check": "verse_ar",
+   "segment": "s4d",
+   "ref": "20:28",
+   "letters": 19,
+   "identical_to_source": true,
+   "source_artefacts_removed": false,
+   "result": "PASS – identical letter by letter (incl. all diacritics) to ara-quranuthmanihaf"
+  },
+  {
+   "check": "verse_ar",
+   "segment": "s4d",
+   "ref": "20:29",
+   "letters": 37,
+   "identical_to_source": true,
+   "source_artefacts_removed": true,
+   "result": "PASS – identical letter by letter (incl. all diacritics) to ara-quranuthmanihaf after removing the source's stray space after the open-tanween mark / RLM"
+  },
+  {
+   "check": "verse_ar",
+   "segment": "s4d",
+   "ref": "20:30",
+   "letters": 15,
+   "identical_to_source": true,
+   "source_artefacts_removed": false,
+   "result": "PASS – identical letter by letter (incl. all diacritics) to ara-quranuthmanihaf"
+  },
+  {
+   "check": "istiadha",
+   "segment": "s4d",
+   "result": "PASS"
+  },
+  {
+   "check": "verse_ar",
+   "segment": "s4d_2",
+   "ref": "20:36",
+   "letters": 41,
+   "identical_to_source": true,
+   "source_artefacts_removed": false,
+   "result": "PASS – identical letter by letter (incl. all diacritics) to ara-quranuthmanihaf"
+  },
+  {
+   "check": "istiadha",
+   "segment": "s4d_2",
+   "result": "PASS"
+  },
+  {
+   "check": "verse_ar",
+   "segment": "s6c",
+   "ref": "26:62",
+   "letters": 47,
+   "identical_to_source": true,
+   "source_artefacts_removed": false,
+   "result": "PASS – identical letter by letter (incl. all diacritics) to ara-quranuthmanihaf"
+  },
+  {
+   "check": "istiadha",
+   "segment": "s6c",
+   "result": "PASS"
+  },
+  {
+   "check": "verse_ar",
+   "segment": "s6d",
+   "ref": "26:65",
+   "letters": 50,
+   "identical_to_source": true,
+   "source_artefacts_removed": false,
+   "result": "PASS – identical letter by letter (incl. all diacritics) to ara-quranuthmanihaf"
+  },
+  {
+   "check": "istiadha",
+   "segment": "s6d",
+   "result": "PASS"
+  },
+  {
+   "check": "scan_de",
+   "counts": {
+    "Elias": 0,
+    "Jakob": 0,
+    "Jakub": 0,
+    "Israel ": 0,
+    "Israels": 0,
+    "Moses": 0,
+    "schlacht": 0,
+    "ertrank": 0,
+    "ertrunk": 0,
+    "ertränk": 0,
+    "Strafe": 0,
+    "bestraf": 0,
+    "kreuzig": 0,
+    "abhack": 0,
+    "töte": 0,
+    "Tötet": 0,
+    "umbring": 0,
+    "gefunden": 0,
+    "der du gerade zuschaust": 0,
+    "frag deine Eltern": 0,
+    "Wunder:": 0,
+    "zwei Wunder": 0,
+    "Fir": 0,
+    "auf dass": 0,
+    "daß": 0,
+    "Ammen": 0,
+    "Hausleute": 0,
+    "verwehrt": 0,
+    "von Übel": 0,
+    "fürwahr": 0
+   },
+   "result": "PASS"
+  },
+  {
+   "check": "scan_ar",
+   "counts": {
+    "يقتل": 0,
+    "تقتلوه": 0,
+    "ذبح": 0,
+    "يذبح": 0,
+    "غرق": 0,
+    "أغرق": 0,
+    "وجد موسى": 0,
+    "ومن يشاهد": 0,
+    "صدق الله": 0,
+    "يا من تشاهد": 0,
+    "لكما عن هارون": 0
+   },
+   "result": "PASS"
+  },
+  {
+   "check": "death_words",
+   "de_segments": [
+    "s3a"
+   ],
+   "result": "only s3a 'Da starb der Mann, obwohl Musa das nicht wollte' (owner wording, rule 2)"
+  },
+  {
+   "check": "names",
+   "friede_sei_mit_ihm": [
+    "s1c",
+    "s2a",
+    "s5a",
+    "s7b"
+   ],
+   "tts_text": [
+    "open",
+    "s1a",
+    "s2a",
+    "s6a",
+    "s6d",
+    "s6f"
+   ],
+   "result": "Musa s1c, Yaqub s2a, Harun s5a (first mention outside a verse) + s7b; Muhammad 'Allah segne ihn und schenke ihm Frieden'; Arabic عليه السلام / ﷺ in the same places"
+  },
+  {
+   "check": "speakers",
+   "children": {
+    "s1b": "ilyas",
+    "s2c": "noah",
+    "s2f": "ilyas",
+    "s3c": "noah",
+    "k_s4a": "noah",
+    "s4b": "ilyas",
+    "s5c": "noah",
+    "s6b": "ilyas",
+    "s6e": "noah"
+   },
+   "result": "PASS – Ilyas s1b, s2f, s4b, s6b; Noah s2c, s3c, k_s4a, s5c, s6e (as v3 keyed). Record all with the child voice."
+  },
+  {
+   "check": "length",
+   "de_words": 984,
+   "de_minutes_at_96wpm": 10.2,
+   "ar_words_incl_verses_and_istiadha": 684
+  },
+  {
+   "check": "review_items_38",
+   "items": [
+    {
+     "item": "K1 abschlachtete / violent 28:4",
+     "resolved_in": "s2a",
+     "how": "Owner wording, Oma words."
+    },
+    {
+     "item": "K2 20:38-39 order / \"sagte\" / 20:39 cut",
+     "resolved_in": "s2b",
+     "how": "28:7 literal with \"gab … ein\"; then the mother put the baby in a box on the river (owner decision 4)."
+    },
+    {
+     "item": "K3 old words verwehrt / Hausleute / von Übel befallen / auf dass",
+     "resolved_in": "s2e, s5a, s5a_2",
+     "how": "All in Oma words now; no archaic word left (scan)."
+    },
+    {
+     "item": "K4 8 or 10 years",
+     "resolved_in": "s3d",
+     "how": "8 years condition, 10 Musa's free choice."
+    },
+    {
+     "item": "K5 \"mehr Anrecht … als ihr\" without context",
+     "resolved_in": "s6f",
+     "how": "Sentence no longer used (short version): Aschura told without the address to the Jews, so no \"ihr\" that could sound addressed to the children."
+    },
+    {
+     "item": "K6 call to the watching child",
+     "resolved_in": "s7b, close, final",
+     "how": "Removed; fixed parents' sentence."
+    },
+    {
+     "item": "#1 why Musa left Egypt",
+     "resolved_in": "s3a, s3a_2",
+     "how": "Owner wording + 28:16 literal + warning."
+    },
+    {
+     "item": "#2 mother put him in the box",
+     "resolved_in": "s2b",
+     "how": "Yes."
+    },
+    {
+     "item": "#3 20:14 cut",
+     "resolved_in": "s4a_2",
+     "how": "20:14 complete."
+    },
+    {
+     "item": "#4 Elias",
+     "resolved_in": "s1a",
+     "how": "tts \"Il-jas\"."
+    },
+    {
+     "item": "#5 \"habe erzählt\"",
+     "resolved_in": "s1a",
+     "how": "\"Ich habe euch eine Geschichte versprochen\"."
+    },
+    {
+     "item": "#6 Jakub/Israel",
+     "resolved_in": "s2a, s6a, s6d, s6f",
+     "how": "tts \"Ja-quub\", \"Is-ra-iil(s)\"."
+    },
+    {
+     "item": "#7 Friede sei mit ihm Yaqub/Harun",
+     "resolved_in": "s2a, s5a, s7b",
+     "how": "Added (Arabic: عليه السلام)."
+    },
+    {
+     "item": "#8 \"einen Teil\"",
+     "resolved_in": "s2a",
+     "how": "\"die Kinder Israils\"."
+    },
+    {
+     "item": "#9 box \"to the palace\"",
+     "resolved_in": "s2d",
+     "how": "\"Das Wasser trug die Kiste ans Ufer\"."
+    },
+    {
+     "item": "#10 28:9 cut / \"dich\"",
+     "resolved_in": "s2d",
+     "how": "Owner decision 2: Oma words, not marked as a verse."
+    },
+    {
+     "item": "#11 28:12 pseudo-literal",
+     "resolved_in": "s2e",
+     "how": "Openly Oma words; refusal to drink explained."
+    },
+    {
+     "item": "#12 28:13 cut",
+     "resolved_in": "s2e",
+     "how": "Oma words (mother not sad, Allah's promise true) – no partial quote."
+    },
+    {
+     "item": "#13 two women / old father",
+     "resolved_in": "s3b",
+     "how": "Yes."
+    },
+    {
+     "item": "#14 invitation → marriage jump",
+     "resolved_in": "s3d",
+     "how": "Daughter came shyly, father's words, marriage."
+    },
+    {
+     "item": "#15 \"Auf dem Weg zurück\" / 28:29",
+     "resolved_in": "s4a",
+     "how": "\"Nach diesen Jahren zog Musa mit seiner Familie fort\", side of the mountain; Oma words."
+    },
+    {
+     "item": "#16 \"gefunden\"",
+     "resolved_in": "k_s4a",
+     "how": "\"Und was ist dann passiert?\""
+    },
+    {
+     "item": "#17 k_s4a in Oma voice",
+     "resolved_in": "k_s4a",
+     "how": "speaker noah; child voice."
+    },
+    {
+     "item": "#18 \"zwei Wunder\"",
+     "resolved_in": "s5a_2",
+     "how": "\"Allahs Zeichen\"."
+    },
+    {
+     "item": "#19 20:29 / 20:36 wording, \"sie\"",
+     "resolved_in": "s4d, s4d_2",
+     "how": "Literal Bubenheim; \"sie\" follows \"Dann schickte Allah Musa zu Pharao\"."
+    },
+    {
+     "item": "#20 Harun's prophethood",
+     "resolved_in": "s5a",
+     "how": "\"Allah machte Harun … auch zu einem Propheten und schickte beide zu Pharao\"."
+    },
+    {
+     "item": "#21 no meeting with Pharao",
+     "resolved_in": "s5a_2",
+     "how": "Signs shown to Pharao, then sorcerers."
+    },
+    {
+     "item": "#22 sorcerers' question",
+     "resolved_in": "s5b",
+     "how": "\"Wirfst du zuerst, oder wir?\""
+    },
+    {
+     "item": "#23 7:117 inspiration",
+     "resolved_in": "s5b",
+     "how": "\"Da gab Allah Musa ein, seinen Stock zu werfen\"."
+    },
+    {
+     "item": "#24 \"ehrerbietig\"",
+     "resolved_in": "s5d",
+     "how": "Oma words \"legten ihre Stirn auf den Boden\"."
+    },
+    {
+     "item": "#25 26:61 cut",
+     "resolved_in": "s6a",
+     "how": "Oma words, no partial quote."
+    },
+    {
+     "item": "#26 sea fate",
+     "resolved_in": "s6d",
+     "how": "Owner wording."
+    },
+    {
+     "item": "#27 Aschura",
+     "resolved_in": "s6f",
+     "how": "10th Muharram (Tirmidhi 755), Kinder Israils saved (Bukhari 2004), no \"weil\", voluntary today (Bukhari 2002)."
+    },
+    {
+     "item": "#28 dua wording",
+     "resolved_in": "s4d, s7a",
+     "how": "Identical."
+    },
+    {
+     "item": "#29 sleeping children addressed",
+     "resolved_in": "s7a",
+     "how": "\"Und ihr, die ihr zuhört\"."
+    },
+    {
+     "item": "#30 \"der es so gut…\"",
+     "resolved_in": "s7b",
+     "how": "Sentence shortened to \"Musas Bruder\" – nothing to mishear."
+    },
+    {
+     "item": "#31 ep. 15 consistency",
+     "resolved_in": "s4d",
+     "how": "20:25-30 same Bubenheim wording as ep. 15 fix; s4a \"an der Seite des Berges\" as ep. 15 s2a."
+    },
+    {
+     "item": "#32 description / meta",
+     "resolved_in": "–",
+     "how": "Metadata, not narration. Proposed: \"Quellen: Koran 28:4–29, 20:9–36, 20:42–70, 7:117, 26:52–66, 4:164, 19:53 · Sahih al-Bukhari 2002, 2004 · at-Tirmidhi 755\". Not changed."
+    }
+   ]
+  }
+ ]
+}

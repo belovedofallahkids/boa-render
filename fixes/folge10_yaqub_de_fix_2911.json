@@ -1,0 +1,53 @@
+{
+ "_note": "Yaqub 10 – German fix package 29.11.2026 for bYMbH2JWOmw. 'old' = the exact TTS text of the published recording (tools/folgen10_14_skripte.json key '10'); times from the whisper transcript out/transcripts/folge10_yaqub_roh.json (±2 s). 'de' follows the approved Arabic mother text dub/folge10_yaqub_ar.json for that key (no _meta in that file). Bubenheim deu-frankbubenheima (fawazahmed0/quran-api), brackets removed, modern spelling. Only changed segments; everything else stays as published. Needs owner approval before recording with Oma voice; child lines with the child voice named in 'speaker'.",
+ "voice": "FEM3ZC2atorRe8Nrrq01",
+ "segments": {
+  "s2a": {
+   "time": "00:47",
+   "old": "[warmly] Erinnert ihr euch? Die Engel hatten Sara gesagt: Nach Ishaq kommt Yaqub. Und genau so geschah es. Ishaq bekam einen Sohn, Yaqub, und Allah machte auch ihn zu einem Propheten. [softly] Yaqub und seine Familie lebten in der Wüste, in Zelten, mit ihren Tieren.",
+   "de": "[warmly] Erinnert ihr euch? Die Engel hatten Sara gesagt: Nach Ishaq kommt Yaqub. Und genau so geschah es. Ishaq bekam einen Sohn, Yaqub, und Allah machte auch ihn zu einem Propheten. [softly] Yaqub und seine Familie lebten in der Wüste.",
+   "why": "'in Zelten, mit ihren Tieren' is not stated; the source only says nomadic/desert life (Bubenheim 12:100 'aus dem nomadischen Leben'). Arabic s2a: وعاش يعقوب وأهله في البادية.",
+   "listen_first": false
+  },
+  "s3b": {
+   "time": "02:18",
+   "old": "[curious] Eines Tages kam der junge Yusuf zu seinem Vater und sagte: Papa, ich habe im Traum elf Sterne gesehen, und die Sonne und den Mond. Und sie haben sich alle vor mir verneigt!",
+   "de": "[curious] Eines Tages kam der junge Yusuf zu seinem Vater. [warmly] Allah sagt: Als Yusuf zu seinem Vater sagte: O mein Vater, ich sah elf Sterne und die Sonne und den Mond, ich sah sie sich vor mir niederwerfen!",
+   "why": "'Papa' (colloquial) in a Qur'an quote of a prophet. Arabic s3b quotes 12:4 complete; Bubenheim 12:4 literal ('O mein Vater' – Bubenheim has 'lieber' only in 12:100); 'verneigt' → 'niederwerfen' as in the verse (consistent with ep. 11 s7b).",
+   "listen_first": false
+  },
+  "s5a": {
+   "time": "04:24",
+   "old": "[softly] [slowly] Viele Jahre vergingen. Yaqub vergaß Yusuf nie. Seine Traurigkeit war so groß, dass seine Augen ganz weiß und schwach wurden. [warmly] Seine Söhne sagten: Hörst du denn nie auf, an Yusuf zu denken?",
+   "de": "[softly] [slowly] Viele Jahre vergingen. Yaqub vergaß Yusuf nie. Er war so traurig um ihn, dass seine Augen vor Trauer weiß wurden. [softly] Seine Söhne sagten: Du hörst nicht auf, an Yusuf zu denken, bis du ganz krank wirst oder stirbst!",
+   "why": "'und schwach' not stated (Bubenheim 12:84 'Und seine Augen wurden weiß vor Trauer'); the sons' words were shortened to a different question (12:85 'du hörst nicht auf, Yusufs zu gedenken, bis du hinfällig geworden bist oder zu denen gehörst, die umkommen'). Arabic s5a: حتى ابيضّت عيناه من الحزن … ستبقى تذكر يوسف حتى تمرض مرضًا شديدًا، أو تموت!",
+   "listen_first": false
+  },
+  "s5b": {
+   "time": "04:46",
+   "old": "[warmly] Und Yaqub antwortete: Ich klage meinen Kummer und meine Traurigkeit nur Allah. Und ich weiß von Allah, was ihr nicht wisst. [softly] Meine Söhne, geht und sucht nach Yusuf. Und verliert nie die Hoffnung auf Allahs Barmherzigkeit!",
+   "de": "[warmly] Allah sagt über Yaqub: Er sagte: Ich klage meinen unerträglichen Kummer und meine Trauer nur Allah, und ich weiß von Allah her, was ihr nicht wisst. [softly] Dann sagte er zu ihnen: O meine Kinder, geht und erkundigt euch über Yusuf und seinen Bruder. Und gebt nicht die Hoffnung auf das Erbarmen Allahs auf. Es gibt die Hoffnung auf das Erbarmen Allahs nur das ungläubige Volk auf. [warmly] Das heißt: Sucht nach Yusuf und seinem Bruder, und verliert nie die Hoffnung auf Allahs Barmherzigkeit!",
+   "why": "12:87 was cut ('und seinem Bruder' and the last sentence missing). Arabic s5b quotes 12:86 and 12:87 complete + explanation; Bubenheim 12:86-87 literal (brackets removed). Chronology question → needs_owner.",
+   "listen_first": false
+  },
+  "s7b": {
+   "time": "07:08",
+   "old": "[whispers] Und nächstes Mal erzähle ich euch von Yusuf… von einem Brunnen, einem Gefängnis und einem König. [pause] Und du, der du gerade zuschaust: Wenn dir die Geschichte gefallen hat, dann frag deine Eltern, ob sie unseren Kanal abonnieren. So verpasst du die nächste Geschichte nicht. [long pause] Schlaft gut, meine Lieben. Allah beschütze euch.",
+   "de": "[whispers] Und nächstes Mal erzähle ich euch von Yusuf… von einem Brunnen, einem Gefängnis und einem König. [pause] [warmly] Und ihr, liebe Väter und Mütter: Abonniert unseren Kanal und teilt diese Geschichten mit denen, die ihr liebt, damit wir gemeinsam die schöne Botschaft des Islam an unsere Kinder weitergeben. [long pause] Schlaft gut, meine Lieben. Allah beschütze euch.",
+   "why": "SERIOUS: Direct call to the watching child to subscribe ('Und du, der du gerade zuschaust … frag deine Eltern …') removed (YouTube Made-for-Kids / channel rule, owner order 29.11.); replaced by the fixed parents' version. Teaser sentence unchanged.",
+   "listen_first": false
+  },
+  "s6a": {
+   "time": "05:25",
+   "old": "[softly] Und jetzt die Frage, die ich euch versprochen habe. Als Yaqub sehr alt war und sein Leben zu Ende ging, rief er seine Söhne zu sich und fragte sie: Was werdet ihr nach mir anbeten? [warmly] Und seine Söhne antworteten: Wir werden deinen Gott anbeten, den Gott deiner Väter Ibrahim, Ismail und Ishaq, den einen einzigen Gott. Und wir sind Ihm ergeben.",
+   "de": "[softly] Und jetzt die Frage, die ich euch versprochen habe. Als Yaqub sehr alt war und sein Leben zu Ende ging, rief er seine Söhne zu sich und fragte sie: Was werdet ihr nach mir anbeten? [warmly] Und seine Söhne antworteten: Wir werden deinen Gott anbeten, den Gott deiner Väter Ibrahim, Ismail und Ishaq, den einen einzigen Gott. Und wir sind Ihm ergeben.",
+   "why": "ASR doubt: whisper hears 'Ismail' as English 'Ishmael' 3× (05:49 / 06:05 / 06:21, also s6b/s6c), YouTube captions hear 'Ismail'. Listen; re-generate only if 'Ishmael' is audible.",
+   "listen_first": true
+  }
+ },
+ "needs_owner": [
+  "s5b (04:59) – reviewer: in the Qur'an 12:87 ('geht und erkundigt euch über Yusuf und seinen Bruder') comes after the second brother was held in Egypt (12:80-86); here it is told before the brothers' journey and ep. 10 never mentions the brother. The approved Arabic s5b keeps it at this place. Owner: keep, or move/shorten in Arabic + German?",
+  "Arabic quotes complete verses where the published German paraphrases (not changed here, not errors of meaning): s2c 2:132, s3a 38:45, s3d 12:5 (incl. 'der Satan ist dem Menschen ein deutlicher Feind'), s4c 12:18, s6a 2:133. Owner: align German to the Arabic (complete verses) in a later version?",
+  "Arabic s7b of the mother text still contains the call to the child to subscribe; the dubbed tracks need the same parents' version."
+ ]
+}

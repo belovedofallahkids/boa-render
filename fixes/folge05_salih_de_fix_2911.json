@@ -1,0 +1,101 @@
+{
+ "_note": "Salih 05 – German fix package 29.11.2026. Only changed segments; all others stay as published (vHnXB5RPmik). 'old' = published audio as heard by faster-whisper medium (out/transcripts/folge05_salih_published.json); ASR spelling/punctuation kept, so a word in 'old' may be an ASR error. Keys and times per jobs/folge05_salih_v2_keyed.json. Arabic mother text dub/folge05_salih_ar.json (_meta: German v2: Elias→Ilyas, Tälern→Ebenen 7:74, Abmachung→27:48, 'Salih war sehr traurig' removed, 'vom Himmel' removed, 7:79 complete). Bubenheim deu-frankbubenheima. Needs owner approval before recording.",
+ "voice": "FEM3ZC2atorRe8Nrrq01",
+ "segments": {
+  "s02": {
+   "time": "00:07",
+   "old": "Es gab einmal ein Kamel, das war ganz anders als alle anderen Kamele. Es war ein Geschenk von Allah selbst.",
+   "de": "[warmly] Es gab einmal eine Kamelstute, die war ganz anders als alle anderen Kamele. Sie war ein Zeichen von Allah.",
+   "why": "The Qur'an calls the she-camel a sign and a trial, not a 'gift': Bubenheim 7:73 'Dies ist die Kamelstute Allahs, euch zum Zeichen'; 54:27 'als Versuchung für sie'. Arabic s02: كانت ناقةٌ … كانت آيةً من الله.",
+   "listen_first": false
+  },
+  "s03": {
+   "time": "00:20",
+   "old": "Heute erzähle ich euch seine Geschichte. Die Geschichte vom Propheten Sali, Friede sei mit ihm.",
+   "de": "[warmly] Heute erzähle ich euch ihre Geschichte: die Geschichte vom Propheten Salih, Friede sei mit ihm.",
+   "tts_text": "[warmly] Heute erzähle ich euch ihre Geschichte: die Geschichte vom Propheten Saalih, Friede sei mit ihm.",
+   "why": "Name heard as 'Sali' (h dropped) in 3 places, correct after 03:48. Listen; re-generate with tts_text 'Saalih' if needed. 'ihre' follows the corrected s02 (Kamelstute); Arabic s03 قصّتها.",
+   "listen_first": true
+  },
+  "s04": {
+   "time": "00:28",
+   "old": "Nach dem Volk Ad lebte ein Volk, das hieß Thamud. Sie waren sehr geschickt. Sie meißelten ihre Häuser direkt in die Felsen der Berge. Und in den Tälern bauten sie schöne Paläste.",
+   "de": "[warmly] Nach dem Volk Ad lebte ein Volk, das hieß Thamud. Sie waren sehr geschickt. Sie meißelten ihre Häuser direkt in die Felsen der Berge. Und in den Ebenen bauten sie schöne Paläste.",
+   "why": "Palaces were in the plains, not the valleys: Bubenheim 7:74 'so daß ihr euch in ihrem Flachland Schlösser nahmt und die Berge zu Häusern aushautet'. Arabic s04 في السهول (_meta 'Tälern'→'Ebenen').",
+   "listen_first": false
+  },
+  "s05": {
+   "time": "00:48",
+   "old": "Allah schenkte ihnen Gärten und Quellen, Felder und Palmen mit süßen Datteln. Aber sie vergassen Allah, der ihnen all das geschenkt hatte und beteten Götzen an.",
+   "de": "[softly] Allah schenkte ihnen Gärten und Quellen, Felder und Palmen. Aber sie vergaßen Allah, der ihnen all das geschenkt hatte, und beteten Götzen an.",
+   "why": "'mit süßen Datteln' not in the source (26:147-148 'Gärten … Quellen … Getreidefeldern und Palmen mit zarten Blütenscheiden') and not in Arabic s05 (بساتين وعيونًا، وزروعًا ونخلًا).",
+   "listen_first": false
+  },
+  "s06": {
+   "time": "01:04",
+   "old": "Da schickte Allah ihnen einen Mann aus ihrem eigenen Volk, den Propheten Sali.",
+   "de": "[warmly] Da schickte Allah ihnen einen Mann aus ihrem eigenen Volk, den Propheten Salih.",
+   "tts_text": "[warmly] Da schickte Allah ihnen einen Mann aus ihrem eigenen Volk, den Propheten Saalih.",
+   "why": "Name heard as 'Sali'. Listen; re-generate with tts_text if needed.",
+   "listen_first": true
+  },
+  "s08": {
+   "time": "01:28",
+   "old": "Doch sie sagten, O Sali, wir hatten so große Hoffnungen in dich. Und jetzt sagst du so etwas?",
+   "de": "[serious] Doch sie sagten: O Salih, wir hatten so große Hoffnungen in dich. Und jetzt sagst du so etwas?",
+   "tts_text": "[serious] Doch sie sagten: O Saalih, wir hatten so große Hoffnungen in dich. Und jetzt sagst du so etwas?",
+   "why": "Name heard as 'Sali' (11:62). Listen; re-generate with tts_text if needed.",
+   "listen_first": true
+  },
+  "s10": {
+   "time": "01:45",
+   "old": "Und Allah schickte ihnen ein wunderbares Zeichen, eine Kamelstute. Sali sagte, das ist die Kamelstute Allahs, ein Zeichen für euch. Lasst sie frei auf Allahs Erde fressen und tut ihr nichts Böses an.",
+   "de": "[warmly] Und Allah schickte ihnen ein wunderbares Zeichen: eine Kamelstute. Salih sagte: Das ist die Kamelstute Allahs, ein Zeichen für euch. Lasst sie frei auf Allahs Erde fressen und tut ihr nichts Böses an.",
+   "tts_text": "[warmly] Und Allah schickte ihnen ein wunderbares Zeichen: eine Kamelstute. Saalih sagte: Das ist die Kamelstute Allahs, ein Zeichen für euch. Lasst sie frei auf Allahs Erde fressen und tut ihr nichts Böses an.",
+   "why": "Name heard as 'Sali'. Text = Arabic s10 / 7:73. Listen; re-generate with tts_text if needed.",
+   "listen_first": true
+  },
+  "s14": {
+   "time": "02:25",
+   "old": "Aber in der Stadt gab es neun Männer, die nur unheilstifteten. Sie wollten die Abmachung nicht einhalten.",
+   "de": "[serious] Aber in der Stadt gab es neun Männer, die auf der Erde Unheil stifteten und nichts Gutes taten.",
+   "why": "'wollten die Abmachung nicht einhalten' = reason not in the source. Bubenheim 27:48 'neun Mitglieder einer Sippschaft, die auf der Erde Unheil stifteten und keine Besserung brachten'; Arabic s14 يفسدون في الأرض، ولا يفعلون خيرًا (_meta).",
+   "listen_first": false
+  },
+  "s16": {
+   "time": "02:55",
+   "old": "Und dann sagten sie frech, O Sali, bring uns doch die Strafe, mit der du uns drohst. Sali war sehr traurig.",
+   "de": "[serious] Und dann sagten sie frech: O Salih, bring uns doch die Strafe, mit der du uns drohst!",
+   "tts_text": "[serious] Und dann sagten sie frech: O Saalih, bring uns doch die Strafe, mit der du uns drohst!",
+   "why": "'Salih war sehr traurig' = unstated feeling, removed in Arabic (_meta, H55); name heard 'Sali'. 7:77 in Oma's words; Arabic s16.",
+   "listen_first": false
+  },
+  "s18": {
+   "time": "03:21",
+   "old": "Ein Tag verging, zwei Tage, drei Tage. Und dann kam ein gewaltiger Schrei vom Himmel und die Erde bebte.",
+   "de": "[dramatically] Ein Tag verging, zwei Tage, drei Tage. Und dann kam ein gewaltiger Schrei, und die Erde bebte.",
+   "why": "'vom Himmel' is not in the source (11:67 'der Schrei', 7:78 'das Zittern'); removed in Arabic s18 (_meta).",
+   "listen_first": false
+  },
+  "s20": {
+   "time": "03:56",
+   "old": "Salih sagte traurig, O mein Volk, ich habe euch die Botschaft meines Herrn gebracht und euch gut beraten, aber ihr mochtet keine guten Ratgeber.",
+   "de": "[softly] Und Allah sagt über Salih: So kehrte er sich von ihnen ab und sagte: O mein Volk, ich habe euch doch die Botschaft meines Herrn ausgerichtet und euch gut geraten. Aber ihr liebt nicht die guten Ratgeber.",
+   "tts_text": "[softly] Und Allah sagt über Saalih: So kehrte er sich von ihnen ab und sagte: O mein Volk, ich habe euch doch die Botschaft meines Herrn ausgerichtet und euch gut geraten. Aber ihr liebt nicht die guten Ratgeber.",
+   "why": "'sagte traurig' = unstated feeling; Arabic s20 quotes 7:79 complete (_meta). Bubenheim 7:79 literal.",
+   "listen_first": false
+  },
+  "s21": {
+   "time": "04:12",
+   "old": "Noah, Elias, sie schlafen schon.",
+   "de": "[whispers] Noah? Ilyas? Sie schlafen schon.",
+   "tts_text": "[whispers] Noah? Il-jas? Sie schlafen schon.",
+   "why": "Child's name spoken 'Elias'. Arabic s21.",
+   "listen_first": false
+  }
+ },
+ "needs_owner": [
+  "s01 (00:00) 'seht ihr dieses kleine Kamel?' – reviewer: Salih's she-camel was not small; fine only if the picture shows a toy. NOT changed: approved Arabic s01 has the same (هذا الجمل الصغير). Owner: check the image at 00:00; if it is not a toy, change Arabic + German to 'dieses Kamel'.",
+  "s19 (03:38) 'danach waren ihre Häuser still und leer, als hätte dort nie jemand gewohnt' – reviewer: 11:67-68 says they lay dead in their dwellings ('lagen … in ihren Wohnstätten auf den Brüsten da'), so 'leer' contradicts the text. NOT changed: approved Arabic s19 says ساكنةً فارغة. Proposal (Arabic + German together): 'Und danach war alles still, als hätte dort nie jemand gewohnt.'"
+ ]
+}

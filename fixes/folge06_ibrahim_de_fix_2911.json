@@ -1,0 +1,84 @@
+{
+ "_note": "Ibrahim 06 – German fix package 29.11.2026. Only changed segments; all others stay as published (4hf0E6VsOk4). 'old' = published audio as heard by faster-whisper medium (out/transcripts/folge06_ibrahim_published.json); ASR spelling/punctuation kept, so a word in 'old' may be an ASR error. Keys and times per jobs/folge06_ibrahim_v2_keyed.json (v2 timing; published times shift slightly because v2 adds the names). Arabic mother text dub/folge06_ibrahim_ar.json (_meta: German v2: names Noah+Ilyas at start; 6:76/6:78/37:97 fixes; complete verses 19:42, 6:76, 21:69). Bubenheim deu-frankbubenheima, brackets removed. Needs owner approval before recording.",
+ "voice": "FEM3ZC2atorRe8Nrrq01",
+ "segments": {
+  "s1a": {
+   "time": "00:00",
+   "old": "Psst, seid Ihr noch wach? Gut, denn heute erzähle ich Euch die Geschichte von einem jungen Mann, der sich ganz allein gegen eine ganze Stadt gestellt hat und von einem riesigen Feuer, das ihm nichts tun konnte.",
+   "de": "[whispers] Psst… Noah, Ilyas, seid ihr noch wach? [warmly] Gut! Denn heute erzähle ich euch die Geschichte von einem jungen Mann, der sich ganz allein gegen eine ganze Stadt gestellt hat, und von einem riesigen Feuer, das ihm nichts tun konnte.",
+   "tts_text": "[whispers] Psst… Noah, Il-jas, seid ihr noch wach? [warmly] Gut! Denn heute erzähle ich euch die Geschichte von einem jungen Mann, der sich ganz allein gegen eine ganze Stadt gestellt hat, und von einem riesigen Feuer, das ihm nichts tun konnte.",
+   "why": "Only episode without the children's names at the start (TEAM_BRIEFING §10.3); Arabic s1a (_meta v2: names at start): شششش… نوح، إلياس، هل ما زلتما مستيقظين؟",
+   "listen_first": false
+  },
+  "s2b": {
+   "time": "01:09",
+   "old": "Sogar Ibrahims Vater Azar machte das so. Aber Ibrahim schaute sich die Statuen ganz genau an und dachte, die können nicht hören, die können nicht sehen, die können sich nicht einmal bewegen.",
+   "de": "[softly] Sogar Ibrahims Vater Azar tat das. Aber Ibrahim schaute sich die Statuen ganz genau an und dachte: Die können nicht hören, die können nicht sehen, die können sich nicht einmal bewegen.",
+   "why": "Clumsy wording 'machte das so' → 'tat das' (H60, meaning unchanged). Arabic s2b كان يفعل ذلك; 6:74 (Azar).",
+   "listen_first": false
+  },
+  "s2c": {
+   "time": "01:30",
+   "old": "Und er sagte zu seinem Vater, mein lieber Vater, warum betest Du etwas an, das nicht hört und nicht sieht und Dir überhaupt nicht helfen kann?",
+   "de": "[warmly] Allah sagt im Koran: Als er zu seinem Vater sagte: O mein lieber Vater, warum dienst du dem, was nicht hört und nicht sieht und dir nichts nützt?",
+   "why": "Arabic s2c quotes 19:42 complete (_meta 'complete verses 19:42, 6:76, 21:69'). Bubenheim 19:42 literal.",
+   "listen_first": false
+  },
+  "s2d": {
+   "time": "01:44",
+   "old": "Und was hat sein Papa gesagt?",
+   "de": "[childlike voice] [curious] Und was hat sein Vater gesagt?",
+   "why": "'Papa' (colloquial) → 'Vater'; Arabic s2d وماذا قال أبوه؟",
+   "listen_first": false,
+   "speaker": "ilyas"
+  },
+  "s3a": {
+   "time": "01:59",
+   "old": "Eines Nachts schaute Ibrahim mit seinem Volk hinauf in den Himmel. Da funkelte ein heller Stern. Ibrahim sagte, das ist mein Herr. Doch als der Stern verschwand, sagte er, ich liebe nicht die, die verschwinden.",
+   "de": "[softly] Allah sagt im Koran: Als die Nacht über ihn hereinbrach, sah er einen Himmelskörper. Er sagte: Das ist mein Herr. Als er aber unterging, sagte er: Ich liebe nicht diejenigen, die untergehen.",
+   "why": "Arabic s3a quotes 6:76 complete (_meta 6:76 fix); 'mit seinem Volk' not in the verse. Bubenheim 6:76 literal.",
+   "listen_first": false
+  },
+  "s3c": {
+   "time": "02:34",
+   "old": "Am Morgen kam die Sonne, riesig und strahlend. Das ist mein Herr, das ist das Größte. Doch am Abend ging auch die Sonne unter.",
+   "de": "[warmly] Am Morgen kam die Sonne, riesig und strahlend. Er sagte: Das ist mein Herr. Das ist größer. [softly] Doch am Abend ging auch die Sonne unter.",
+   "why": "هذا أكبر = 'Das ist größer', not 'das Größte' (Bubenheim 6:78 'Das ist mein Herr. Das ist größer'); _meta 6:78 fix; Arabic s3c.",
+   "listen_first": false
+  },
+  "s5a_s5b": {
+   "time": "05:04",
+   "old": "Aber statt nachzudenken, wurden die Leute noch wütender. Sie riefen, verbrennt ihn. Sie sammelten Holz, so viel Holz und machten ein riesiges Feuer. So groß, dass die Flammen bis in den Himmel zu reichen schienen. Und sie warfen Ibrahim hinein. Was glaubt Ihr? Hatte Ibrahim Angst? Ibrahim sagte nur, Hasbi Allahu wa ni'mal wakil. Allah genügt mir und er ist der beste Beschützer.",
+   "de": "[serious] Aber statt nachzudenken, wurden die Leute noch wütender. Sie riefen: Verbrennt ihn! Sie errichteten für ihn einen Bau und machten darin ein großes, heißes Feuer. [softly] Und sie warfen Ibrahim hinein. [curious] Was glaubt ihr? Hatte Ibrahim Angst? [warmly] Ibrahim sagte nur: Hasbiyallahu wa ni'mal wakil. Das heißt: Allah genügt mir, und Er ist der Beste, auf den ich mich verlasse.",
+   "tts_text": "[serious] Aber statt nachzudenken, wurden die Leute noch wütender. Sie riefen: Verbrennt ihn! Sie errichteten für ihn einen Bau und machten darin ein großes, heißes Feuer. [softly] Und sie warfen Ibrahim hinein. [curious] Was glaubt ihr? Hatte Ibrahim Angst? [warmly] Ibrahim sagte nur: Hasbijallahu wa ni'mal wakiil. Das heißt: Allah genügt mir, und Er ist der Beste, auf den ich mich verlasse.",
+   "why": "'Flammen bis in den Himmel' / collecting wood = details not in the source (37:97 'Errichtet für ihn einen Bau und werft ihn in den Feuersbrand'; 21:68 'Verbrennt ihn'); Arabic s5a (_meta 37:97 fix): فبنوا له بناءً كبيرًا، وأشعلوا فيه نارًا عظيمة حارّة. Words of Ibrahim: Bukhari 4564 حسبي الله ونعم الوكيل; meaning per Arabic s5b. One spelling of the formula, tts_text for correct pronunciation.",
+   "listen_first": false
+  },
+  "s5c": {
+   "time": "05:45",
+   "old": "Und da sprach Allah zum Feuer. O Feuer, sei kühl und friedlich für Ibrahim. Und das Feuer gehorchte. Es wurde kühl. Es tat Ibrahim nichts.",
+   "de": "[dramatically] Und Allah sagt im Koran: Wir sagten: O Feuer, sei Kühlung und Unversehrtheit für Ibrahim! [warmly] Und das Feuer gehorchte. Es wurde kühl und tat Ibrahim gar nichts.",
+   "why": "سلامًا = safety/unharmed, not 'friedlich'. Bubenheim 21:69 'Wir sagten: O Feuer, sei Kühlung und Unversehrtheit für Ibrahim'; Arabic s5c quotes it complete.",
+   "listen_first": false
+  },
+  "s6c": {
+   "time": "06:50",
+   "old": "Oh, sie schlafen schon. Meine Lieben, wer auf Allah vertraut, dem genügt Allah. Auch wenn alle anderen etwas Falsches tun. Sei mutig wie Ibrahim und bleib bei der Wahrheit.",
+   "de": "[whispers] Oh… sie schlafen schon. [softly] Meine Lieben, wer auf Allah vertraut, dem genügt Allah, auch wenn alle anderen etwas Falsches tun. Seid mutig wie Ibrahim und bleibt bei der Wahrheit.",
+   "why": "Singular/plural mix ('Meine Lieben … Sei … bleib'); Arabic s6c plural كونوا … ابقوا. 65:3 'wer sich auf Allah verläßt, dem ist Er seine Genüge' ✓.",
+   "listen_first": false
+  },
+  "s6e": {
+   "time": "07:20",
+   "old": "wenn du einmal Angst hast, dann sag, Hasbi Allahu war niemal vakil. Und nächstes Mal erzähle ich euch von Luth und von einer Stadt, die nicht auf ihn hören wollte. Und du, der du gerade zuschaust? Wenn dir die Geschichte gefallen hat, dann frag deine Eltern, ob sie unseren Kanal abonnieren. So verpasst du die nächste Geschichte nicht. Schlaft gut, meine Lieben. Allah beschütze euch.",
+   "de": "[softly] Und wenn ihr einmal Angst habt, dann sagt: Hasbiyallahu wa ni'mal wakil. [whispers] Und nächstes Mal erzähle ich euch von Lut und von einer Stadt, die nicht auf ihn hören wollte. [pause] [warmly] Und ihr, liebe Väter und Mütter: Abonniert unseren Kanal und teilt diese Geschichten mit denen, die ihr liebt, damit wir gemeinsam die schöne Botschaft des Islam an unsere Kinder weitergeben. [long pause] [whispers] Schlaft gut, meine Lieben. Allah beschütze euch.",
+   "tts_text": "[softly] Und wenn ihr einmal Angst habt, dann sagt: Hasbijallahu wa ni'mal wakiil. [whispers] Und nächstes Mal erzähle ich euch von Lut und von einer Stadt, die nicht auf ihn hören wollte. [pause] [warmly] Und ihr, liebe Väter und Mütter: Abonniert unseren Kanal und teilt diese Geschichten mit denen, die ihr liebt, damit wir gemeinsam die schöne Botschaft des Islam an unsere Kinder weitergeben. [long pause] [whispers] Schlaft gut, meine Lieben. Allah beschütze euch.",
+   "why": "SERIOUS: Direct call to the watching child to subscribe ('Und du, der du gerade zuschaust … frag deine Eltern …') removed (YouTube Made-for-Kids / channel rule, owner order 29.11.); replaced by the fixed parents' version. Also plural (ihr/habt/sagt, Arabic s6c وإذا خفتم يومًا فقولوا) and the formula was spoken 'Hasbi Allahu war niemal vakil' (Bukhari 4564: حسبي الله ونعم الوكيل) – tts_text.",
+   "listen_first": false
+  }
+ },
+ "needs_owner": [
+  "s2a (00:45) 'aus Stein und aus Holz' – reviewer: material of the idols not stated. NOT changed: approved Arabic s2a says من الحجر والخشب. Owner: remove in Arabic + German?",
+  "Arabic s6e of the mother text still contains the call to the child to subscribe (وأنت يا من تشاهدنا الآن …); the dubbed tracks need the same parents' version."
+ ]
+}

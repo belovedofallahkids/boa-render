@@ -1,0 +1,91 @@
+{
+ "_note": "Harun 15 – German fix package 29.11.2026 for BNDReswMh1s (v2). The published audio differs from today's scripts/folge15_harun.json (script edited after recording), so 'old' = the final file as heard by whisper (out/transcripts/folge15_harun_v2_check.json, incl. the 8 v2 units of dub/folge15_harun_de_v2_units.json); ASR spelling kept. Arabic mother text dub/folge15_harun_ar.json (_meta: complete verses 20:24, 20:29-32, 28:34, 20:43-44, 20:46, 20:90-91, 7:151, 37:120, 37:122; Bukhari 4416). Bubenheim deu-frankbubenheima, brackets removed, 'Fir'aun' → Pharao. Only changed segments. Needs owner approval before recording.",
+ "voice": "FEM3ZC2atorRe8Nrrq01",
+ "segments": {
+  "s1a": {
+   "time": "00:00",
+   "old": "Noah, Elias, ihr seid Brüder. Sagt mal, wenn einer von euch etwas schweres machen muss, hilft der andere dann?",
+   "de": "[whispers] Noah… Ilyas… ihr seid Brüder. [curious] Sagt mal: Wenn einer von euch etwas Schweres machen muss, hilft der andere dann?",
+   "tts_text": "[whispers] Noah… Il-jas… ihr seid Brüder. [curious] Sagt mal: Wenn einer von euch etwas Schweres machen muss, hilft der andere dann?",
+   "why": "ASR doubt: unprompted ASR (YouTube captions) hears 'Elias' at the opening; the prompted local transcript writes 'Ilyas'. Listen; if 'Elias' is audible, re-generate this text with tts_text. Here the unprompted whisper of the final file (out/transcripts/folge15_harun_v2_check.json) also hears 'Elias'.",
+   "listen_first": true
+  },
+  "s1b": {
+   "time": "00:14",
+   "old": "Klar, Elias hilft mir immer bei den Hausaufgaben.",
+   "de": "[childlike voice] [excited] Klar! Ilyas hilft mir immer bei den Hausaufgaben!",
+   "tts_text": "[childlike voice] [excited] Klar! Il-jas hilft mir immer bei den Hausaufgaben!",
+   "why": "ASR doubt: v2_check hears 'Elias', the prompted 'ton' transcript 'Ilyas'. Listen; re-generate with tts_text only if 'Elias' is audible.",
+   "listen_first": true,
+   "speaker": "noah"
+  },
+  "s2a": {
+   "time": "00:40",
+   "old": "Erinnert ihr euch? Am Feuer auf dem Berg sagte Allah zu Musa, Geh zu Pharao! Denn Pharao war maßlos geworden. Und Musa betete, mein Herr, gib mir einen Helfer aus meiner Familie, Harun, meinen Bruder. Mach mich durch ihn stark und lass ihn bei meiner Aufgabe dabei sein.",
+   "de": "[warmly] Erinnert ihr euch? Am Feuer auf der Seite des Berges sagte Allah zu Musa: Geh zu Pharao, denn gewiss, er überschreitet das Maß. [softly] Und Musa betete: Und bestelle mir von meinen Angehörigen einen, der die Last mitträgt: Harun, meinen Bruder. Festige durch ihn meine Stärke, und lasse ihn an meiner Angelegenheit teilhaben.",
+   "why": "'Am Feuer auf dem Berg' – the fire was seen 'auf der Seite des Berges' (Bubenheim 28:29, as in ep. 14 s4a) and the call came from the valley (28:30, 20:12). Arabic s2a quotes 20:24 and 20:29-32 complete (_meta); Bubenheim 20:24 ('Fir'aun' → Pharao, bracket '(an Frevel)' removed) and 20:29-32 literal.",
+   "listen_first": false
+  },
+  "s2c": {
+   "time": "01:15",
+   "old": "Musa sagte, mein Bruder Harun kann besser reden als ich. Schick ihn mit mir, damit er mir hilft und bestätigt, was ich sage. Und Allah antwortete, wir machen dich stark durch deinen Bruder. Allah machte Harun auch zu einem Propheten, ein Geschenk aus seiner Barmherzigkeit.",
+   "de": "[warmly] Musa sagte: Auch hat mein Bruder Harun eine redegewandtere Zunge. So sende ihn mit mir zur Unterstützung, mich zu bestätigen, denn ich fürchte, dass sie mich der Lüge bezichtigen. [excited] Und Allah sagte ihm, dass Er ihn durch seinen Bruder stark machen wird. [softly] Allah machte Harun auch zu einem Propheten, ein Geschenk aus Seiner Barmherzigkeit.",
+   "why": "Arabic s2c quotes 28:34 complete (_meta), 28:35 in Oma's words (فأخبره الله أنه سيقوّيه بأخيه), 19:53 (Bubenheim 'Und Wir schenkten ihm aus Unserer Barmherzigkeit seinen Bruder Harun als Propheten'). Bubenheim 28:34 literal. Old line paraphrased 28:34 and quoted 28:35 as direct speech without the rest.",
+   "listen_first": false
+  },
+  "s3a": {
+   "time": "01:44",
+   "old": "Dann sagte Allah zu den beiden Brüdern, Geh zu Pharao, denn er ist maßlos geworden. Und sprecht freundlich mit ihm, vielleicht denkt er nach. Musa und Harun sagten, unser Herr, wir haben Angst. Und Allah sagte, habt keine Angst. Ich bin mit euch, ich höre und ich sehe.",
+   "de": "[warmly] Dann sagte Allah zu den beiden Brüdern: Geht zu Pharao, denn er lehnt sich auf. Und so redet mit ihm in sanften Worten, auf dass er bedenken oder sich fürchten möge. [softly] Musa und Harun sagten: Unser Herr, wir haben Angst. Und Allah sagte: Fürchtet euch nicht. Ich bin gewiss mit euch, Ich höre und Ich sehe.",
+   "why": "Arabic s3a quotes 20:43, 20:44, 20:46 complete (_meta); old 20:44 dropped 'oder sich fürchten möge'. Bubenheim 20:43-44, 20:46 literal (bracket '(, was geschieht)' removed); 20:45 in Oma's words as in Arabic.",
+   "listen_first": false
+  },
+  "s4a": {
+   "time": "02:44",
+   "old": "Nach der Rettung rief Allah Musa für 40 Nächte zu sich, an den Berg. Bevor Musa ging, sagte er zu Harun, vertritt mich bei meinem Volk. Mach alles richtig und folge nicht denen, die unheilstiften.",
+   "de": "[softly] Nach der Rettung gab Allah Musa eine Verabredung von vierzig Nächten am Berg. Bevor Musa ging, sagte er zu seinem Bruder Harun: Nimm meine Stelle bei meinem Volk ein, sorge für Ordnung und folge nicht dem Weg der Unheilstifter.",
+   "why": "'rief Allah Musa … zu sich, an den Berg' suggests Allah is located at the mountain; the verse says واعدنا = an appointment (Bubenheim 7:142 'Und Wir gaben Musa eine Verabredung … auf vierzig Nächte … Nimm meine Stelle bei meinem Volk ein, sorge für Ordnung und folge nicht dem Weg der Unheilstifter'). Arabic s4a (دعا الله موسى إلى الجبل) → needs_owner.",
+   "listen_first": false
+  },
+  "s4b": {
+   "time": "03:05",
+   "old": "Doch während Musa weg war, machte ein Mann namens Samiri aus dem Goldschmuck der Leute ein goldenes Kalb, das einen laut von sich gab. Und er sagte, das ist euer Gott und viele Leute glaubten ihm.",
+   "de": "[serious] Doch während Musa weg war, machte ein Mann namens Samiri aus dem Goldschmuck der Leute ein goldenes Kalb, das einen Laut von sich gab. Und sie sagten: Das ist euer Gott! [sighs] Und viele Leute folgten ihm.",
+   "why": "Words given to the wrong speaker: 20:88 'Sie sagten: Das ist euer Gott und der Gott Musas' (plural), not Samiri alone – known and still in the published v2. Arabic s4b: وقالوا: هذا إلهكم! واتّبعه كثير من الناس.",
+   "listen_first": false
+  },
+  "s4d": {
+   "time": "03:25",
+   "old": "Du hast Recht, mein Schatz. Und genau das hat Harun gesagt. Er rief, mein Volk, damit werdet ihr nur geprüft. Euer Herr ist der Barmherzige. Folgt mir und hört auf mich. Aber sie sagten, wir hören nicht auf, bis Musa zurückkommt.",
+   "de": "[warmly] Du hast recht, mein Schatz. Und genau das hat Harun gesagt. Allah sagt: Harun hatte ihnen ja bereits zuvor gesagt: O mein Volk, ihr seid damit nur der Versuchung ausgesetzt worden. Gewiss, euer Herr ist der Allerbarmer; so folgt mir und gehorcht meinem Befehl. [softly] Aber sie sagten: Wir werden nicht davon ablassen, uns seiner Andacht hinzugeben, bis Musa zu uns zurückkehrt. [warmly] Das heißt: Sie wollten das Kalb weiter anbeten, bis Musa zurückkommt.",
+   "why": "20:90 tense changed ('werdet geprüft' ≠ فُتنتم, already tempted) and 20:91 cut so a child hears 'we will not stop listening'. Arabic s4d quotes 20:90 and 20:91 complete; Bubenheim literal. Last sentence = explanation of 20:91 only (لن نبرح عليه عاكفين), no new information.",
+   "listen_first": false
+  },
+  "s6a": {
+   "time": "04:59",
+   "old": "Allah lobt die beiden Brüder im Koran. Er sagt, Friede sei auf Musa und Harun. Sie gehörten zu seinen gläubigen Dienern.",
+   "de": "[warmly] Allah lobt die beiden Brüder im Koran. Er sagt: Friede sei auf Musa und Harun! [softly] Sie beide gehören ja zu Unseren gläubigen Dienern.",
+   "why": "Allah's words quoted with 'Seinen' (3rd person) – the verse says إنهما من عبادنا (Bubenheim 37:122 'Sie beide gehören ja zu Unseren gläubigen Dienern'); Arabic s6a quotes 37:120 and 37:122 complete.",
+   "listen_first": false
+  },
+  "s6c": {
+   "time": "05:15",
+   "old": "Ja, als unser Prophet Muhammad, Allah segne ihn und schenke ihn Frieden, einmal auf eine Reise ging, ließ er seinen Cousin Ali zurück, um auf die Familie aufzupassen. Und er sagte zu ihm, Bist du nicht froh, für mich so zu sein wie Harun für Musa? Nur, dass nach mir kein Prophet mehr kommt.",
+   "de": "[chuckles] Ja! Als unser Prophet Muhammad, Allah segne ihn und schenke ihm Frieden, nach Tabuk aufbrach, ließ er seinen Cousin Ali in Madina bei den Frauen und Kindern zurück. [warmly] Und er sagte zu ihm: Bist du nicht zufrieden, für mich so zu sein wie Harun für Musa? Nur dass es nach mir keinen Propheten gibt.",
+   "why": "Grammar 'schenke ihn' (heard by YouTube and local whisper) and inaccurate context: Bukhari 4416: خرج إلى تبوك، واستخلف عليًّا فقال أتخلّفني في الصبيان والنساء؟ قال: ألا ترضى أن تكون مني بمنزلة هارون من موسى، إلا أنه ليس نبي بعدي. Arabic s6c identical in content.",
+   "listen_first": false
+  },
+  "s7b": {
+   "time": "06:01",
+   "old": "Und nächstes Mal erzähl' ich Euch von Dul Kifl, einem Propheten, über den der Koran nur wenige Worte sagt, aber ganz besondere. Und Du, der Du gerade zuschaust, wenn Dir die Geschichte gefallen hat, dann frag Deine Eltern, ob sie unseren Kanal abonnieren. So verpasst Du die nächste Geschichte nicht. Schlaft gut, meine Lieben. Allah beschütze Euch.",
+   "de": "[whispers] Und nächstes Mal erzähle ich euch von Dhul-Kifl… einem Propheten, über den der Koran nur wenige Worte sagt, aber ganz besondere. [pause] [warmly] Und ihr, liebe Väter und Mütter: Abonniert unseren Kanal und teilt diese Geschichten mit denen, die ihr liebt, damit wir gemeinsam die schöne Botschaft des Islam an unsere Kinder weitergeben. [long pause] Schlaft gut, meine Lieben. Allah beschütze euch.",
+   "why": "SERIOUS: Direct call to the watching child to subscribe ('Und du, der du gerade zuschaust … frag deine Eltern …') removed (YouTube Made-for-Kids / channel rule, owner order 29.11.); replaced by the fixed parents' version.",
+   "listen_first": false
+  }
+ },
+ "needs_owner": [
+  "s4a: approved Arabic says دعا اللهُ موسى إلى الجبل أربعين ليلة ('called Musa to the mountain'); 7:142 says واعدنا (appointment). Owner: align Arabic to 7:142 as in the German here?",
+  "s5d (04:39) 7:151 is spoken in a near-literal form ('lass uns in deine Barmherzigkeit eintreten') – meaning correct, not changed.",
+  "Arabic s7b of the mother text still contains the call to the child to subscribe; the dubbed tracks need the same parents' version."
+ ]
+}

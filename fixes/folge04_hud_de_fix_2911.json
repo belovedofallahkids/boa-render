@@ -1,0 +1,94 @@
+{
+ "_note": "Hud 04 – German fix package 29.11.2026. Only changed segments; all others stay as published (uxD2lZZ1cbU). 'old' = published audio as heard by faster-whisper medium (out/transcripts/folge04_hud_published.json); ASR spelling/punctuation kept, so a word in 'old' may be an ASR error. Keys and times per jobs/folge04_hud_v2_keyed.json. Arabic mother text dub/folge04_hud_ar.json (_meta: German v2: Nu→Noah, Elias→Ilyas ×2, 'blieb ruhig und mutig'→'gab nicht auf'). Needs owner approval before recording. | 29.11 owner: the prophet is called 'Prophet Noah' (with 'Prophet') in German.",
+ "voice": "FEM3ZC2atorRe8Nrrq01",
+ "segments": {
+  "s01": {
+   "time": "00:00",
+   "old": "Psst, Noah, Ilyas, was ist stärker als die stärksten Menschen der Welt? Stärker als riesige Burden und hohe Türne. Na, wisst ihr es? Heute erzähle ich es euch. Kommt, kuschelt euch ein.",
+   "de": "[whispers] Psst, Noah, Ilyas, was ist stärker als die stärksten Menschen der Welt? Stärker als riesige Burgen und hohe Türme? [curious] Na, wisst ihr es? [warmly] Heute erzähle ich es euch. Kommt, kuschelt euch ein.",
+   "tts_text": "[whispers] Psst, Noah, Il-jas, was ist stärker als die stärksten Menschen der Welt? Stärker als riesige Burgen und hohe Türme? [curious] Na, wisst ihr es? [warmly] Heute erzähle ich es euch. Kommt, kuschelt euch ein.",
+   "why": "ASR doubt: 'Burden'/'Türne' heard twice (also 03:41) while 'Burgen' is heard correctly at 01:13 – possible TTS mispronunciation. Listen; re-generate only if 'Burden/Türne' is audible. Arabic s01.",
+   "listen_first": true
+  },
+  "s02": {
+   "time": "00:23",
+   "old": "Heute geht es um den Propheten Hut. Friede sei mit ihm.",
+   "de": "[warmly] Heute geht es um den Propheten Hud, Friede sei mit ihm.",
+   "tts_text": "[warmly] Heute geht es um den Propheten Huud, Friede sei mit ihm.",
+   "why": "Name heard as 'Hut' (= hat). Listen; re-generate with tts_text 'Huud' if the long u / d is not audible.",
+   "listen_first": true
+  },
+  "s03": {
+   "time": "00:27",
+   "old": "Nach Nu lebte ein Volk, das hieß Ad. Allah hatte ihnen ganz besondere Gaben geschenkt. Sie waren groß und unglaublich stark.",
+   "de": "[softly] Nach Prophet Noah lebte ein Volk, das hieß Ad. Allah hatte ihnen ganz besondere Gaben geschenkt. Sie waren groß und unglaublich stark.",
+   "why": "Prophet name spoken 'Nu' (known error, TEAM_BRIEFING §10.3). Arabic s03: بعد نوح; 7:69 'nach dem Volk Nuhs'. Order 29.11.: 'Nuh', tts 'Nuuh'.",
+   "listen_first": false
+  },
+  "s06": {
+   "time": "01:06",
+   "old": "Auf jedem Hügel bauten sie hohe Türne nur zum Angeben. Sie bauten mächtige Burgen, als ob sie für immer leben würden. Und sie waren hart und grob zu anderen.",
+   "de": "[serious] Auf jedem Hügel bauten sie hohe Türme, nur zum Angeben. Sie bauten mächtige Burgen, als ob sie für immer leben würden. Und sie waren hart und grob zu anderen.",
+   "why": "ASR doubt 'Türne' (see s01). Content = Arabic s06 / 26:128-130. Listen first.",
+   "listen_first": true
+  },
+  "s08": {
+   "time": "01:30",
+   "old": "Uma, waren sie wirklich soo stark?",
+   "de": "[childlike voice] [curious] Oma, waren sie wirklich sooo stark?",
+   "why": "ASR doubt: 'Oma' heard as 'Uma'. Listen; re-generate only if 'Uma' is audible. Arabic s08.",
+   "listen_first": true,
+   "speaker": "ilyas"
+  },
+  "s09": {
+   "time": "01:34",
+   "old": "Ja, Elias, aber sie hatten etwas vergessen. Allah, der sie erschaffen hat, ist viel stärker als sie.",
+   "de": "[warmly] Ja, Ilyas, aber sie hatten etwas vergessen: Allah, der sie erschaffen hat, ist viel stärker als sie.",
+   "tts_text": "[warmly] Ja, Il-jas, aber sie hatten etwas vergessen: Allah, der sie erschaffen hat, ist viel stärker als sie.",
+   "why": "Child's name spoken 'Elias'. Arabic s09: نعم يا إلياس. 41:15 ✓.",
+   "listen_first": false
+  },
+  "s10": {
+   "time": "01:45",
+   "old": "Da schickte Allah ihnen einen Mann aus ihrem eigenen Volk, den Propheten Hut.",
+   "de": "[warmly] Da schickte Allah ihnen einen Mann aus ihrem eigenen Volk, den Propheten Hud.",
+   "tts_text": "[warmly] Da schickte Allah ihnen einen Mann aus ihrem eigenen Volk, den Propheten Huud.",
+   "why": "Name heard as 'Hut'. Listen; re-generate with tts_text if needed.",
+   "listen_first": true
+  },
+  "s13": {
+   "time": "02:30",
+   "old": "Doch Hat blieb ruhig und mutig. Er sagte, Ich vertraue auf Allah, meinen Herrn und euren Herrn. Es gibt kein Lebewesen, das er nicht in seiner Hand hält.",
+   "de": "[warmly] Doch Hud gab nicht auf. Er sagte: Ich vertraue auf Allah, meinen Herrn und euren Herrn. Es gibt kein Lebewesen, das Er nicht in Seiner Hand hält.",
+   "tts_text": "[warmly] Doch Huud gab nicht auf. Er sagte: Ich vertraue auf Allah, meinen Herrn und euren Herrn. Es gibt kein Lebewesen, das Er nicht in Seiner Hand hält.",
+   "why": "'blieb ruhig und mutig' = unstated feelings, replaced in the Arabic mother text by 'gab nicht auf' (_meta, H55); name heard as 'Hat'. Arabic s13: لكنّ هودًا لم يستسلم. 11:56 in Oma's words.",
+   "listen_first": false
+  },
+  "s17": {
+   "time": "03:25",
+   "old": "Und als der Wind vorbei war, sah man nur noch ihre leeren Häuser. Aber Allah rettete den Propheten Hut und alle, die mit ihm glaubten, mit seiner Barmherzigkeit.",
+   "de": "[softly] Und als der Wind vorbei war, sah man nur noch ihre leeren Häuser. [warmly] Aber Allah rettete den Propheten Hud und alle, die mit ihm glaubten, mit Seiner Barmherzigkeit.",
+   "tts_text": "[softly] Und als der Wind vorbei war, sah man nur noch ihre leeren Häuser. [warmly] Aber Allah rettete den Propheten Huud und alle, die mit ihm glaubten, mit Seiner Barmherzigkeit.",
+   "why": "Name heard as 'Hut'. Text = Arabic s17 (46:25, 11:58). Listen; re-generate with tts_text if needed.",
+   "listen_first": true
+  },
+  "s18": {
+   "time": "03:41",
+   "old": "Die stärksten Burden und die höchsten Türne konnten das Volk Ad nicht schützen. Nur Allah beschützt.",
+   "de": "[softly] Die stärksten Burgen und die höchsten Türme konnten das Volk Ad nicht schützen. Nur Allah beschützt.",
+   "why": "ASR doubt 'Burden/Türne' (see s01). Arabic s18. Listen first.",
+   "listen_first": true
+  },
+  "s19": {
+   "time": "03:52",
+   "old": "Noah? Elias? Sie schlafen schon.",
+   "de": "[whispers] Noah? Ilyas? Sie schlafen schon.",
+   "tts_text": "[whispers] Noah? Il-jas? Sie schlafen schon.",
+   "why": "Child's name spoken 'Elias'. Arabic s19.",
+   "listen_first": false
+  }
+ },
+ "needs_owner": [
+  "NAME CONFLICT: names/names.json (owner 25.10.2026) says the prophet Nuh is called 'Noah' in German like the child; the order of 29.11. says the prophet is never 'Noah'. These fix packages follow the order of 29.11. (prophet = 'Nuh', tts 'Nuuh' so the TTS does not say 'Nu'). Owner please confirm and update names.json; record a names test line first (H37)."
+ ]
+}

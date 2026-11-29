@@ -1,0 +1,95 @@
+{
+ "_note": "Idris 02 – German fix package 29.11.2026. Only changed segments; all others stay as published (8aFWSLdqUAE). 'old' = published audio as heard by faster-whisper medium (out/transcripts/folge02_idris_published.json); ASR spelling/punctuation kept, so a word in 'old' may be an ASR error. Keys and times per jobs/folge02_idris_v2_keyed.json. Arabic mother text dub/folge02_idris_ar.json (_meta: German v2: Elias→Ilyas, 'voller Liebe und Freude' and 'darum' removed, 19:56/19:57 complete, Bukhari 3207/3887). Bubenheim deu-frankbubenheima, brackets removed. Needs owner approval before recording. | 29.11 owner: the prophet is called 'Prophet Noah' (with 'Prophet') in German.",
+ "voice": "FEM3ZC2atorRe8Nrrq01",
+ "segments": {
+  "s04": {
+   "time": "00:37",
+   "old": "Mein kleiner Ilyas. Idris war etwas noch viel Besseres. Hört gut zu.",
+   "de": "[warmly] Mein kleiner Ilyas, Idris war jemand noch viel Besseres. [softly] Hört gut zu.",
+   "tts_text": "[warmly] Mein kleiner Il-jas, Idris war jemand noch viel Besseres. [softly] Hört gut zu.",
+   "why": "'etwas' used for a person (a prophet) → 'jemand'; meaning of Arabic s04 kept (H60).",
+   "listen_first": false
+  },
+  "s05": {
+   "time": "00:47",
+   "old": "Im Koran sagt Allah über ihn. Er war ein Mensch der Wahrheit. Und ein Prophet.",
+   "de": "[softly] Allah sagt über ihn im Koran: Und gedenke im Buch Idris’. Er war ein Wahrhaftiger und Prophet.",
+   "why": "Arabic s05 quotes 19:56 complete (_meta 'complete verses 19:56, 19:57'). Bubenheim 19:56: 'Und gedenke im Buch Idris’. Er war ein Wahrhaftiger und Prophet'.",
+   "listen_first": false
+  },
+  "s06": {
+   "time": "00:58",
+   "old": "Das heißt, Idris hat immer die Wahrheit gesagt. Immer. Auch wenn es schwer war. Und er hat den Menschen von Allah erzählt.",
+   "de": "[warmly] Das heißt: Idris hat immer die Wahrheit gesagt. Immer. Und er war ein Prophet, der den Menschen von Allah erzählt hat.",
+   "why": "'Auch wenn es schwer war' is not in the source and not in the approved Arabic s06 (يعني: كان إدريس يقول الصدق دائمًا. دائمًا. وكان نبيًّا يعرّف الناس بالله) – H55 no addition.",
+   "listen_first": false
+  },
+  "s09": {
+   "time": "01:32",
+   "old": "Und Allah sagt, er gehörte zu den Rechtschaffenden. Und Allah nahm ihn in seine Barmherzigkeit auf.",
+   "de": "[softly] Und Allah sagt: Er gehörte zu den Rechtschaffenen. Und Allah ließ ihn in Seine Barmherzigkeit eingehen.",
+   "why": "'Rechtschaffenden' is not a German word. Bubenheim 21:86: 'Und Wir ließen sie in Unsere Barmherzigkeit eingehen. Gewiß, sie gehören zu den Rechtschaffenen'. Arabic s09 (reported speech).",
+   "listen_first": false
+  },
+  "s10": {
+   "time": "01:41",
+   "old": "Und dann sagt Allah etwas ganz Besonderes. Wir haben ihn an einen hohen Ort erhoben. Einen hohen Ort.",
+   "de": "[warmly] Und dann sagt Allah etwas ganz Besonderes: Und Wir hoben ihn zu einem hohen Ort empor. [softly] Zu einem hohen Ort.",
+   "why": "Arabic s10 quotes 19:57 complete. Bubenheim 19:57: 'Und Wir hoben ihn zu einem hohen Ort empor'.",
+   "listen_first": false
+  },
+  "s12": {
+   "time": "02:01",
+   "old": "Viel, viel höher nur.",
+   "de": "[warmly] Viel, viel höher.",
+   "why": "ASR doubt only: 'nur' may be a mishearing of 'noch'. Arabic s12: أعلى بكثير جدًّا. Listen; re-record only if 'nur' is really spoken.",
+   "listen_first": true
+  },
+  "s13": {
+   "time": "02:04",
+   "old": "Unser Prophet Muhammad, Friede sei mit ihm, hat es uns erzählt. In der wundersamen Nacht, als er durch die Himmel reiste, traf er den Propheten Idris im vierten Himmel.",
+   "de": "[warmly] Unser Prophet Muhammad, Allah segne ihn und schenke ihm Frieden, hat es uns erzählt: In der wundersamen Nacht, als er durch die Himmel reiste, traf er den Propheten Idris im vierten Himmel.",
+   "why": "Arabic s13 has صلى الله عليه وسلم (house wording from ep. 10 on: 'Allah segne ihn und schenke ihm Frieden'). Fourth heaven: Bukhari 3207 (Idris, then the fifth heaven) ✓.",
+   "listen_first": false
+  },
+  "s14": {
+   "time": "02:21",
+   "old": "Und wisst Ihr, was Idris zu ihm gesagt hat? Er sagte, Willkommen du guter Bruder und guter Prophet.",
+   "de": "[curious] Und wisst ihr, was Idris zu ihm gesagt hat? [warmly] Er sagte: Willkommen, du rechtschaffener Bruder und rechtschaffener Prophet!",
+   "why": "Bukhari 3887: مرحبا بالأخ الصالح والنبي الصالح (al-salih = rechtschaffen, as in 21:86). Arabic s14 identical.",
+   "listen_first": false
+  },
+  "s15": {
+   "time": "02:35",
+   "old": "Stellt Euch das vor. Zwei Propheten begrüßen sich im Himmel, voller Liebe und Freude.",
+   "de": "[softly] Stellt euch das vor: Zwei Propheten begrüßen sich im Himmel.",
+   "why": "'voller Liebe und Freude' = unstated feelings, removed in the Arabic mother text (_meta, H55). Arabic s15: تخيّلا ذلك: نبيّان يسلّم أحدهما على الآخر في السماء.",
+   "listen_first": false
+  },
+  "s17": {
+   "time": "02:57",
+   "old": "Er war ehrlich. Er war geduldig. Er war gut. Und darum hat Allah ihn so hoch erhoben.",
+   "de": "[warmly] Er war ehrlich. Er war geduldig. Er war rechtschaffen. Und Allah hob ihn zu einem hohen Ort empor.",
+   "why": "'darum' presents a reason the source does not give (19:56-57 only state both facts); removed in Arabic (_meta). Arabic s17: كان صادقًا. كان صابرًا. كان صالحًا. ورفعه الله مكانًا عاليًا.",
+   "listen_first": false
+  },
+  "s18": {
+   "time": "03:08",
+   "old": "Noah, Elias? Sie schlafen schon.",
+   "de": "[whispers] Noah? Ilyas? Sie schlafen schon.",
+   "tts_text": "[whispers] Noah? Il-jas? Sie schlafen schon.",
+   "why": "Child's name spoken 'Elias' (names.json: never). Arabic s18.",
+   "listen_first": false
+  },
+  "s19": {
+   "time": "03:13",
+   "old": "Schlaft gut, meine kleinen Sterne. Und denkt daran. Wer immer die Wahrheit sagt und geduldig ist, den liebt Allah.",
+   "de": "[softly] Schlaft gut, meine kleinen Sterne, und denkt daran: Sagt immer die Wahrheit und seid geduldig, denn Allah liebt die Geduldigen.",
+   "why": "Follows Arabic s19 (قولا الصدق دائمًا واصبرا، فالله يحب الصابرين); 'Allah liebt die Standhaften/Geduldigen' = 3:146. Old line promised Allah's love for a combination the source does not state in that form.",
+   "listen_first": false
+  }
+ },
+ "needs_owner": [
+  "NAME CONFLICT: names/names.json (owner 25.10.2026) says the prophet Nuh is called 'Noah' in German like the child; the order of 29.11. says the prophet is never 'Noah'. These fix packages follow the order of 29.11. (prophet = 'Nuh', tts 'Nuuh' so the TTS does not say 'Nu'). Owner please confirm and update names.json; record a names test line first (H37). Ep. 2 s20 (03:25) says 'vom Propheten Nuh' – kept (matches the 29.11. order); the Arabic _meta (Nuh→Noah, v2) points the other way."
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "_note": "Lut 07 – German fix package 29.11.2026 for O2CZZcXuBa0 (meta/folge07_lut.json lists hgWdgTbuYwg – the reviewer checked O2CZZcXuBa0). No full written German text of the published audio exists in the repo (dub/align/folge07_lut_de_keys.json has only the first words of each key; the Notion 'Full Script' was not opened). 'old' = the published passage as quoted from the YouTube auto-captions in the review (scratchpad textreview_7-12.md), so spelling may be ASR. Keys and times per jobs/folge07_lut_v3_keyed.json; 'de' follows the approved Arabic mother text dub/folge07_lut_ar.json (v2 06.11.2026) for that key. Where 'old' is marked 'key …', replace the whole key; otherwise replace only the quoted sentence(s). Bubenheim deu-frankbubenheima, brackets removed. Needs owner approval before recording.",
+ "voice": "FEM3ZC2atorRe8Nrrq01",
+ "segments": {
+  "s1a": {
+   "time": "00:00",
+   "old": "Pst Noah Elias. Stellt euch vor, drei geheimnisvolle Gäste klopfen an eine Tür.",
+   "de": "[whispers] Psst… Noah, Ilyas. [curious] Stellt euch vor: Geheimnisvolle Gäste klopfen an eine Tür.",
+   "tts_text": "[whispers] Psst… Noah, Il-jas. [curious] Stellt euch vor: Geheimnisvolle Gäste klopfen an eine Tür.",
+   "why": "SERIOUS: the number 'drei' is in no verse or authentic hadith (Israiliyyat/tafsir; 51:25, 15:52, 11:69 give no number); removed in Arabic s1a (_meta 'no «three» guests'). Name heard 'Elias' (ASR; re-recorded anyway with tts_text). Arabic s1a: هُس. نُوحُ، إلياس. تخيّلا ضيوفًا غامضين يطرقون بابًا – knocking kept as in Arabic (see needs_owner). Replace only these two sentences; the rest of s1a stays.",
+   "listen_first": false
+  },
+  "s2a": {
+   "time": "00:50",
+   "old": "…bei ihren Treffen taten sie Böses und lachten auch noch darüber.",
+   "de": "…und bei ihren Treffen taten sie Böses.",
+   "why": "'und lachten auch noch darüber' is not in the verse (29:29 'und begeht in euren Zusammenkünften das Verwerfliche'); removed in Arabic s2a (_meta 'no «and laughed about it»').",
+   "listen_first": false
+  },
+  "s2d": {
+   "time": "01:27",
+   "old": "Nein. Sie lachten ihn aus und riefen: Werft Lut … (key s2d, 01:25–01:38)",
+   "de": "[serious] Nein. Sie sagten: Vertreibt die Sippe Luts aus eurer Stadt! Das sind Menschen, die sich rein halten.",
+   "why": "'Sie lachten ihn aus' not stated; removed in Arabic (_meta 's2d سخروا منه removed'). Arabic s2d: لا. بل قالوا: أخرجوا آل لوط من قريتكم، إنهم أناس يتطهّرون = Bubenheim 27:56 'Vertreibt die Sippe Luts aus eurer Stadt! Das sind Menschen, die sich rein halten'. Replace the whole key s2d.",
+   "listen_first": false
+  },
+  "s4b": {
+   "time": "03:26",
+   "old": "Lot stellte sich vor seine Gäste und rief …",
+   "de": "[serious] Lut sagte zu ihnen: Fürchtet Allah und stürzt mich nicht um meiner Gäste willen in Schande! Gibt es denn unter euch keinen besonnenen Mann?",
+   "why": "'stellte sich vor seine Gäste' = added detail (_meta s4b «فوقف لوط أمام ضيوفه» → «فقال لهم لوط»); name heard 'Lot'. Arabic s4b: فقال لهم لوط: اتقوا الله ولا تخزوني في ضيفي، أليس منكم رجل رشيد؟ = clauses of Bubenheim 11:78 ('So fürchtet Allah und stürzt mich nicht um meiner Gäste willen in Schande! Gibt es denn unter euch keinen besonnenen Mann'). Replace from 'Lot stellte sich' to the end of Lut's words in key s4b.",
+   "listen_first": false
+  },
+  "s4d": {
+   "time": "03:43",
+   "old": "Da sagten die Engel ganz ruhig: … Verlass die Stadt heute Nacht mit deiner Familie. Und keiner von euch soll sich umdrehen. (key s4d, 03:47–04:07)",
+   "de": "[warmly] Da sagten die Engel: O Lut, wir sind die Gesandten deines Herrn. Sie werden nicht zu dir gelangen. [softly] So zieh mit deinen Angehörigen in einem Teil der Nacht fort, und niemand von euch soll sich umwenden, außer deiner Frau! Gewiss, es wird sie treffen, was jene trifft. Der ihnen versprochene Zeitpunkt ist der Tagesanbruch. Ist nicht der Tagesanbruch schon nahe?",
+   "why": "Verse cut: 'außer deiner Frau' missing, so the command sounds without exception; 'ganz ruhig' added. Arabic s4d quotes 11:81 complete (_meta fix_01_11). Bubenheim 11:81 literal. Replace the whole key s4d.",
+   "listen_first": false
+  },
+  "s5a": {
+   "time": "04:07",
+   "old": "Mitten in der Nacht gingen Lot und seine Familie ganz leise los. (key s5a, 04:07–04:24)",
+   "de": "[whispers] Da zogen Lut und seine Familie in der Nacht fort, so wie es ihnen befohlen war, außer seiner Frau.",
+   "why": "'Mitten in der Nacht' / 'ganz leise' not stated: 11:81 'in einem Teil der Nacht', 54:34 'im letzten Teil der Nacht'. Arabic s5a (_meta): فخرج لوطٌ وأهله ليلًا كما أُمروا، إلا امرأته. Replace the whole key s5a.",
+   "listen_first": false
+  },
+  "s5d": {
+   "time": "04:52",
+   "old": "Ja, mein Schatz. Allah hatte ihnen viel Zeit gegeben, sich zu bessern. (key s5d, 04:52–05:13)",
+   "de": "[softly] Ja, mein Schatz. Lut hatte sie gewarnt, aber sie wollten nicht hören. [warmly] Und Allah rettete Lut und alle, die mit ihm glaubten.",
+   "why": "Length of respite not stated (54:36 mentions only the warning); removed in Arabic (_meta 's5d أمهلهم الله طويلًا removed'). Arabic s5d: نعم يا حبيبي. حذّرهم لوط، لكنهم لم يريدوا أن يسمعوا. ونجّى الله لوطًا والذين آمنوا معه. Replace the whole key s5d.",
+   "listen_first": false
+  },
+  "s6a": {
+   "time": "05:13",
+   "old": "Allah rettete Lot, weil er treu und mutig war. Er sagte das Gute, auch als alle anderen ihn auslachten. (key s6a, 05:13–05:34)",
+   "de": "[warmly] Allah sagt über Lut: Und Wir ließen ihn in Unsere Barmherzigkeit eingehen. Gewiss, er gehört zu den Rechtschaffenen. [softly] Er sagte die Wahrheit, und er schützte seine Gäste, so wie es ein großzügiger Gastgeber tut.",
+   "why": "'weil er treu und mutig war' = invented reason; 'auslachten' not stated. Arabic s6a (_meta 'reasons replaced by al-Anbiya 75 verbatim'): Bubenheim 21:75 'Und Wir ließen ihn in Unsere Barmherzigkeit eingehen. Gewiß, er gehört zu den Rechtschaffenen' + قال الحق، وحمى ضيوفه كما يفعل المضيف الكريم (11:78). Replace the whole key s6a.",
+   "listen_first": false
+  },
+  "s7b": {
+   "time": "06:16",
+   "old": "Und du, der du gerade zuschaust: Wenn dir die Geschichte gefallen hat, dann frag deine Eltern, ob sie unseren Kanal abonnieren. So verpasst du die nächste Geschichte nicht.",
+   "de": "[warmly] Und ihr, liebe Väter und Mütter: Abonniert unseren Kanal und teilt diese Geschichten mit denen, die ihr liebt, damit wir gemeinsam die schöne Botschaft des Islam an unsere Kinder weitergeben.",
+   "why": "SERIOUS: Direct call to the watching child to subscribe ('Und du, der du gerade zuschaust … frag deine Eltern …') removed (YouTube Made-for-Kids / channel rule, owner order 29.11.); replaced by the fixed parents' version. 'old' = the standard closing wording (ep. 8/10–18 scripts); the rest of s7b ('Und nächstes Mal …', 'Schlaft gut …') stays.",
+   "listen_first": false
+  },
+  "02:36": {
+   "time": "02:36",
+   "old": "Lot / Lots (02:36–05:10, after 'Lut' until 01:27)",
+   "de": "Lut / Luts",
+   "why": "ASR doubt: YouTube captions switch from 'Lut' to 'Lot' at 02:36 and stay there; the TTS may say 'Lot'. Listen to 02:36–05:10; keys s4b, s4d, s5a, s6a are re-recorded anyway – check the remaining keys (s3e, s4a, s5b) and re-generate only if 'Lot' is audible.",
+   "listen_first": true
+  }
+ },
+ "needs_owner": [
+  "s1a 'klopfen an eine Tür' – reviewer: knocking is invented (51:25 'Als sie bei ihm eintraten'). NOT changed: approved Arabic s1a keeps يطرقون بابًا (framed as 'stellt euch vor'). Owner: keep as announced imagination, or change Arabic + German to 'kommen zu Besuch'?",
+  "s2a fix_01_11 (al-A'raf 7:80, the sin in child-appropriate words) exists in Arabic; whether the published German s2a already has it cannot be checked without the full German text (Notion). Not changed.",
+  "Arabic s7b of the mother text still contains the call to the child to subscribe; the dubbed tracks need the same parents' version."
+ ]
+}

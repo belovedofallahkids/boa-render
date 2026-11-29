@@ -1,0 +1,47 @@
+{
+ "_note": "Dhul-Kifl 16 – German fix package 29.11.2026 for mfIgtD9hTl8. 'old' = exact TTS text in scripts/folge16_dhulkifl.json (matches the recording, local transcript out/transcripts/folge16_dhulkifl_ton.json); times from that transcript (±2 s). Arabic mother text dub/folge16_dhulkifl_ar.json. Bubenheim deu-frankbubenheima. Only changed segments. Needs owner approval before recording.",
+ "voice": "FEM3ZC2atorRe8Nrrq01",
+ "segments": {
+  "s1a": {
+   "time": "00:00",
+   "old": "[whispers] Noah… Ilyas… heute habe ich ein kleines Rätsel für euch. [curious] Es gibt einen Propheten, über den der Koran nur ganz wenige Worte sagt. Aber diese Worte sind ein riesiges Lob. Wisst ihr, wen ich meine?",
+   "de": "[whispers] Noah… Ilyas… heute habe ich ein kleines Rätsel für euch. [curious] Es gibt einen Propheten, über den der Koran nur ganz wenige Worte sagt. Aber diese Worte sind ein riesiges Lob. Wisst ihr, wen ich meine?",
+   "tts_text": "[whispers] Noah… Il-jas… heute habe ich ein kleines Rätsel für euch. [curious] Es gibt einen Propheten, über den der Koran nur ganz wenige Worte sagt. Aber diese Worte sind ein riesiges Lob. Wisst ihr, wen ich meine?",
+   "why": "ASR doubt: unprompted ASR (YouTube captions) hears 'Elias' at the opening; the prompted local transcript writes 'Ilyas'. Listen; if 'Elias' is audible, re-generate this text with tts_text.",
+   "listen_first": true
+  },
+  "s2b": {
+   "time": "01:01",
+   "old": "[warmly] Und an einer anderen Stelle sagt Allah: Und gedenke Ismails, Al-Yasas und Dhul-Kifls. Alle gehörten zu den Besten.",
+   "de": "[warmly] Und an einer anderen Stelle sagt Allah: Und gedenke Ismails, Alyasa's und Dhul-Kifls. Alle gehören zu den Besten.",
+   "tts_text": "[warmly] Und an einer anderen Stelle sagt Allah: Und gedenke Ismails, Al-Jasaas und Dhul-Kifls. Alle gehören zu den Besten.",
+   "why": "ASR doubt: YouTube hears 'Eliassas' for 'Al-Yasas' – a child may mix Al-Yasa' (اليسع) with Ilyas. Bubenheim 38:48 literal ('Und gedenke Isma’ils, Alyasa’s und Du’l-Kifls. Alle gehören zu den Besten'), tts_text 'Al-Jasa'. Listen; re-generate only if the name is unclear.",
+   "listen_first": true
+  },
+  "s5a": {
+   "time": "03:20",
+   "old": "[softly] Weißt du, manche Leute erzählen über Dhul-Kifl lange Geschichten. Aber für viele davon gibt es keine sicheren Quellen. [warmly] Und was wir nicht sicher wissen, das erfinden wir nicht.",
+   "de": "[softly] Wisst ihr, manche Leute erzählen über Dhul-Kifl lange Geschichten. Aber für viele davon gibt es keine sicheren Quellen. [warmly] Und was wir nicht sicher wissen, das erfinden wir nicht.",
+   "why": "Singular 'Weißt du' while both children are in bed → plural (order 29.11.; Arabic s5a تعرف, H60).",
+   "listen_first": false
+  },
+  "s6a": {
+   "time": "04:03",
+   "old": "[whispers] Oh… sie schlafen schon. [softly] [slowly] Meine Lieben… seid geduldig wie Dhul-Kifl, wenn etwas schwer ist oder lange dauert. Tut Gutes, auch wenn niemand zuschaut. Und erzählt nur, was ihr sicher wisst.",
+   "de": "[whispers] Oh… sie schlafen schon. [softly] [slowly] Meine Lieben… seid geduldig wie Dhul-Kifl, wenn etwas schwer ist oder lange dauert. Tut Gutes, auch wenn niemand zuschaut. Und erzählt nur, was ihr sicher wisst.",
+   "why": "ASR doubt: YouTube hears 'wie Dulkiffel'; the local transcript hears 'Zul-Kifl'. Listen; re-generate only if the name is distorted.",
+   "listen_first": true
+  },
+  "s6b": {
+   "time": "04:25",
+   "old": "[whispers] Und nächstes Mal erzähle ich euch von Dawud… einem Propheten mit einer wunderschönen Stimme, mit dem sogar die Berge und die Vögel Allah lobten. [pause] Und du, der du gerade zuschaust: Wenn dir die Geschichte gefallen hat, dann frag deine Eltern, ob sie unseren Kanal abonnieren. So verpasst du die nächste Geschichte nicht. [long pause] Schlaft gut, meine Lieben. Allah beschütze euch.",
+   "de": "[whispers] Und nächstes Mal erzähle ich euch von Dawud… einem Propheten mit einer wunderschönen Stimme, mit dem sogar die Berge und die Vögel Allah lobten. [pause] [warmly] Und ihr, liebe Väter und Mütter: Abonniert unseren Kanal und teilt diese Geschichten mit denen, die ihr liebt, damit wir gemeinsam die schöne Botschaft des Islam an unsere Kinder weitergeben. [long pause] Schlaft gut, meine Lieben. Allah beschütze euch.",
+   "why": "SERIOUS: Direct call to the watching child to subscribe ('Und du, der du gerade zuschaust … frag deine Eltern …') removed (YouTube Made-for-Kids / channel rule, owner order 29.11.); replaced by the fixed parents' version. (YouTube also heard 'von der Wut' for 'von Dawud' – re-generated anyway.)",
+   "listen_first": false
+  }
+ },
+ "needs_owner": [
+  "Prophethood of Dhul-Kifl: the episode says 'Prophet Dhul-Kifl' with certainty while scholars differ (most: a prophet; some: a righteous man); 21:85-86 and 38:48 do not state it explicitly, and the episode teaches 'what we do not know for sure we do not invent'. NOT changed: approved Arabic s1c says النبي ذو الكفل. Owner: keep, or say 'Die meisten Gelehrten sagen: Dhul-Kifl war ein Prophet' (Arabic + German)?",
+  "Arabic s6b of the mother text still contains the call to the child to subscribe; the dubbed tracks need the same parents' version."
+ ]
+}

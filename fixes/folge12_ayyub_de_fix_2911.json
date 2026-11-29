@@ -1,0 +1,63 @@
+{
+ "_note": "Ayyub 12 – German fix package 29.11.2026 for x40FMezIaRA. 'old' = the exact TTS text of the published recording (tools/folgen10_14_skripte.json key '12'); times from the whisper transcript out/transcripts/folge12_ayyub_roh.json (±2 s). 'de' follows the approved Arabic mother text dub/folge12_ayyub_ar.json for that key (no _meta in that file). Bubenheim deu-frankbubenheima (fawazahmed0/quran-api), brackets removed, modern spelling. Only changed segments; everything else stays as published. Needs owner approval before recording with Oma voice; child lines with the child voice named in 'speaker'. Hadith checked: ara-tirmidhi 2396/2398, ara-bukhari 5641, 279.",
+ "voice": "FEM3ZC2atorRe8Nrrq01",
+ "segments": {
+  "s1c": {
+   "time": "00:21",
+   "old": "[warmly] Oh, mein Schatz. Kuschelt euch ein… [softly] Heute erzähle ich euch von einem Propheten, der nicht nur ein paar Tage krank war, sondern viele, viele Jahre: Prophet Ayyub, Friede sei mit ihm.",
+   "de": "[warmly] Oh, mein Schatz. Kuschelt euch ein… [softly] Heute erzähle ich euch von einem Propheten, der sehr, sehr krank wurde und geduldig blieb: Prophet Ayyub, Friede sei mit ihm.",
+   "why": "'viele, viele Jahre' = duration not stated in Qur'an (21:83-84, 38:41-44) or Bukhari; removed in Arabic s1c (نبيّ مرض مرضًا شديدًا، وكان صابرًا) – H55 no durations.",
+   "listen_first": false
+  },
+  "s2a": {
+   "time": "00:43",
+   "old": "[warmly] Allah hatte Ayyub eine Familie und viele gute Dinge geschenkt. Und Ayyub diente Allah treu. [softly] Doch dann kam eine große Prüfung. Ayyub verlor vieles, was er liebte. Und er wurde sehr krank, so krank, dass er viele Jahre lang nicht gesund wurde.",
+   "de": "[warmly] Ayyub hatte eine Familie, die er liebte, und er diente Allah aufrichtig. [softly] Doch dann kam eine große Prüfung: Ihm widerfuhr großes Unheil, und er wurde sehr, sehr krank.",
+   "why": "'verlor vieles' and 'viele Jahre lang' are not stated; Arabic s2a: أصابه ضُرٌّ شديد، ومرض مرضًا شديدًا، شديدًا جدًّا (21:83 'Mir ist gewiß Unheil widerfahren').",
+   "listen_first": false
+  },
+  "s2b": {
+   "time": "01:09",
+   "old": "[childlike voice] [sad] Viele Jahre? Warum lässt Allah einen Propheten so krank werden?",
+   "de": "[childlike voice] [sad] So krank? Warum lässt Allah einen Propheten so krank werden?",
+   "why": "Child line follows the corrected s2a (no 'viele Jahre'); Arabic s2b: مرضٌ شديد؟ لماذا يجعل الله نبيًّا يمرض هكذا؟",
+   "listen_first": false,
+   "speaker": "ilyas"
+  },
+  "s2c": {
+   "time": "01:16",
+   "old": "[warmly] Das ist eine sehr gute Frage, mein Schatz. Unser Prophet Muhammad, Allah segne ihn und schenke ihm Frieden, sagte: Die Propheten werden am schwersten geprüft. Und wenn Allah Menschen liebt, dann prüft Er sie. Wer geduldig ist, bekommt eine große Belohnung. [softly] Und er sagte auch: Wenn ein Muslim krank oder müde ist, dann wischt Allah dadurch seine Fehler weg.",
+   "de": "[warmly] Das ist eine sehr gute Frage, mein Schatz. Unser Prophet Muhammad, Allah segne ihn und schenke ihm Frieden, wurde gefragt: Welche Menschen werden am schwersten geprüft? Er sagte: Die Propheten, dann die Besten nach ihnen, und dann die Besten nach diesen. [softly] Und er sagte: Je größer die Prüfung, desto größer der Lohn. Wenn Allah Menschen liebt, dann prüft Er sie. Wer zufrieden ist, über den ist Allah zufrieden. Und wer sich ärgert, über den ärgert sich Allah. [warmly] Und er hat uns erzählt: Wenn einen Muslim Müdigkeit, Krankheit, Sorge oder Traurigkeit trifft, sogar ein Dorn, der ihn sticht, dann wischt Allah dadurch seine Fehler weg.",
+   "why": "The hadith's condition is contentment (فمن رضي فله الرضا), not 'Wer geduldig ist, bekommt eine große Belohnung'. Arabic s2c: Tirmidhi 2398 (الأنبياء ثم الأمثل فالأمثل, hasan sahih), Tirmidhi 2396 (إن عظم الجزاء مع عظم البلاء … فمن رضي فله الرضا ومن سخط فله السخط, hasan gharib), Bukhari 5641 (نصب، وصب، هم، حزن … حتى الشوكة يشاكها إلا كفّر الله بها من خطاياه). Grade of 2396 → needs_owner.",
+   "listen_first": false
+  },
+  "s3a": {
+   "time": "01:52",
+   "old": "[softly] Fast alle Menschen blieben weg von Ayyub. Nur ganz wenige kamen noch zu ihm, und seine Frau kümmerte sich um ihn.",
+   "de": "[softly] Wenn ein Mensch krank ist, freut er sich sehr, wenn ihn jemand besucht und nach ihm fragt.",
+   "why": "Arabic s3a replaces the unsourced-in-the-text claim 'Fast alle Menschen blieben weg … seine Frau kümmerte sich um ihn' (reviewer: only in Ibn Hibban 2898 / al-Hakim, not quoted with a source) by a general sentence: عندما يمرض الإنسان، يفرح كثيرًا إذا زاره أحد وسأل عنه.",
+   "listen_first": false
+  },
+  "s3b": {
+   "time": "02:04",
+   "old": "[childlike voice] [sad] Das ist aber gemein! Warum hat ihn keiner besucht?",
+   "de": "[childlike voice] [softly] Ich mag es, wenn mich jemand besucht, wenn ich krank bin!",
+   "why": "Child line follows the corrected s3a; Arabic s3b: أنا أحبّ أن يزورني أحد عندما أمرض!",
+   "listen_first": false,
+   "speaker": "noah"
+  },
+  "s7b": {
+   "time": "06:10",
+   "old": "[whispers] Und nächstes Mal erzähle ich euch von Shuaib… und von Leuten, die beim Wiegen und Messen geschummelt haben. [pause] Und du, der du gerade zuschaust: Wenn dir die Geschichte gefallen hat, dann frag deine Eltern, ob sie unseren Kanal abonnieren. So verpasst du die nächste Geschichte nicht. [long pause] Schlaft gut, meine Lieben. Allah beschütze euch.",
+   "de": "[whispers] Und nächstes Mal erzähle ich euch von Shuaib… und von Leuten, die beim Wiegen und Messen geschummelt haben. [pause] [warmly] Und ihr, liebe Väter und Mütter: Abonniert unseren Kanal und teilt diese Geschichten mit denen, die ihr liebt, damit wir gemeinsam die schöne Botschaft des Islam an unsere Kinder weitergeben. [long pause] Schlaft gut, meine Lieben. Allah beschütze euch.",
+   "why": "SERIOUS: Direct call to the watching child to subscribe ('Und du, der du gerade zuschaust … frag deine Eltern …') removed (YouTube Made-for-Kids / channel rule, owner order 29.11.); replaced by the fixed parents' version. Teaser sentence unchanged.",
+   "listen_first": false
+  }
+ },
+ "needs_owner": [
+  "s2c: Tirmidhi 2396 is graded 'hasan gharib' by at-Tirmidhi himself (weaker than Bukhari); the approved Arabic uses it. Owner: keep, or keep only Tirmidhi 2398 + Bukhari 5641?",
+  "s3a: the published sentence about people staying away from Ayyub has a basis (Ibn Hibban 2898, al-Hakim; graded sahih by al-Albani, as-Sahiha 17) but was not checked via API; the approved Arabic removed it, this package follows the Arabic. Owner: restore with the source named?",
+  "Arabic quotes complete verses where the German paraphrases (not changed): s4a 21:83, s5a 38:42, s5b 21:84. Owner: align later?",
+  "Arabic s7b of the mother text still contains the call to the child to subscribe; the dubbed tracks need the same parents' version."
+ ]
+}

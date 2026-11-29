@@ -1,0 +1,47 @@
+{
+ "_note": "Shuaib 13 – German fix package 29.11.2026 for _vrFYGpWaQE. 'old' = the exact TTS text of the published recording (tools/folgen10_14_skripte.json key '13'); times from the whisper transcript out/transcripts/folge13_shuaib_roh.json (±2 s). 'de' follows the approved Arabic mother text dub/folge13_shuaib_ar.json for that key (no _meta in that file). Bubenheim deu-frankbubenheima (fawazahmed0/quran-api), brackets removed, modern spelling. Only changed segments; everything else stays as published. Needs owner approval before recording with Oma voice; child lines with the child voice named in 'speaker'.",
+ "voice": "FEM3ZC2atorRe8Nrrq01",
+ "segments": {
+  "s1a": {
+   "time": "00:00",
+   "old": "[whispers] Noah… Ilyas… stellt euch vor: Ihr teilt euch eine Tafel Schokolade. Jeder soll gleich viel bekommen. [curious] Aber einer nimmt heimlich ein Stück mehr. Ist das fair?",
+   "de": "[whispers] Noah… Ilyas… stellt euch vor: Ihr teilt euch eine Tafel Schokolade. Jeder soll gleich viel bekommen. [curious] Aber einer nimmt heimlich ein Stück mehr. Ist das fair?",
+   "tts_text": "[whispers] Noah… Il-jas… stellt euch vor: Ihr teilt euch eine Tafel Schokolade. Jeder soll gleich viel bekommen. [curious] Aber einer nimmt heimlich ein Stück mehr. Ist das fair?",
+   "why": "ASR doubt: unprompted ASR (YouTube, whisper medium/small) hears 'Elias' at the opening; the prompted transcript writes 'Ilyas'. Listen; if 'Elias' is audible, re-generate this text with tts_text.",
+   "listen_first": true
+  },
+  "s2a": {
+   "time": "00:38",
+   "old": "[warmly] In Madyan gab es viele Händler, und Allah hatte den Leuten viel Gutes geschenkt. [serious] Aber sie beteten nicht Allah allein an. Und sie schummelten beim Wiegen und Messen. Wenn sie etwas verkauften, gaben sie den Leuten weniger, als ihnen zustand.",
+   "de": "[serious] Die Leute von Madyan beteten nicht Allah allein an. Und sie schummelten beim Wiegen und Messen: Wenn sie etwas verkauften, gaben sie den Leuten weniger, als ihnen zustand.",
+   "why": "'In Madyan gab es viele Händler' = detail not stated (7:85, 11:84 speak only of measure and weight); Arabic s2a has neither it nor 'Allah hatte den Leuten viel Gutes geschenkt': كان أهل مدين لا يعبدون الله وحده. وكانوا يغشّون في الوزن والمكيال …",
+   "listen_first": false
+  },
+  "s5a": {
+   "time": "02:58",
+   "old": "[serious] Doch die Mächtigen der Stadt drohten Shuaib: Entweder ihr kommt zurück zu unserem Glauben, oder wir werfen dich und alle, die an Allah glauben, aus der Stadt! [softly] Shuaib antwortete: Auf Allah vertrauen wir. Unser Herr, entscheide Du zwischen uns und unserem Volk mit der Wahrheit.",
+   "de": "[serious] Doch die Mächtigen der Stadt drohten Shuaib: Wir werfen dich, Shuaib, und alle, die mit dir glauben, aus unserer Stadt, oder ihr kommt zurück zu unserem Glauben! [softly] Shuaib antwortete: Auf Allah verlassen wir uns. Unser Herr, entscheide zwischen uns und unserem Volk der Wahrheit entsprechend! Du bist ja der beste Entscheider.",
+   "why": "Mixed 'ihr … dich' in one German sentence and reversed order; last clause of the dua missing. Bubenheim 7:88 ('Wir werden dich, o Su'aib, und diejenigen, die mit dir glauben, ganz gewiß aus unserer Stadt vertreiben, oder aber ihr kehrt zu unserem Glaubensbekenntnis zurück') and 7:89 ('Auf Allah verlassen wir uns. Unser Herr, entscheide zwischen uns und unserem Volk der Wahrheit entsprechend! Du bist ja der beste Entscheider'). Arabic s5a includes وأنت خير الفاتحين.",
+   "listen_first": false
+  },
+  "s5c": {
+   "time": "03:30",
+   "old": "[softly] [slowly] Allah rettete Shuaib und alle, die mit ihm glaubten. [serious] Die anderen, die nicht hören wollten, traf die Strafe: ein gewaltiger Schrei und ein Beben. Am Morgen war die Stadt leer, als hätte dort nie jemand gewohnt.",
+   "de": "[softly] [slowly] Allah rettete Shuaib und alle, die mit ihm glaubten. [serious] Die anderen, die nicht hören wollten, traf die Strafe, so wie es uns der Koran erzählt: ein heftiges Beben, das heißt, die Erde zitterte stark, und ein gewaltiger Schrei. [softly] Danach war es, als hätten sie nie in ihren Häusern gewohnt.",
+   "why": "'Am Morgen war die Stadt leer' changes the meaning: they lay dead in their dwellings (7:91 'am Morgen lagen sie in ihrer Wohnstätte auf den Brüsten da'; 11:94-95 'als hätten sie (überhaupt) nicht darin gewohnt'). Arabic s5c: رجفةٌ شديدة، يعني هزّة قويّة، وصيحة عظيمة. فأصبحت ديارهم كأن لم يسكنوا فيها.",
+   "listen_first": false
+  },
+  "s7b": {
+   "time": "05:43",
+   "old": "[whispers] Und nächstes Mal erzähle ich euch von Musa… und von einem Baby in einer kleinen Kiste, die auf einem großen Fluss schwamm. [pause] Und du, der du gerade zuschaust: Wenn dir die Geschichte gefallen hat, dann frag deine Eltern, ob sie unseren Kanal abonnieren. So verpasst du die nächste Geschichte nicht. [long pause] Schlaft gut, meine Lieben. Allah beschütze euch.",
+   "de": "[whispers] Und nächstes Mal erzähle ich euch von Musa… und von einem Baby in einer kleinen Kiste, die auf einem großen Fluss schwamm. [pause] [warmly] Und ihr, liebe Väter und Mütter: Abonniert unseren Kanal und teilt diese Geschichten mit denen, die ihr liebt, damit wir gemeinsam die schöne Botschaft des Islam an unsere Kinder weitergeben. [long pause] Schlaft gut, meine Lieben. Allah beschütze euch.",
+   "why": "SERIOUS: Direct call to the watching child to subscribe ('Und du, der du gerade zuschaust … frag deine Eltern …') removed (YouTube Made-for-Kids / channel rule, owner order 29.11.); replaced by the fixed parents' version. Teaser sentence unchanged.",
+   "listen_first": false
+  }
+ },
+ "needs_owner": [
+  "s2a: 'Allah hatte den Leuten viel Gutes geschenkt' is supported by 11:84 ('Ich sehe, es geht euch gut') but is not in the approved Arabic s2a, so it is removed here. Owner: add it back in Arabic + German?",
+  "Arabic quotes complete verses where the German paraphrases (not changed): s3a 7:85, s4c 29:45, s6a 7:93, s6c 83:1-3. Owner: align later?",
+  "Arabic s7b of the mother text still contains the call to the child to subscribe; the dubbed tracks need the same parents' version."
+ ]
+}

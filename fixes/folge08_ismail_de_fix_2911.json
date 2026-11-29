@@ -1,0 +1,67 @@
+{
+ "_note": "Ismail 08 – German fix package 29.11.2026 for DfSvCAeJrPI. 'old' = published audio as heard by whisper small (out/transcripts/folge08_ismail_v1_check.json, same narration after cuts C1–C5; s1a start from folge08_roh.json); ASR spelling kept. Keys/times per jobs/folge08_ismail_v3_keyed.json. 'de' = approved Arabic mother text dub/folge08_ismail_ar.json v2 (06.11.2026) for that key. Hadith: ara-bukhari 3364 (fawazahmed0/hadith-api). Bubenheim deu-frankbubenheima. Needs owner approval before recording.",
+ "voice": "FEM3ZC2atorRe8Nrrq01",
+ "segments": {
+  "s1a": {
+   "time": "00:00",
+   "old": "No, Ilyas, habt ihr schon mal richtig, Wichtig großen Durst gehabt? Stellt euch vor, eine Wüste, ganz heiß, Kein Wasser weit und breit. Und plötzlich sprudelt eine Quelle aus dem Sand. Eine Quelle, die es bis heute gibt.",
+   "de": "[whispers] Noah… Ilyas… habt ihr schon mal richtig, richtig großen Durst gehabt? [curious] Stellt euch vor: eine Wüste, ganz heiß, kein Wasser weit und breit… [excited] Und plötzlich kommt Wasser aus der Erde! Wasser, aus dem die Menschen bis heute trinken!",
+   "tts_text": "[whispers] Noah… Il-jas… habt ihr schon mal richtig, richtig großen Durst gehabt? [curious] Stellt euch vor: eine Wüste, ganz heiß, kein Wasser weit und breit… [excited] Und plötzlich kommt Wasser aus der Erde! Wasser, aus dem die Menschen bis heute trinken!",
+   "why": "Bukhari 3364: the angel dug 'حتى ظهر الماء' (water appeared from the ground), not 'a spring bubbling from the sand' (_meta v2 s1a). Arabic s1a: وفجأةً يظهر الماء من الأرض! ماءٌ ما زال الناس يشربون منه حتى اليوم!",
+   "listen_first": false
+  },
+  "s2d": {
+   "time": "01:33",
+   "old": "Sie vertraute Allah, mein Schatz, und Ibrahim betete für sie. O unser Herr, ich habe meine Familie in einem Tal ohne Pflanzen gelassen bei deinem heiligen Haus. Lass die Herzen der Menschen sich zu ihnen sehnen und gib ihnen Früchte.",
+   "de": "[warmly] Sie vertraute Allah, mein Schatz. [softly] Und Ibrahim betete: Unser Herr, ich habe einige aus meiner Nachkommenschaft in einem Tal ohne Pflanzungen bei Deinem geschützten Haus wohnen lassen, unser Herr, damit sie das Gebet verrichten. So lasse die Herzen einiger Menschen sich ihnen zuneigen und versorge sie mit Früchten, auf dass sie dankbar sein mögen.",
+   "why": "Verse 14:37 changed and cut ('meine Familie' ≠ من ذريتي, 'der Menschen' ≠ من الناس, 'damit sie das Gebet verrichten' and 'auf dass sie dankbar sein mögen' missing). Arabic s2d quotes it complete; Bubenheim 14:37 literal (brackets removed, 'einige' kept for grammar).",
+   "listen_first": false
+  },
+  "s4a": {
+   "time": "02:55",
+   "old": "Da hörte Hadschar plötzlich eine Stimme. Ein Engel war bei dem Baby. Er scharrte mit seinem Fuß in der Erde, genau dort, wo Ismail lag. Und Wasser sprudelte aus dem Sand. Hadschar war so glücklich. Schnell baute sie mit Sand einen kleinen Wall um das Wasser, damit es nicht wegläuft.",
+   "de": "[softly] Als sie wieder auf den Hügel Marwa stieg, hörte sie eine Stimme… [warmly] Da war der Engel, an der Stelle von Zamzam. Er grub mit seiner Ferse, oder mit seinem Flügel, bis das Wasser herauskam.",
+   "why": "Bukhari 3364: فلما أشرفت على المروة سمعت صوتًا … فإذا هي بالملك عند موضع زمزم، فبحث بعقبه أو قال بجناحه، حتى ظهر الماء. 'mit seinem Fuß … genau dort, wo Ismail lag' and 'Hadschar war so glücklich' (feeling) are not in the hadith. Arabic s4a; the basin sentence moves to s4d as in the Arabic (_meta fix_2026_10_31, hadith order).",
+   "listen_first": false
+  },
+  "s4d": {
+   "time": "03:32",
+   "old": "Genau das, mein Schatz. Das Wasser fließt bis heute. Und der Engel sagte zu Hadschar, habt keine Angst. Hier wird einmal ein Haus Allas stehen, gebaut von diesem Jungen und seinem Vater.",
+   "de": "[warmly] Ja, mein Schatz, das ist das Wasser von Zamzam, und die Menschen trinken bis heute davon. [softly] Hadschar machte ein kleines Becken um das Wasser und schöpfte davon in ihren Wasserschlauch. Sie trank und stillte ihr Kind. Und der Engel sagte zu Hadschar: Habt keine Angst, dass ihr verloren geht. Denn hier ist das Haus Allahs. Dieser Junge und sein Vater werden es bauen. Und Allah lässt die Seinen nicht verloren gehen.",
+   "why": "Arabic s4d (_meta v2 s4d) per Bukhari 3364: فجعلت تحوضه … وجعلت تغرف من الماء في سقائها … فشربت وأرضعت ولدها، فقال لها الملك لا تخافوا الضيعة، فإن ها هنا بيت الله، يبني هذا الغلام وأبوه، وإن الله لا يضيع أهله. Old: 'damit es nicht wegläuft' = invented reason, 'Das Wasser fließt bis heute' → 'people still drink from it' as in Arabic.",
+   "listen_first": false
+  },
+  "s5a": {
+   "time": "03:52",
+   "old": "Weil es jetzt Wasser gab, kreisten bald Vögel über dem Tal. Reisende sahen die Vögel und dachten, wo Vögel sind, da ist Wasser. Sie kamen und fragten Hadschar höflich, ob sie bleiben dürfen. Und so wurde aus dem leeren Tal ein Ort voller Leben. Ismail wuchs dort auf. Er wurde ein starker, freundlicher junger Mann. Und Allah lobt Ismail im Koran. Er hielt immer, was er versprach.",
+   "de": "[warmly] Dann kamen Leute vom Stamm Dschurhum vorbei. Sie sahen einen Vogel über dem Tal kreisen und sagten: Dieser Vogel kreist bestimmt über Wasser. Dabei kannten wir dieses Tal ohne Wasser! [curious] Sie kamen und fragten Hadschar: Erlaubst du uns, bei dir zu bleiben? Sie sagte: Ja. So blieben sie, bis im Tal mehrere Familien von ihnen wohnten. [softly] Ismail wuchs bei ihnen auf und lernte von ihnen die arabische Sprache. [warmly] Und Allah sagt im Koran: Und gedenke im Buch Ismails. Gewiss, er war wahrhaftig in seinem Versprechen, und er war ein Gesandter und Prophet.",
+   "why": "Bukhari 3364 has ONE bird (طائرًا عائفًا), the Jurhum tribe, their request and her yes, then شبّ الغلام وتعلّم العربية منهم – 'stark' is not stated. Arabic s5a + s5b (German key s5a covers both); 19:54 quoted complete as in Arabic s5b: Bubenheim 19:54 'Und gedenke im Buch Isma’ils. Gewiß, er war wahrhaftig in seinem Versprechen, und er war ein Gesandter und Prophet' (name spelled Ismail).",
+   "listen_first": false
+  },
+  "s6a": {
+   "time": "04:34",
+   "old": "Und dann kam der große Tag. Ibrahim kam zurück und Allah befahl ihnen, baut ein Haus um Allah anzubeten. Ismail brachte die Steine und Ibrahim baute die Mauern. Stein für Stein, immer höher. Und dabei beteten sie Rabbanatakabalminna. Unser Herr, nimm es von uns an.",
+   "de": "[warmly] Dann kam Ibrahim und sagte: O Ismail, Allah hat mir etwas befohlen. Ismail sagte: Dann tu, was dein Herr dir befohlen hat. Ibrahim fragte: Und hilfst du mir? Ismail sagte: Ich helfe dir. Ibrahim sagte: Allah hat mir befohlen, hier ein Haus zu bauen. [softly] Da brachte Ismail die Steine, und Ibrahim baute. Allah sagt: Und als Ibrahim die Grundmauern des Hauses errichtete, zusammen mit Ismail, da beteten sie: Unser Herr, nimm es von uns an. Du bist ja der Allhörende und Allwissende.",
+   "why": "SERIOUS: invented quote of Allah ('Baut ein Haus, um Allah anzubeten', Allah speaking of Himself in the third person). Bukhari 3364: يا إسماعيل، إن الله أمرني بأمر. قال فاصنع ما أمرك ربك. قال وتعينني؟ قال وأعينك. قال فإن الله أمرني أن أبني ها هنا بيتًا … فجعل إسماعيل يأتي بالحجارة وإبراهيم يبني. 2:127 complete (Bubenheim, brackets removed). Arabic s6a (_meta v2).",
+   "listen_first": false
+  },
+  "s7b": {
+   "time": "05:58",
+   "old": "Und nächstes Mal erzähle ich euch von Ishak, Ismails Bruder. Und von einer frohen Botschaft, über die eine alte Frau lachen musste. Und du, der du gerade zuschaust, wenn dir die Geschichte gefallen hat, dann frag deine Eltern, ob sie unseren Kanal abonnieren. So verpasst du die nächste Geschichte nicht. Schlaft gut, meine Lieben. Allah beschütze euch.",
+   "de": "[whispers] Und nächstes Mal erzähle ich euch von Ishaq, Ismails Bruder, und von einer wunderbaren frohen Botschaft für eine alte Frau. [pause] [warmly] Und ihr, liebe Väter und Mütter: Abonniert unseren Kanal und teilt diese Geschichten mit denen, die ihr liebt, damit wir gemeinsam die schöne Botschaft des Islam an unsere Kinder weitergeben. [long pause] [whispers] Schlaft gut, meine Lieben. Allah beschütze euch.",
+   "why": "SERIOUS: Direct call to the watching child to subscribe ('Und du, der du gerade zuschaust … frag deine Eltern …') removed (YouTube Made-for-Kids / channel rule, owner order 29.11.); replaced by the fixed parents' version. Also: 11:71 'Sie lachte, und da verkündeten Wir ihr Ishaq' – she laughed BEFORE the glad tidings, so 'über die sie lachen musste' contradicts the verse and ep. 9. Arabic s7b: وعن بُشرى عجيبة جاءت امرأةً عجوزًا.",
+   "listen_first": false
+  },
+  "01:56": {
+   "time": "01:56",
+   "old": "Ismael (01:56 / 03:01 / 05:51 / 06:07)",
+   "de": "Ismail",
+   "why": "ASR doubt: two ASR systems hear 'Ismael' in these places, whisper v1_check hears 'Ismail'. 03:01 and 06:07 are re-recorded anyway; listen to 01:56 (s3a) and 05:51 (s7a) and re-generate only if 'Ismael' is audible.",
+   "listen_first": true
+  }
+ },
+ "needs_owner": [
+  "Arabic s7b of the mother text still contains the call to the child to subscribe; the dubbed tracks need the same parents' version.",
+  "Arabic _meta: 'Sacrifice story 37:102–107 not yet added (owner approved addition)' – not part of this fix package."
+ ]
+}

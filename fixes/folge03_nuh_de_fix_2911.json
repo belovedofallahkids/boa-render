@@ -1,0 +1,133 @@
+{
+ "_note": "Nuh 03 – German fix package 29.11.2026 for the published v4 (mCiK-z7qkb8). Segment ids dNN = units of dub/folge03_nuh_de_v4_units.json (written text = 'old'); ids sNN = original audio between units, 'old' as heard by whisper in out/nuh_v4/check.json. Times per jobs/folge03_nuh_v4_keyed.json. Arabic mother text dub/folge03_nuh_ar.json. Bubenheim deu-frankbubenheima, brackets removed. Needs owner approval before recording. | 29.11 owner: the prophet is called 'Prophet Noah' (with 'Prophet') in German.",
+ "voice": "FEM3ZC2atorRe8Nrrq01",
+ "segments": {
+  "d02": {
+   "time": "00:29",
+   "old": "Der Prophet Noah, Friede sei mit ihm. Lange Zeit nach Adam lebten die Menschen nicht mehr so, wie Allah es wollte.",
+   "de": "[softly] Der Prophet Noah, Friede sei mit ihm. Lange Zeit nach Adam lebten die Menschen nicht mehr so, wie Allah es wollte.",
+   "why": "Prophet name Noah → Nuh (order 29.11.; Bubenheim uses 'Nuh', 29:14). Unit d02 of dub/folge03_nuh_de_v4_units.json.",
+   "listen_first": false
+  },
+  "d03": {
+   "time": "00:59",
+   "old": "Da schickte Allah ihnen einen Propheten: Noah. Noah sagte zu seinen Leuten:",
+   "de": "[warmly] Da schickte Allah ihnen einen Propheten: Prophet Noah. Prophet Noah sagte zu seinen Leuten:",
+   "why": "Prophet name Noah → Nuh (unit d03).",
+   "listen_first": false
+  },
+  "d04": {
+   "time": "01:19",
+   "old": "Und wisst ihr, wie lange Noah bei ihnen war? 50 Jahre.",
+   "de": "[curious] Und wisst ihr, wie lange Prophet Noah bei ihnen war? [warmly] Neunhundertfünfzig Jahre.",
+   "why": "SERIOUS: YouTube captions and whisper (out/nuh_v4/check.json, 85.9 s) both hear '50 Jahre' after a ~3.5 s gap – 'Neunhundert' is lost in the published v4 cut. Bubenheim 29:14: 'tausend Jahre weniger fünfzig Jahre' = 950; Arabic s3b: تسعمئة وخمسين سنة. New unit d04 must include the number (replaces d04 + the following original words up to 'Jahre').",
+   "listen_first": false
+  },
+  "d06": {
+   "time": "01:53",
+   "old": "Da sagte Allah zu Noah: Baue das Schiff unter unseren Augen. Und Noah begann zu bauen.",
+   "de": "[softly] Da sagte Allah zu Prophet Noah: Baue das Schiff vor Unseren Augen und nach Unserer Eingebung. Und Prophet Noah begann zu bauen.",
+   "why": "Prophet name → Nuh. Wording per Bubenheim 11:37 ('verfertige das Schiff vor Unseren Augen und nach Unserer Eingebung'); Arabic s4a: ونحن نراك ونعلّمك.",
+   "listen_first": false
+  },
+  "d07": {
+   "time": "02:18",
+   "old": "Aber Noah sagte ruhig: Wenn ihr jetzt über uns lacht, ihr werdet bald sehen, was geschieht.",
+   "de": "[warmly] Aber Prophet Noah sagte ruhig: Wenn ihr jetzt über uns lacht, werdet ihr bald sehen, was geschieht.",
+   "why": "Prophet name → Nuh (unit d07) + word order after the 'wenn' clause ('werdet ihr'). Arabic s4c: إن تسخروا منّا الآن، فسوف تعلمون ما سيحدث (11:38-39 in Oma's words). Replaces d07 + following original sentence.",
+   "listen_first": false
+  },
+  "d08": {
+   "time": "02:28",
+   "old": "Noah gab niemals auf.",
+   "de": "[warmly] Prophet Noah gab niemals auf.",
+   "why": "Prophet name → Nuh (unit d08).",
+   "listen_first": false
+  },
+  "d09": {
+   "time": "02:38",
+   "old": "Wenn das Wasser aus dem Ofen hervorsprudelt, dann nimm von jeder Art ein Paar ins Schiff. Dazu deine Familie – außer dem, über den das Urteil gefallen ist – und alle, die glauben.",
+   "de": "[serious] Wenn das Wasser aus dem Ofen hervorsprudelt, dann nimm von jeder Art ein Paar ins Schiff. Dazu deine Familie, aber nicht den, über den Allahs Urteil schon gefallen ist, und alle, die glauben.",
+   "why": "Written text is correct, but both ASR systems hear 'außerdem' (= 'also'), which would reverse the meaning. Bubenheim 11:40 'außer demjenigen, gegen den das Wort vorher ergangen ist'; Arabic s5a: إلا من حكم الله عليه. Listen; re-record with the unambiguous wording only if the pause is missing.",
+   "listen_first": true
+  },
+  "d10": {
+   "time": "02:56",
+   "old": "Noah nahm die Tiere ins Schiff, immer zwei und zwei.",
+   "de": "[warmly] Prophet Noah nahm die Tiere ins Schiff, immer zwei und zwei.",
+   "why": "Prophet name → Nuh (unit d10).",
+   "listen_first": false
+  },
+  "s6a": {
+   "time": "03:11",
+   "old": "Da öffneten sich die Tore des Himmels. Wasser strömte herab und aus der Erde quollen Quellen.",
+   "de": "[dramatically] Da öffneten sich die Tore des Himmels. Wasser strömte herab, und aus der Erde strömten Quellen hervor.",
+   "why": "Style ('quollen Quellen'); Bubenheim 54:11-12 'die Tore des Himmels mit niederströmendem Wasser … ließen aus der Erde Quellen hervorströmen'; Arabic s6a وتفجّرت الأرض عيونًا.",
+   "listen_first": false
+  },
+  "d11": {
+   "time": "03:31",
+   "old": "Noahs eigener Sohn.",
+   "de": "[sad] Prophet Noahs eigener Sohn.",
+   "why": "Prophet name → Nuh (unit d11).",
+   "listen_first": false
+  },
+  "d12": {
+   "time": "03:37",
+   "old": "Noah rief: Mein Sohn, steig ein zu uns! Bleib nicht bei denen, die nicht glauben.",
+   "de": "[softly] Prophet Noah rief: Mein Sohn, steig ein zu uns! Bleib nicht bei denen, die nicht glauben.",
+   "why": "Prophet name → Nuh (unit d12; 11:42).",
+   "listen_first": false
+  },
+  "d13": {
+   "time": "03:55",
+   "old": "Noah antwortete:",
+   "de": "Prophet Noah antwortete:",
+   "why": "Prophet name → Nuh (unit d13).",
+   "listen_first": false
+  },
+  "d14": {
+   "time": "04:14",
+   "old": "Noah sprach zu Allah über seinen Sohn. Und er wusste: Allahs Versprechen ist wahr, und Allah ist der gerechteste aller Richter.",
+   "de": "[softly] Prophet Noah sprach zu Allah über seinen Sohn. Und er wusste: Allahs Versprechen ist wahr, und Allah ist der gerechteste aller Richter.",
+   "why": "Prophet name → Nuh (unit d14). Content left as the approved Arabic s7a (see needs_owner for 11:45-46).",
+   "listen_first": false
+  },
+  "s7c": {
+   "time": "04:25",
+   "old": "Dann wurde gesagt: O Erde, schlucke dein Wasser. O Himmel, halte ein. Und das Wasser sank. Das Schiff kam zur Ruhe. Auf dem Berg Judy.",
+   "de": "[dramatically] Dann sagt Allah: Und es wurde gesagt: O Erde, schlucke dein Wasser! O Himmel, halt ein! Das Wasser nahm ab, und die Angelegenheit war entschieden. Es saß auf dem Berg Gudi auf. Und es wurde gesagt: Weg mit dem ungerechten Volk! [softly] Das heißt: Das Wasser sank, und das Schiff kam auf dem Berg Gudi zur Ruhe.",
+   "tts_text": "[dramatically] Dann sagt Allah: Und es wurde gesagt: O Erde, schlucke dein Wasser! O Himmel, halt ein! Das Wasser nahm ab, und die Angelegenheit war entschieden. Es saß auf dem Berg Dschuudi auf. Und es wurde gesagt: Weg mit dem ungerechten Volk! [softly] Das heißt: Das Wasser sank, und das Schiff kam auf dem Berg Dschuudi zur Ruhe.",
+   "why": "Arabic s7c (_meta: 'only complete verse quoted is Hud 11:44') quotes 11:44 complete; published German cut it. Bubenheim 11:44 literal ('Gudi' = al-Judi, tts 'Dschuudi'), then the Arabic explanation يعني: نزل الماء، ورست السفينة على جبل الجودي.",
+   "listen_first": false
+  },
+  "d16": {
+   "time": "05:03",
+   "old": "Ilyas?",
+   "de": "[whispers] Ilyas?",
+   "tts_text": "[whispers] Il-jas?",
+   "why": "Written 'Ilyas?' but the published audio is heard as 'Elias' (check.json elias_hits; YouTube captions). Re-generate with tts_text.",
+   "listen_first": false
+  },
+  "s8b": {
+   "time": "05:06",
+   "old": "Schlaft gut, meine kleinen Sterne. Und merkt euch, auch wenn andere lachen, gib niemals auf, das Richtige zu tun. Vertrau auf Allah. Er ist mit denen, die geduldig sind.",
+   "de": "[softly] Schlaft gut, meine kleinen Sterne. Und merkt euch: Auch wenn andere lachen, gebt niemals auf, das Richtige zu tun. Vertraut auf Allah. Er ist mit denen, die geduldig sind.",
+   "why": "Singular/plural mix while addressing both children (gib/Vertrau → gebt/Vertraut). Arabic s8b plural: لا تتوقّفا … توكّلا. 2:153 'Allah ist mit den Standhaften' ✓.",
+   "listen_first": false
+  },
+  "s8c": {
+   "time": "05:24",
+   "old": "Und morgen erzähle ich euch vom Propheten Hut und von einem sehr, sehr starken Volk. Gute Nacht.",
+   "de": "[whispers] Und morgen erzähle ich euch vom Propheten Hud und von einem sehr, sehr starken Volk. Gute Nacht.",
+   "tts_text": "[whispers] Und morgen erzähle ich euch vom Propheten Huud und von einem sehr, sehr starken Volk. Gute Nacht.",
+   "why": "Name heard as 'Hut' (= hat) by ASR, same as in ep. 4. Listen; re-generate with tts_text 'Huud' if the d is not audible.",
+   "listen_first": true
+  }
+ },
+ "needs_owner": [
+  "NAME CONFLICT: names/names.json (owner 25.10.2026) says the prophet Nuh is called 'Noah' in German like the child; the order of 29.11. says the prophet is never 'Noah'. These fix packages follow the order of 29.11. (prophet = 'Nuh', tts 'Nuuh' so the TTS does not say 'Nu'). Owner please confirm and update names.json; record a names test line first (H37). Ep. 3 needs every prophet 'Noah' changed (units d02-d15 + s1c).",
+  "s2b (00:39) 'Sie machten sich Götzen aus Stein' – reviewer: material not stated (71:23, Bukhari 4920). NOT changed: the approved Arabic s2b says أصنامًا من حجر. Owner: remove 'aus Stein' in Arabic + German?",
+  "d14 / s7a (04:14) – reviewer: 11:45 is Nuh's call, not his 'knowledge', Bubenheim says 'der Weiseste derer, die richten', and Allah's answer 11:46 ('er gehört nicht zu deinen Angehörigen') is missing, so a child does not learn what happened. NOT changed in content: approved Arabic s7a (ونادى نوح ربه من أجل ابنه، وهو يعلم: وعد الله حق، والله أعدل من يحكم). Proposal (Arabic + German together): 'Und Nuh rief zu seinem Herrn. Er sagte: Mein Herr, mein Sohn gehört zu meinen Angehörigen, und Dein Versprechen ist die Wahrheit, und Du bist der Weiseste derer, die richten. Allah sagte: O Nuh, er gehört nicht zu deinen Angehörigen.' (11:45, 11:46 first sentence)."
+ ]
+}

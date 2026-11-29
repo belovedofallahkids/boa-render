@@ -1,0 +1,67 @@
+{
+ "_note": "Yusuf 11 – German fix package 29.11.2026 for JkDMNOlskhY. 'old' = the exact TTS text of the published recording (tools/folgen10_14_skripte.json key '11'); times from the whisper transcript out/transcripts/folge11_yusuf_roh.json (±2 s). 'de' follows the approved Arabic mother text dub/folge11_yusuf_ar.json for that key (no _meta in that file). Bubenheim deu-frankbubenheima (fawazahmed0/quran-api), brackets removed, modern spelling. Only changed segments; everything else stays as published. Needs owner approval before recording with Oma voice; child lines with the child voice named in 'speaker'.",
+ "voice": "FEM3ZC2atorRe8Nrrq01",
+ "segments": {
+  "s1a": {
+   "time": "00:00",
+   "old": "[whispers] Noah… Ilyas… erinnert ihr euch an Yusufs Traum? Elf Sterne, die Sonne und der Mond… und alle verneigten sich vor ihm. [curious] Heute erfahrt ihr endlich, was dieser Traum bedeutet!",
+   "de": "[whispers] Noah… Ilyas… erinnert ihr euch an Yusufs Traum? Elf Sterne, die Sonne und der Mond… und alle warfen sich vor ihm nieder. [curious] Heute erfahrt ihr endlich, was dieser Traum bedeutet!",
+   "tts_text": "[whispers] Noah… Il-jas… erinnert ihr euch an Yusufs Traum? Elf Sterne, die Sonne und der Mond… und alle warfen sich vor ihm nieder. [curious] Heute erfahrt ihr endlich, was dieser Traum bedeutet!",
+   "why": "'verneigten sich' ≠ سجود (Bubenheim 12:4 'ich sah sie sich vor mir niederwerfen'); same verb as the corrected s7b so the explanation there holds. Arabic s1a: رآهم له ساجدين.",
+   "listen_first": false
+  },
+  "s1c": {
+   "time": "00:24",
+   "old": "[chuckles] Genau das. Kuschelt euch ein… [warmly] Heute erzähle ich euch von Prophet Yusuf, Friede sei mit ihm. Seine Geschichte hat im Koran eine ganze eigene Sure: die Sure Yusuf.",
+   "de": "[chuckles] Genau das. Kuschelt euch ein… [warmly] Heute erzähle ich euch von Prophet Yusuf, Friede sei mit ihm. Seine Geschichte hat im Koran eine ganz eigene Sure: die Sure Yusuf.",
+   "why": "Grammar: 'eine ganze eigene Sure' → adverb 'ganz'. Arabic s1c سورة كاملة باسمه.",
+   "listen_first": false
+  },
+  "s3a": {
+   "time": "02:06",
+   "old": "[serious] Yusuf wurde ein schöner, guter junger Mann. Eines Tages wollte die Frau des Hausherrn, dass er etwas tut, was Allah verboten hat. [serious] Doch Yusuf sagte: Ich suche Zuflucht bei Allah! Und er lief schnell zur Tür. Dabei riss sie sein Hemd hinten ein.",
+   "de": "[serious] Yusuf wurde ein junger Mann. Eines Tages wollte die Frau des Hausherrn, dass er etwas tut, was Allah verboten hat. [serious] Doch Yusuf sagte: Ich suche Zuflucht bei Allah! Und er lief schnell zur Tür. Dabei riss sie sein Hemd hinten ein.",
+   "why": "Follows Arabic s3a (كبر يوسف وصار شابًّا) – 'schöner, guter' removed there (description not stated at this point of the sura).",
+   "listen_first": false
+  },
+  "s4b": {
+   "time": "03:32",
+   "old": "[warmly] Dem einen sagte er: Du wirst bald frei sein und deinem Herrn wieder zu trinken geben. Für den anderen hatte der Traum eine traurige Bedeutung. [softly] Yusuf bat den ersten: Erzähl deinem Herrn von mir! Doch der Shaitan ließ ihn das vergessen. Und Yusuf blieb noch einige Jahre im Gefängnis.",
+   "de": "[warmly] Dem einen sagte er: Du wirst frei sein und deinem Herrn wieder zu trinken geben. Für den anderen hatte der Traum eine traurige Bedeutung. [softly] Allah sagt: Und er sagte zu dem von beiden, von dem er glaubte, dass er entkommen werde: Erwähne mich bei deinem Herrn. Aber der Satan ließ ihn vergessen, ihn bei seinem Herrn zu erwähnen, und so blieb er noch einige Jahre im Gefängnis.",
+   "why": "'Shaitan' heard as 'Scheitern' by two independent ASR systems at 03:45 – a German child does not understand it either. Arabic s4b quotes 12:42 complete; Bubenheim 12:42 literal ('der Satan'). 'bald' removed as in Arabic s4b (12:41 gives no time).",
+   "listen_first": false
+  },
+  "s6a": {
+   "time": "05:36",
+   "old": "[softly] Dann kamen die schweren Jahre, auch im Land von Yaqub. Yusufs Brüder reisten nach Ägypten, um Getreide zu holen. [curious] Yusuf erkannte sie sofort. Aber sie erkannten ihn nicht!",
+   "de": "[softly] Dann kamen die schweren Jahre, auch im Land von Yaqub. Yusufs Brüder reisten nach Ägypten, um Getreide zu holen. [curious] Yusuf erkannte sie. Aber sie erkannten ihn nicht!",
+   "why": "'sofort' not stated (Bubenheim 12:58 'Er erkannte sie, während sie ihn nicht erkannten'); Arabic s6a quotes 12:58 without it.",
+   "listen_first": false
+  },
+  "s6d": {
+   "time": "06:19",
+   "old": "[softly] Die Brüder schämten sich sehr und sagten: Wir haben Unrecht getan. [warmly] Und Yusuf? Er sagte: Heute gibt es keinen Vorwurf gegen euch. Allah vergibt euch. Er ist der Barmherzigste der Barmherzigen.",
+   "de": "[softly] Die Brüder sagten: Bei Allah, Allah hat dich uns vorgezogen. Und wir haben wahrlich Verfehlungen begangen. [warmly] Und Yusuf? Er sagte: Keine Schelte soll heute über euch kommen. Allah vergibt euch, Er ist ja der Barmherzigste der Barmherzigen. [softly] Das heißt: Heute macht euch niemand Vorwürfe.",
+   "why": "'Die Brüder schämten sich sehr' = unstated feeling (H55). Arabic s6d quotes 12:91 and 12:92 complete + لا لوم عليكم اليوم; Bubenheim 12:91-92 literal.",
+   "listen_first": false
+  },
+  "s7b": {
+   "time": "07:23",
+   "old": "[warmly] Die ganze Familie kam nach Ägypten. Yusuf setzte seine Eltern auf den Thron, und alle verneigten sich vor ihm zur Begrüßung. Damals war das erlaubt. Heute werfen wir uns nur vor Allah nieder. [softly] Und Yusuf sagte: Papa, das ist die Bedeutung meines Traumes. Mein Herr hat ihn wahr gemacht.",
+   "de": "[warmly] Die ganze Familie kam nach Ägypten. Allah sagt: Und er hob seine Eltern auf den Thron empor. Und sie fielen vor ihm ehrerbietig nieder. Er sagte: O mein lieber Vater, das ist die Deutung meines Traumgesichts von zuvor. Mein Herr hat es wahrgemacht. Und Er hat mir Gutes erwiesen, als Er mich aus dem Gefängnis herauskommen ließ und euch aus dem nomadischen Leben hierherbrachte, nachdem der Satan zwischen mir und meinen Brüdern zu Zwietracht aufgestachelt hatte. Gewiss, mein Herr ist feinfühlig in der Durchführung dessen, was Er will. Er ist ja der Allwissende und Allweise. [softly] Damals war diese Begrüßung erlaubt. Heute werfen wir uns nur vor Allah nieder.",
+   "why": "'verneigten sich' then 'werfen uns nieder' = two different acts, so the creed explanation breaks; 'Papa' in a prophet's words. Arabic s7b quotes 12:100 complete + أمّا نحن اليوم، فلا نسجد إلا لله; Bubenheim 12:100 literal (bracket marks removed, words kept where needed for grammar).",
+   "listen_first": false
+  },
+  "s8b": {
+   "time": "08:40",
+   "old": "[whispers] Und nächstes Mal erzähle ich euch von Ayyub… einem Propheten, der sehr krank wurde und trotzdem geduldig blieb. [pause] Und du, der du gerade zuschaust: Wenn dir die Geschichte gefallen hat, dann frag deine Eltern, ob sie unseren Kanal abonnieren. So verpasst du die nächste Geschichte nicht. [long pause] Schlaft gut, meine Lieben. Allah beschütze euch.",
+   "de": "[whispers] Und nächstes Mal erzähle ich euch von Ayyub… einem Propheten, der sehr krank wurde und trotzdem geduldig blieb. [pause] [warmly] Und ihr, liebe Väter und Mütter: Abonniert unseren Kanal und teilt diese Geschichten mit denen, die ihr liebt, damit wir gemeinsam die schöne Botschaft des Islam an unsere Kinder weitergeben. [long pause] Schlaft gut, meine Lieben. Allah beschütze euch.",
+   "why": "SERIOUS: Direct call to the watching child to subscribe ('Und du, der du gerade zuschaust … frag deine Eltern …') removed (YouTube Made-for-Kids / channel rule, owner order 29.11.); replaced by the fixed parents' version. Teaser sentence unchanged.",
+   "listen_first": false
+  }
+ },
+ "needs_owner": [
+  "Arabic quotes further complete verses where the German paraphrases (not changed, not errors of meaning): s2b 12:15+12:19, s2d 12:22, s4a 12:38, s5c 12:55, s6c 12:90, s7a 12:93, s7d 12:101. Owner: align later?",
+  "Arabic s8b of the mother text still contains the call to the child to subscribe; the dubbed tracks need the same parents' version."
+ ]
+}

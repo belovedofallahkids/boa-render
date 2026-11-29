@@ -1,0 +1,54 @@
+{
+ "_note": "Musa 14 – German fix package 29.11.2026 for the published v3 (RPdXVMieWro). 'old' = exact TTS text of v3: fixes/folge14_musa_de_v2.json where the key was fixed there, otherwise tools/folgen10_14_skripte.json key '14'; times from out/folge14_musa_v3/asr.txt. Arabic mother text dub/folge14_musa_ar.json. Bubenheim deu-frankbubenheima; hadith ara-bukhari 2004. Only changed segments. Needs owner approval before recording with Oma voice.",
+ "voice": "FEM3ZC2atorRe8Nrrq01",
+ "segments": {
+  "s2a": {
+   "time": "01:05",
+   "old": "[warmly] Erinnert ihr euch an Prophet Yaqub? Er hatte noch einen zweiten Namen: Israil. Seine Nachkommen nennt man darum die Kinder Israils. [serious] Viele von ihnen lebten in Ägypten. Dort herrschte ein ungerechter König: Pharao. Er unterdrückte einen Teil von ihnen, indem er ihre Söhne abschlachtete. [softly] Gerade da bekam eine Mutter aus den Kindern Israils ein Baby: Musa.",
+   "de": "[warmly] Erinnert ihr euch an Prophet Yaqub? Er hatte noch einen zweiten Namen: Israil. Seine Nachkommen nennt man darum die Kinder Israils. [serious] Viele von ihnen lebten in Ägypten. Dort herrschte ein ungerechter König: Pharao. Er unterdrückte die Kinder Israils und wollte nicht, dass ihre kleinen Jungen groß werden. [softly] Gerade da bekam eine Mutter aus den Kindern Israils ein Baby: Musa.",
+   "why": "Owner decision 29.11.2026: no 'abschlachtete' (too violent for small children); Oma's words for 28:4 instead of the literal verse.",
+   "listen_first": false
+  },
+  "s1a": {
+   "time": "00:00",
+   "old": "[whispers] Noah… Ilyas… erinnert ihr euch? Ich habe euch von einem Baby erzählt, das in einer kleinen Kiste auf einem großen Fluss schwamm. [curious] Wer legt denn ein Baby in einen Fluss?",
+   "de": "[whispers] Noah… Ilyas… erinnert ihr euch? Ich habe euch von einem Baby erzählt, das in einer kleinen Kiste auf einem großen Fluss schwamm. [curious] Wer legt denn ein Baby in einen Fluss?",
+   "tts_text": "[whispers] Noah… Il-jas… erinnert ihr euch? Ich habe euch von einem Baby erzählt, das in einer kleinen Kiste auf einem großen Fluss schwamm. [curious] Wer legt denn ein Baby in einen Fluss?",
+   "why": "ASR doubt: out/folge14_musa_v3/asr.txt and YouTube captions hear 'Noah, Elias'. Listen; if 'Elias' is audible, re-generate this text with tts_text.",
+   "listen_first": true
+  },
+  "s2b": {
+   "time": "01:20",
+   "old": "[warmly] Allah gab Musas Mutter ein: Stille ihn. Und wenn du um ihn fürchtest, dann setze ihn in das Wasser, und fürchte dich nicht und sei nicht traurig. Wir werden ihn dir zurückbringen und ihn zu einem der Gesandten machen. [softly] Und Allah sagte zu ihr: Wirf ihn in den Kasten.",
+   "de": "[warmly] Allah gab Musas Mutter ein: Stille ihn. Und wenn du um ihn fürchtest, dann setze ihn in das Wasser, und fürchte dich nicht und sei nicht traurig. Wir werden ihn dir zurückbringen und ihn zu einem der Gesandten machen. [softly] Und Allah gab ihr ein: Wirf ihn in den Kasten und wirf ihn ins Wasser.",
+   "why": "The owner's decision of 30.10. (speak 20:39) is kept, but the clause was cut and wrong: 20:38-39 is an inspiration (أوحينا, Bubenheim 20:38 'als Wir deiner Mutter eingaben'), not 'Allah sagte zu ihr', and the verse continues 'und wirf ihn ins Wasser' (Bubenheim 20:39 'Wirf ihn in den Kasten und wirf ihn ins Wasser'). With the full clause the order chest → water is clear. 28:7 part unchanged. See needs_owner.",
+   "listen_first": false
+  },
+  "s3d": {
+   "time": "03:39",
+   "old": "[chuckles] Und wie! Der Vater der beiden Frauen lud Musa ein. [warmly] Und er verheiratete ihn mit einer seiner beiden Töchter, unter der Bedingung, dass Musa acht oder zehn Jahre bei ihm arbeitet.",
+   "de": "[chuckles] Und wie! Der Vater der beiden Frauen lud Musa ein. [warmly] Und er verheiratete ihn mit einer seiner beiden Töchter, unter der Bedingung, dass Musa acht Jahre bei ihm arbeitet. Und wenn er zehn Jahre vollmachen wollte, so stand es bei ihm.",
+   "why": "The condition was eight years; ten were Musa's free choice. Bubenheim 28:27: 'unter der Bedingung, daß du acht Jahre in meinen Dienst trittst. Wenn du sie aber auf zehn vollmachst, so steht es bei dir'. Arabic s3d (ثماني سنين أو عشرًا) is imprecise → needs_owner.",
+   "listen_first": false
+  },
+  "s6f": {
+   "time": "08:29",
+   "old": "[warmly] Und wisst ihr was? Unser Prophet Muhammad, Allah segne ihn und schenke ihm Frieden, fastete am Tag Aschura, weil Allah an diesem Tag Musa gerettet hat. [softly] Und er sagte: Ich habe mehr Anrecht auf Musa als ihr. Und er befahl, an diesem Tag zu fasten.",
+   "de": "[warmly] Und wisst ihr was? Als unser Prophet Muhammad, Allah segne ihn und schenke ihm Frieden, nach Madina kam, sah er, dass die Juden am Tag Aschura fasteten. Sie sagten: Das ist ein guter Tag. An diesem Tag hat Allah die Kinder Israils vor ihrem Feind gerettet, und Musa hat an ihm gefastet. [softly] Da sagte er: Ich habe mehr Anrecht auf Musa als ihr. Und er fastete an diesem Tag und befahl, an ihm zu fasten.",
+   "why": "Without the context the 'ihr' in 'mehr Anrecht auf Musa als ihr' sounds addressed to the listening children. Bukhari 2004: قدم النبي ﷺ المدينة، فرأى اليهود تصوم يوم عاشوراء … هذا يوم صالح، هذا يوم نجّى الله بني إسرائيل من عدوهم، فصامه موسى. قال: فأنا أحق بموسى منكم. فصامه وأمر بصيامه.",
+   "listen_first": false
+  },
+  "s7b": {
+   "time": "09:29",
+   "old": "[whispers] Und nächstes Mal erzähle ich euch von Harun… Musas Bruder, der so gut reden konnte. [pause] Und du, der du gerade zuschaust: Wenn dir die Geschichte gefallen hat, dann frag deine Eltern, ob sie unseren Kanal abonnieren. So verpasst du die nächste Geschichte nicht. [long pause] Schlaft gut, meine Lieben. Allah beschütze euch.",
+   "de": "[whispers] Und nächstes Mal erzähle ich euch von Harun… Musas Bruder, der so gut reden konnte. [pause] [warmly] Und ihr, liebe Väter und Mütter: Abonniert unseren Kanal und teilt diese Geschichten mit denen, die ihr liebt, damit wir gemeinsam die schöne Botschaft des Islam an unsere Kinder weitergeben. [long pause] Schlaft gut, meine Lieben. Allah beschütze euch.",
+   "why": "SERIOUS: Direct call to the watching child to subscribe ('Und du, der du gerade zuschaust … frag deine Eltern …') removed (YouTube Made-for-Kids / channel rule, owner order 29.11.); replaced by the fixed parents' version. Teaser unchanged (28:34).",
+   "listen_first": false
+  }
+ },
+ "needs_owner": [
+  "Archaic Bubenheim words a child 4–12 may not understand – s2e 'Allah hatte ihm die Ammen verwehrt … auf Hausleute hinweisen', s4c 'jedoch nicht von Übel befallen', s5a 'auf dass er bedenken'. NOT changed (literal Bubenheim per owner decision 31.10.). Option: add one short explanation sentence after each verse ('Das heißt: Das Baby wollte von keiner Amme trinken' …).",
+  "s2b: this package edits the owner-decided line of 30.10. ('Und Allah sagte zu ihr: Wirf ihn in den Kasten') to the complete clause of 20:39 with 'gab ein'. Owner to confirm.",
+  "Arabic mother text: s3d (ثماني سنين أو عشرًا) and s6f (no context of the Jews of Madina) should be aligned with 28:27 and Bukhari 2004 like the German here; s7b still has the call to the child (truncated: ومن يشاهدنا الآن…)."
+ ]
+}

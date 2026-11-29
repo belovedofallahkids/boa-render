@@ -1,0 +1,39 @@
+{
+ "_note": "Dawud 17 – German fix package 29.11.2026 for 1O7WhmDqIXc. 'old' = exact TTS text in scripts/folge17_dawud.json (local transcript out/transcripts/folge17_dawud_ton.json matches); times from that transcript (±2 s). Bubenheim deu-frankbubenheima. Only changed segments. Needs owner approval before recording. | 29.11 owner: the prophet is called 'Prophet Noah' (with 'Prophet') in German.",
+ "voice": "FEM3ZC2atorRe8Nrrq01",
+ "segments": {
+  "s1a": {
+   "time": "00:00",
+   "old": "[whispers] Noah… Ilyas… hört mal ganz genau hin. [curious] Habt ihr gewusst, dass sogar die Berge und die Vögel Allah loben können?",
+   "de": "[whispers] Noah… Ilyas… hört mal ganz genau hin. [curious] Habt ihr gewusst, dass sogar die Berge und die Vögel Allah loben können?",
+   "tts_text": "[whispers] Noah… Il-jas… hört mal ganz genau hin. [curious] Habt ihr gewusst, dass sogar die Berge und die Vögel Allah loben können?",
+   "why": "ASR doubt: YouTube hears 'Nur. Elias.' (could even be heard as the prophet Nuh); the local transcript hears 'Noah… Ilyas'. Listen; if wrong, re-generate this text with tts_text.",
+   "listen_first": true
+  },
+  "s1b": {
+   "time": "00:12",
+   "old": "[childlike voice] [surprised] Die Berge? Die können noch gar nicht sprechen! (as heard; script: 'doch')",
+   "de": "[childlike voice] [surprised] Die Berge? Die können doch gar nicht sprechen!",
+   "why": "Script says 'doch', but YouTube and the local transcript both hear 'noch' ('they cannot speak YET'). Listen; re-generate the script text only if 'noch' is audible.",
+   "listen_first": true,
+   "speaker": "noah"
+  },
+  "s2a": {
+   "time": "00:37",
+   "old": "[warmly] Nach Musa zogen die Kinder Israils mit ihrem König Talut los. Vor ihnen wartete ein großes, starkes Heer mit seinem Anführer Jalut. [curious] Auf dem Weg kamen sie an einen Fluss. Und Talut sagte: Allah prüft euch mit diesem Fluss. Wer daraus trinkt, gehört nicht zu mir. Und wer nicht davon kostet, der gehört zu mir – außer wer nur eine Handvoll mit seiner Hand schöpft.",
+   "de": "[warmly] Nach Musa zogen die Kinder Israils mit ihrem König Talut los. [curious] Auf dem Weg kamen sie an einen Fluss. Und Talut sagte: Allah prüft euch mit diesem Fluss. Wer daraus trinkt, gehört nicht zu mir. Und wer nicht davon kostet, der gehört zu mir – außer wer nur eine Handvoll mit seiner Hand schöpft.",
+   "why": "'Vor ihnen wartete ein großes, starkes Heer mit seinem Anführer Jalut' = added detail and order: Jalut appears only after the river (Bubenheim 2:249 'Und als nun Talut mit den Heerscharen aufgebrochen war … Wir haben heute keine Kraft gegen Galut', 2:250). Sentence removed; Jalut is introduced in s2c as in the verse. 'Nach Musa' = 2:246.",
+   "listen_first": false
+  },
+  "s7b": {
+   "time": "06:17",
+   "old": "[whispers] Und nächstes Mal erzähle ich euch von Dawuds Sohn Sulaiman… der die Sprache der Vögel verstand und sogar eine kleine Ameise sprechen hörte. [pause] Und du, der du gerade zuschaust: Wenn dir die Geschichte gefallen hat, dann frag deine Eltern, ob sie unseren Kanal abonnieren. So verpasst du die nächste Geschichte nicht. [long pause] Schlaft gut, meine Lieben. Allah beschütze euch.",
+   "de": "[whispers] Und nächstes Mal erzähle ich euch von Dawuds Sohn Sulaiman… der die Sprache der Vögel verstand und sogar eine kleine Ameise sprechen hörte. [pause] [warmly] Und ihr, liebe Väter und Mütter: Abonniert unseren Kanal und teilt diese Geschichten mit denen, die ihr liebt, damit wir gemeinsam die schöne Botschaft des Islam an unsere Kinder weitergeben. [long pause] Schlaft gut, meine Lieben. Allah beschütze euch.",
+   "why": "SERIOUS: Direct call to the watching child to subscribe ('Und du, der du gerade zuschaust … frag deine Eltern …') removed (YouTube Made-for-Kids / channel rule, owner order 29.11.); replaced by the fixed parents' version. (YouTube also heard 'Davut Sohn Suleiman' – re-generated anyway; listen to the new take.)",
+   "listen_first": false
+  }
+ },
+ "needs_owner": [
+  "No Arabic mother text exists yet for ep. 17 (dub/folge17_dawud_ar.json missing); this package is checked against Bubenheim and the hadith only. The Arabic must not copy the removed Jalut sentence or the call to the child."
+ ]
+}
