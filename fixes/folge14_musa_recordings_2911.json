@@ -1,0 +1,1557 @@
+{
+ "flow_id": "Duos7YJZJR6cNkbLq0GY",
+ "flow_url": "https://elevenlabs.io/app/flows/Duos7YJZJR6cNkbLq0GY",
+ "voices": {
+  "de": {
+   "oma": "FEM3ZC2atorRe8Nrrq01 (Oma Karmoucha)",
+   "noah": "ihKwLOjVUMG4lgUI6meZ (Leo - Curious Character Voice)",
+   "ilyas": "0pDT8WvJXiBq0hxYB2Cp (Salama - Childlike Saudi Character)"
+  },
+  "ar": {
+   "oma": "tavIIPLplRB883FzWU0V (Mona)",
+   "noah": "ihKwLOjVUMG4lgUI6meZ (Leo - Curious Character Voice)",
+   "ilyas": "0pDT8WvJXiBq0hxYB2Cp (Salama - Childlike Saudi Character)"
+  },
+  "model": "eleven_v3"
+ },
+ "verification": "Descript transcribe (de / auto for ar, speaker labels off), word-by-word diff after removing [tags], punctuation, case, tashkeel; Arabic letters normalized (alef/hamza seats, ta marbuta, alef maqsura); orthographic word splits accepted. Not ElevenLabs Scribe.",
+ "credits": {
+  "generation_sum": 14355,
+  "account_usage_delta": 22872,
+  "before": 141635,
+  "after": 164507
+ },
+ "content_url_expires_unix": 1795975200,
+ "takes": [
+  {
+   "lang": "de",
+   "id": "open",
+   "speaker": "oma",
+   "generation_id": "5YtgL3POxjdcUX3ALuvP",
+   "content_url": "https://elevenlabsusercontent.com/database/workspace/23b215c39a81481a96c3ff194c7f69a7/content_generation/YfVdKfiaw7CbeuDqqeA5/5YtgL3POxjdcUX3ALuvP/content.mp3?Expires=1795975200&KeyName=assets-cdn-key-1&Signature=ciRG8KH9V9QJB2AQYcJIwygsflk=",
+   "duration_s": 3.2,
+   "verify": "pass",
+   "diff": "",
+   "retakes": 0,
+   "descript_transcript": "Bismillah. Assalamu alaikum, meine Lieben",
+   "all_takes": [
+    {
+     "take": 0,
+     "generation_id": "5YtgL3POxjdcUX3ALuvP",
+     "verify": "pass",
+     "diff": ""
+    }
+   ]
+  },
+  {
+   "lang": "de",
+   "id": "s1a",
+   "speaker": "oma",
+   "generation_id": "FC1HAYCvyyr2RtvArJhq",
+   "content_url": "https://elevenlabsusercontent.com/database/workspace/23b215c39a81481a96c3ff194c7f69a7/content_generation/yoBMGY2nGnqQDjEzR4gO/FC1HAYCvyyr2RtvArJhq/content.mp3?Expires=1795975200&KeyName=assets-cdn-key-1&Signature=u8yonpEs2LiAmZpHDSEDJVs17c8=",
+   "duration_s": 16.64,
+   "verify": "pass",
+   "diff": "Descript: 'Noah, Ilias' = gleiche Aussprache wie Ilyas/Il-jas (nicht Elias). Take 0 und 1 wurden als 'Elias' gehört -> verworfen.",
+   "retakes": 2,
+   "descript_transcript": "Noah, Ilias, ich habe euch eine Geschichte versprochen von einem Baby in einer Kiste auf einem Fluss. Wer legt denn ein Baby in einen Fluss?",
+   "all_takes": [
+    {
+     "take": 0,
+     "generation_id": "6DRMa62nOW3csWNXTmME",
+     "verify": "fail",
+     "diff": "replace: 'iljas' -> 'elias'"
+    },
+    {
+     "take": 1,
+     "generation_id": "aTGZsCtfV6sHDlQ0SO8m",
+     "verify": "fail",
+     "diff": "replace: 'iljas' -> 'elias'"
+    },
+    {
+     "take": 2,
+     "generation_id": "FC1HAYCvyyr2RtvArJhq",
+     "verify": "fail",
+     "diff": "replace: 'iljas' -> 'ilias'"
+    }
+   ]
+  },
+  {
+   "lang": "de",
+   "id": "s1b",
+   "speaker": "ilyas",
+   "generation_id": "OGQRNymYLdjoarX053TB",
+   "content_url": "https://elevenlabsusercontent.com/database/workspace/23b215c39a81481a96c3ff194c7f69a7/content_generation/08ECfGYUSgkAKfhGpgUA/OGQRNymYLdjoarX053TB/content.mp3?Expires=1795975200&KeyName=assets-cdn-key-1&Signature=vUXdYDfXOCmYS9IMjhNy_2P91I8=",
+   "duration_s": 1.44,
+   "verify": "pass",
+   "diff": "",
+   "retakes": 0,
+   "descript_transcript": "Das ist doch gefährlich!",
+   "all_takes": [
+    {
+     "take": 0,
+     "generation_id": "OGQRNymYLdjoarX053TB",
+     "verify": "pass",
+     "diff": ""
+    }
+   ]
+  },
+  {
+   "lang": "de",
+   "id": "s1c",
+   "speaker": "oma",
+   "generation_id": "5LIjPDZdxTp5Y9Xe7oBS",
+   "content_url": "https://elevenlabsusercontent.com/database/workspace/23b215c39a81481a96c3ff194c7f69a7/content_generation/frzIWMlMYfBBxadezSlZ/5LIjPDZdxTp5Y9Xe7oBS/content.mp3?Expires=1795975200&KeyName=assets-cdn-key-1&Signature=fpL5rw5vi8qpg37IW43ZeTDwnMk=",
+   "duration_s": 4.72,
+   "verify": "pass",
+   "diff": "",
+   "retakes": 0,
+   "descript_transcript": "Heute erzähle ich von Prophet Musa, Friede sei mit ihm",
+   "all_takes": [
+    {
+     "take": 0,
+     "generation_id": "5LIjPDZdxTp5Y9Xe7oBS",
+     "verify": "pass",
+     "diff": ""
+    }
+   ]
+  },
+  {
+   "lang": "de",
+   "id": "s2a",
+   "speaker": "oma",
+   "generation_id": "dYZGJBanfB3eXlAWmlMD",
+   "content_url": "https://elevenlabsusercontent.com/database/workspace/23b215c39a81481a96c3ff194c7f69a7/content_generation/ecsTnH5mjpQHfzaC1xYO/dYZGJBanfB3eXlAWmlMD/content.mp3?Expires=1795975200&KeyName=assets-cdn-key-1&Signature=fjD0lRDmLjeYlVybGp6GUuFvwN4=",
+   "duration_s": 23.44,
+   "verify": "fail",
+   "diff": "replace: 'israils' -> 'israels'; replace: 'israils' -> 'israels' | Nur Israils->Israels: Descript schreibt in allen 6 Takes mit 'Is-ra-iils' das deutsche Standardwort 'Israels' (wahrscheinlich ASR-Normalisierung, nicht hörbar prüfbar) – Besitzer bitte anhören.",
+   "retakes": 1,
+   "descript_transcript": "Die Kinder Israels sind die Nachkommen von Prophet Yakub, Friede sei mit ihm. In Ägypten unterdrückte Pharao die Kinder Israels und wollte nicht, dass ihre kleinen Jungen groß werden. Da bekam eine Mutter von ihnen ein Baby, Musa",
+   "all_takes": [
+    {
+     "take": 0,
+     "generation_id": "SzuRdyG3QJGRuwOBdA83",
+     "verify": "fail",
+     "diff": "replace: 'israils' -> 'israels'; replace: 'israils' -> 'israels'"
+    },
+    {
+     "take": 1,
+     "generation_id": "dYZGJBanfB3eXlAWmlMD",
+     "verify": "fail",
+     "diff": "replace: 'israils' -> 'israels'; replace: 'israils' -> 'israels'"
+    }
+   ]
+  },
+  {
+   "lang": "de",
+   "id": "s2b",
+   "speaker": "oma",
+   "generation_id": "PEzkCVrCY26dZZNHOB20",
+   "content_url": "https://elevenlabsusercontent.com/database/workspace/23b215c39a81481a96c3ff194c7f69a7/content_generation/8OSHZmr29haBKiw5QMPN/PEzkCVrCY26dZZNHOB20/content.mp3?Expires=1795975200&KeyName=assets-cdn-key-1&Signature=ZYMD79M2RPLM1zqy3Ac-jF_VEaM=",
+   "duration_s": 33.68,
+   "verify": "pass",
+   "diff": "",
+   "retakes": 0,
+   "descript_transcript": "Ich suche Zuflucht bei Allah vor dem gesteinigten Satan. Und wir gaben der Mutter Musas ein: Stille ihn. Und wenn du um ihn fürchtest, dann setze ihn in das Wasser und fürchte dich nicht und sei nicht traurig. Wir werden ihn dir zurückbringen und ihn zu einem der Gesandten machen. Da legte sie ihr Baby in eine Kiste auf den Fluss",
+   "all_takes": [
+    {
+     "take": 0,
+     "generation_id": "PEzkCVrCY26dZZNHOB20",
+     "verify": "pass",
+     "diff": ""
+    }
+   ]
+  },
+  {
+   "lang": "de",
+   "id": "s2c",
+   "speaker": "noah",
+   "generation_id": "H7dRQGE875Y5d9BCEIwY",
+   "content_url": "https://elevenlabsusercontent.com/database/workspace/23b215c39a81481a96c3ff194c7f69a7/content_generation/gVGUz4s1KKcscT6jzW9T/H7dRQGE875Y5d9BCEIwY/content.mp3?Expires=1795975200&KeyName=assets-cdn-key-1&Signature=iZwDF72-qe8FSwCID2OihB9nTvg=",
+   "duration_s": 2.24,
+   "verify": "pass",
+   "diff": "",
+   "retakes": 0,
+   "descript_transcript": "Und wohin ist die Kiste geschwommen?",
+   "all_takes": [
+    {
+     "take": 0,
+     "generation_id": "H7dRQGE875Y5d9BCEIwY",
+     "verify": "pass",
+     "diff": ""
+    }
+   ]
+  },
+  {
+   "lang": "de",
+   "id": "s2d",
+   "speaker": "oma",
+   "generation_id": "4v0SflOtpuqcFqwA8IKI",
+   "content_url": "https://elevenlabsusercontent.com/database/workspace/23b215c39a81481a96c3ff194c7f69a7/content_generation/ciC6mWuSE1c479PRP7ub/4v0SflOtpuqcFqwA8IKI/content.mp3?Expires=1795975200&KeyName=assets-cdn-key-1&Signature=twKfeQH7qeatytbLOFkSWv4ja5o=",
+   "duration_s": 22.16,
+   "verify": "pass",
+   "diff": "",
+   "retakes": 0,
+   "descript_transcript": "Das Wasser trug die Kiste ans Ufer und Pharaos Familie nahm das Baby auf. Pharaos Frau sagte zu Pharao: „Er wird für mich und dich eine Freude sein. Tut ihm nichts. Vielleicht nützt er uns oder wir nehmen ihn als Kind an.\"",
+   "all_takes": [
+    {
+     "take": 0,
+     "generation_id": "4v0SflOtpuqcFqwA8IKI",
+     "verify": "pass",
+     "diff": ""
+    }
+   ]
+  },
+  {
+   "lang": "de",
+   "id": "s2e",
+   "speaker": "oma",
+   "generation_id": "AAYOAgMAqULrKx4dcP7H",
+   "content_url": "https://elevenlabsusercontent.com/database/workspace/23b215c39a81481a96c3ff194c7f69a7/content_generation/uoAt18W0zJ7cxGSBBM69/AAYOAgMAqULrKx4dcP7H/content.mp3?Expires=1795975200&KeyName=assets-cdn-key-1&Signature=sdA5UEOoLhmZ80YphdtTbHQIEtA=",
+   "duration_s": 28.0,
+   "verify": "pass",
+   "diff": "",
+   "retakes": 0,
+   "descript_transcript": "Musas Schwester folgte der Kiste heimlich. Das Baby wollte bei keiner Frau trinken, weil Allah es ihm nicht erlaubte. Da zeigte die Schwester ihnen eine Familie, die für ihn sorgen würde und das war seine eigene Mutter. So war die Mutter wieder froh. Allahs Versprechen ist wahr",
+   "all_takes": [
+    {
+     "take": 0,
+     "generation_id": "AAYOAgMAqULrKx4dcP7H",
+     "verify": "pass",
+     "diff": ""
+    }
+   ]
+  },
+  {
+   "lang": "de",
+   "id": "s3a",
+   "speaker": "oma",
+   "generation_id": "jhV0izN8oKwxvAWtJ5oG",
+   "content_url": "https://elevenlabsusercontent.com/database/workspace/23b215c39a81481a96c3ff194c7f69a7/content_generation/PbXe3qIZ085NfPgEJG1e/jhV0izN8oKwxvAWtJ5oG/content.mp3?Expires=1795975200&KeyName=assets-cdn-key-1&Signature=Ugu3cDuDypIOZfbfUXOIcyaVXJA=",
+   "duration_s": 47.68,
+   "verify": "pass",
+   "diff": "",
+   "retakes": 1,
+   "descript_transcript": "Musa wuchs im Palast auf. Eines Tages wollte er einem Mann helfen und stieß einen anderen Mann weg. Da starb dieser andere Mann, obwohl Musa das nicht wollte. Musa tat das sehr leid und er bat Allah um Vergebung. Ich lese es euch aus dem Koran vor. Ich suche Zuflucht bei Allah vor dem gesteinigten Satan.\nEr sagte: „Mein Herr, ich habe mir selbst Unrecht zugefügt, so vergib mir.“ Da vergab er ihm, denn er ist ja der Allvergebende und Barmherzige",
+   "all_takes": [
+    {
+     "take": 0,
+     "generation_id": "IDApcmMClTFeLej1UbWj",
+     "verify": "fail",
+     "diff": "replace: 'vergab' -> 'verdarb'"
+    },
+    {
+     "take": 1,
+     "generation_id": "jhV0izN8oKwxvAWtJ5oG",
+     "verify": "pass",
+     "diff": ""
+    }
+   ]
+  },
+  {
+   "lang": "de",
+   "id": "s3a_2",
+   "speaker": "oma",
+   "generation_id": "jj4lUGyxJDQTGgcTEjmn",
+   "content_url": "https://elevenlabsusercontent.com/database/workspace/23b215c39a81481a96c3ff194c7f69a7/content_generation/r9GDEvMIorc1nbZ9cHvj/jj4lUGyxJDQTGgcTEjmn/content.mp3?Expires=1795975200&KeyName=assets-cdn-key-1&Signature=XjlEsNZM9zDNmareVNVT8qSz6y0=",
+   "duration_s": 14.32,
+   "verify": "pass",
+   "diff": "",
+   "retakes": 0,
+   "descript_transcript": "Bald wollten die Anführer Musa etwas Böses antun. Ein Mann warnte ihn. So verließ Musa voller Angst Ägypten und ging nach Madjan",
+   "all_takes": [
+    {
+     "take": 0,
+     "generation_id": "jj4lUGyxJDQTGgcTEjmn",
+     "verify": "pass",
+     "diff": ""
+    }
+   ]
+  },
+  {
+   "lang": "de",
+   "id": "s3b",
+   "speaker": "oma",
+   "generation_id": "FfIOB1rnANxuFkIT3F52",
+   "content_url": "https://elevenlabsusercontent.com/database/workspace/23b215c39a81481a96c3ff194c7f69a7/content_generation/BidyK622yoC6IWRSKhuz/FfIOB1rnANxuFkIT3F52/content.mp3?Expires=1795975200&KeyName=assets-cdn-key-1&Signature=v9p4y0hpJBFCaED4-ucAX21kLoo=",
+   "duration_s": 18.0,
+   "verify": "pass",
+   "diff": "",
+   "retakes": 0,
+   "descript_transcript": "In Madjan hielten zwei Frauen am Wasser ihre Tiere zurück, bis die Hirten fertig waren. Ihr Vater war sehr alt. Musa gab ihren Tieren Wasser und bat Allah im Schatten um Gutes",
+   "all_takes": [
+    {
+     "take": 0,
+     "generation_id": "FfIOB1rnANxuFkIT3F52",
+     "verify": "pass",
+     "diff": ""
+    }
+   ]
+  },
+  {
+   "lang": "de",
+   "id": "s3c",
+   "speaker": "noah",
+   "generation_id": "4UVr73lFowL8NutrQ7cO",
+   "content_url": "https://elevenlabsusercontent.com/database/workspace/23b215c39a81481a96c3ff194c7f69a7/content_generation/eQztzqbQsmXkLmQWKcQy/4UVr73lFowL8NutrQ7cO/content.mp3?Expires=1795975200&KeyName=assets-cdn-key-1&Signature=nW6kS1jky7xgMICI1q7BkhLaF78=",
+   "duration_s": 2.08,
+   "verify": "pass",
+   "diff": "",
+   "retakes": 0,
+   "descript_transcript": "Hat Allah ihm Gutes geschickt?",
+   "all_takes": [
+    {
+     "take": 0,
+     "generation_id": "4UVr73lFowL8NutrQ7cO",
+     "verify": "pass",
+     "diff": ""
+    }
+   ]
+  },
+  {
+   "lang": "de",
+   "id": "s3d",
+   "speaker": "oma",
+   "generation_id": "t0FSIIsdJdJ9egtrKAk2",
+   "content_url": "https://elevenlabsusercontent.com/database/workspace/23b215c39a81481a96c3ff194c7f69a7/content_generation/9cOiwoYVSewzWd6Gcy3B/t0FSIIsdJdJ9egtrKAk2/content.mp3?Expires=1795975200&KeyName=assets-cdn-key-1&Signature=lDNoBx3nNFrh25QUEmfs1ZlhbE0=",
+   "duration_s": 33.2,
+   "verify": "pass",
+   "diff": "",
+   "retakes": 0,
+   "descript_transcript": "Bald kam eine der beiden schüchtern und sagte: „Mein Vater will dich belohnen.\" Als Musa zu ihm kam und ihm seine Geschichte erzählte, sagte ihr Vater: „Fürchte dich nicht. Du bist dem ungerechten Volk entkommen.\" Musa heiratete eine seiner Töchter und sollte acht Jahre bei ihm arbeiten. Zehn durfte er freiwillig daraus machen",
+   "all_takes": [
+    {
+     "take": 0,
+     "generation_id": "t0FSIIsdJdJ9egtrKAk2",
+     "verify": "pass",
+     "diff": ""
+    }
+   ]
+  },
+  {
+   "lang": "de",
+   "id": "s4a",
+   "speaker": "oma",
+   "generation_id": "M40WbVT1vUgoyobFc9s1",
+   "content_url": "https://elevenlabsusercontent.com/database/workspace/23b215c39a81481a96c3ff194c7f69a7/content_generation/lY6cNSsRyyc1eENjFjLD/M40WbVT1vUgoyobFc9s1/content.mp3?Expires=1795975200&KeyName=assets-cdn-key-1&Signature=J1RDed7puuG0Zfjn8mp6z7udBbI=",
+   "duration_s": 15.36,
+   "verify": "pass",
+   "diff": "",
+   "retakes": 0,
+   "descript_transcript": "Nach diesen Jahren zog Musa mit seiner Familie fort. An der Seite des Berges sah er ein Feuer und sagte: \"Bleibt hier. Vielleicht bringe ich euch Feuer zum Wärmen.\"",
+   "all_takes": [
+    {
+     "take": 0,
+     "generation_id": "M40WbVT1vUgoyobFc9s1",
+     "verify": "pass",
+     "diff": ""
+    }
+   ]
+  },
+  {
+   "lang": "de",
+   "id": "k_s4a",
+   "speaker": "noah",
+   "generation_id": "ZNR2TR15Osivf7N39Lxi",
+   "content_url": "https://elevenlabsusercontent.com/database/workspace/23b215c39a81481a96c3ff194c7f69a7/content_generation/KEFzSvuM0ru6C6UunOX7/ZNR2TR15Osivf7N39Lxi/content.mp3?Expires=1795975200&KeyName=assets-cdn-key-1&Signature=7sDlc_T0DenrESf3TfZdIejLDRg=",
+   "duration_s": 3.04,
+   "verify": "pass",
+   "diff": "",
+   "retakes": 0,
+   "descript_transcript": "Ein Feuer? Und was ist dann passiert?",
+   "all_takes": [
+    {
+     "take": 0,
+     "generation_id": "ZNR2TR15Osivf7N39Lxi",
+     "verify": "pass",
+     "diff": ""
+    }
+   ]
+  },
+  {
+   "lang": "de",
+   "id": "s4a_2",
+   "speaker": "oma",
+   "generation_id": "2dmXGYko80QOEzMxpA24",
+   "content_url": "https://elevenlabsusercontent.com/database/workspace/23b215c39a81481a96c3ff194c7f69a7/content_generation/IldJnhczh99LoKXpCVKh/2dmXGYko80QOEzMxpA24/content.mp3?Expires=1795975200&KeyName=assets-cdn-key-1&Signature=SCZmTxjgwywxjUSsGadanpROr_Q=",
+   "duration_s": 46.0,
+   "verify": "pass",
+   "diff": "(ok: orthographic split 'dort hinkam'~'dorthin kam')",
+   "retakes": 0,
+   "descript_transcript": "Ich suche Zuflucht bei Allah vor dem gesteinigten Satan. Als er dorthin kam, wurde ihm zugerufen: „Oh, Musa, gewiss, ich bin dein Herr. So ziehe deine Schuhe aus. Du befindest dich im geheiligten Tal Tuwa.\" Und Allah sagte noch mehr zu Musa. Ich lese es euch aus dem Koran vor. Ich suche Zuflucht bei Allah vor dem gesteinigten Satan.\n„Gewiss, ich bin Allah. Es gibt keinen Gott außer mir. So diene mir und verrichte das Gebet zu meinem Gedenken.\"",
+   "all_takes": [
+    {
+     "take": 0,
+     "generation_id": "2dmXGYko80QOEzMxpA24",
+     "verify": "pass",
+     "diff": "(ok: orthographic split 'dort hinkam'~'dorthin kam')"
+    }
+   ]
+  },
+  {
+   "lang": "de",
+   "id": "s4b",
+   "speaker": "ilyas",
+   "generation_id": "qcPVYrvAiq2p6AJbO5eM",
+   "content_url": "https://elevenlabsusercontent.com/database/workspace/23b215c39a81481a96c3ff194c7f69a7/content_generation/48wPIGdMhoBHxp5ZPrUg/qcPVYrvAiq2p6AJbO5eM/content.mp3?Expires=1795975200&KeyName=assets-cdn-key-1&Signature=iX1O8tI-PmHao_K-PQ8v_agDoF4=",
+   "duration_s": 1.84,
+   "verify": "pass",
+   "diff": "",
+   "retakes": 0,
+   "descript_transcript": "Allah hat mit ihm gesprochen?",
+   "all_takes": [
+    {
+     "take": 0,
+     "generation_id": "qcPVYrvAiq2p6AJbO5eM",
+     "verify": "pass",
+     "diff": ""
+    }
+   ]
+  },
+  {
+   "lang": "de",
+   "id": "s4c",
+   "speaker": "oma",
+   "generation_id": "KqNwVGbtjhZnw9inEPMY",
+   "content_url": "https://elevenlabsusercontent.com/database/workspace/23b215c39a81481a96c3ff194c7f69a7/content_generation/OM6lUBhw28vxJcvY1oHw/KqNwVGbtjhZnw9inEPMY/content.mp3?Expires=1795975200&KeyName=assets-cdn-key-1&Signature=No9b6bSWAWu2Z-YXvuUE6PmQtPE=",
+   "duration_s": 14.0,
+   "verify": "pass",
+   "diff": "",
+   "retakes": 0,
+   "descript_transcript": "Ja, mein Schatz. Zu Musa hat Allah unmittelbar gesprochen. Das heißt, Allah selbst hat mit ihm gesprochen. Darum nennt man ihn Kalimullah",
+   "all_takes": [
+    {
+     "take": 0,
+     "generation_id": "KqNwVGbtjhZnw9inEPMY",
+     "verify": "pass",
+     "diff": ""
+    }
+   ]
+  },
+  {
+   "lang": "de",
+   "id": "s4d",
+   "speaker": "oma",
+   "generation_id": "YFbWVMq1yewy1diB21FF",
+   "content_url": "https://elevenlabsusercontent.com/database/workspace/23b215c39a81481a96c3ff194c7f69a7/content_generation/lijAqfxnWwGKg67QnAbq/YFbWVMq1yewy1diB21FF/content.mp3?Expires=1795975200&KeyName=assets-cdn-key-1&Signature=Z-z4yrwCqqA5UKq8Ne0uvLnfFd0=",
+   "duration_s": 44.88,
+   "verify": "pass",
+   "diff": "(ok: orthographic split 'so das'~'sodas')",
+   "retakes": 0,
+   "descript_transcript": "Dann schickte Allah Musa zu Pharao und Musa sprach ein schönes Bittgebet. Ich lese es euch aus dem Koran vor. Ich suche Zuflucht bei Allah vor dem gesteinigten Satan. Er sagte: „Mein Herr, weite mir meine Brust und mache mir meine Angelegenheit leicht und löse den Knoten in meiner Zunge, sodass sie meine Worte verstehen und bestelle mir von meinen Angehörigen einen, der die Last mitträgt.\nHarun, meinen Bruder.",
+   "all_takes": [
+    {
+     "take": 0,
+     "generation_id": "YFbWVMq1yewy1diB21FF",
+     "verify": "pass",
+     "diff": "(ok: orthographic split 'so das'~'sodas')"
+    }
+   ]
+  },
+  {
+   "lang": "de",
+   "id": "s4d_2",
+   "speaker": "oma",
+   "generation_id": "tsjiaCXOO7OyJ1OOwBkQ",
+   "content_url": "https://elevenlabsusercontent.com/database/workspace/23b215c39a81481a96c3ff194c7f69a7/content_generation/0DBgca6acFSvb1nyMQyv/tsjiaCXOO7OyJ1OOwBkQ/content.mp3?Expires=1795975200&KeyName=assets-cdn-key-1&Signature=y7rpu18SCaGI-teG7f8iXqEe17A=",
+   "duration_s": 18.88,
+   "verify": "pass",
+   "diff": "",
+   "retakes": 0,
+   "descript_transcript": "Und Allah erhörte ihn. Ich lese euch aus dem Koran vor. Ich suche Zuflucht bei Allah vor dem gesteinigten Satan. Er sagte: „Deine Bitte ist dir ja gewährt, o Musa",
+   "all_takes": [
+    {
+     "take": 0,
+     "generation_id": "tsjiaCXOO7OyJ1OOwBkQ",
+     "verify": "pass",
+     "diff": ""
+    }
+   ]
+  },
+  {
+   "lang": "de",
+   "id": "s5a",
+   "speaker": "oma",
+   "generation_id": "V0lN0sW5l9q1qTkGBXHN",
+   "content_url": "https://elevenlabsusercontent.com/database/workspace/23b215c39a81481a96c3ff194c7f69a7/content_generation/cTdOyMedxlvWf3qv3aEe/V0lN0sW5l9q1qTkGBXHN/content.mp3?Expires=1795975200&KeyName=assets-cdn-key-1&Signature=9kqqVDsLFiI8UaDhxNguqLA5aDY=",
+   "duration_s": 23.04,
+   "verify": "fail",
+   "diff": "replace: 'israils' -> 'israels' | Nur Israils->Israels: Descript schreibt in allen 6 Takes mit 'Is-ra-iils' das deutsche Standardwort 'Israels' (wahrscheinlich ASR-Normalisierung, nicht hörbar prüfbar) – Besitzer bitte anhören.",
+   "retakes": 0,
+   "descript_transcript": "Allah machte Harun, Friede sei mit ihm, auch zu einem Propheten und schickte beide zu Pharao. Sie sollten freundlich mit ihm reden. Vielleicht denkt er nach oder fürchtet Allah und ihm sagen: „Lass die Kinder Israels mit uns gehen.\"",
+   "all_takes": [
+    {
+     "take": 0,
+     "generation_id": "V0lN0sW5l9q1qTkGBXHN",
+     "verify": "fail",
+     "diff": "replace: 'israils' -> 'israels'"
+    }
+   ]
+  },
+  {
+   "lang": "de",
+   "id": "s5a_2",
+   "speaker": "oma",
+   "generation_id": "LdTfuLr7N6bcFK2Cwbdg",
+   "content_url": "https://elevenlabsusercontent.com/database/workspace/23b215c39a81481a96c3ff194c7f69a7/content_generation/hheKRUeWcv1LruCw2Dy4/LdTfuLr7N6bcFK2Cwbdg/content.mp3?Expires=1795975200&KeyName=assets-cdn-key-1&Signature=q-mY4Qh3j1-RAulwtbNDRgJzv-k=",
+   "duration_s": 21.12,
+   "verify": "pass",
+   "diff": "",
+   "retakes": 0,
+   "descript_transcript": "Musa zeigte Pharao zwei Zeichen von Allah. Sein Stock wurde zur Schlange und seine Hand kam weiß heraus, ohne Krankheit. Doch Pharao glaubte nicht. Er nannte es Zauberei und holte die besten Zauberer",
+   "all_takes": [
+    {
+     "take": 0,
+     "generation_id": "LdTfuLr7N6bcFK2Cwbdg",
+     "verify": "pass",
+     "diff": ""
+    }
+   ]
+  },
+  {
+   "lang": "de",
+   "id": "s5b",
+   "speaker": "oma",
+   "generation_id": "Ah8Lh92KyOUJ4ZSbQg8b",
+   "content_url": "https://elevenlabsusercontent.com/database/workspace/23b215c39a81481a96c3ff194c7f69a7/content_generation/mBWAxuGUu2AopIpBOKfF/Ah8Lh92KyOUJ4ZSbQg8b/content.mp3?Expires=1795975200&KeyName=assets-cdn-key-1&Signature=JD5p9yM8PhdxEp7pQec5FBQzI54=",
+   "duration_s": 26.16,
+   "verify": "pass",
+   "diff": "",
+   "retakes": 0,
+   "descript_transcript": "Die Zauberer fragten: \"Wirfst du zuerst oder wir?\" Musa sagte: \"Werft ihr.\" Durch ihre Zauberei kam es Musa so vor, als ob ihre Stricke und Stöcke sich bewegten. Da gab Allah Musa ein, seinen Stock zu werfen und er verschlang alles, was sie gemacht hatten",
+   "all_takes": [
+    {
+     "take": 0,
+     "generation_id": "Ah8Lh92KyOUJ4ZSbQg8b",
+     "verify": "pass",
+     "diff": ""
+    }
+   ]
+  },
+  {
+   "lang": "de",
+   "id": "s5c",
+   "speaker": "noah",
+   "generation_id": "YflD1yUr6lA1FgGSv8lU",
+   "content_url": "https://elevenlabsusercontent.com/database/workspace/23b215c39a81481a96c3ff194c7f69a7/content_generation/Mr67ItY5ddi4Njw2AU61/YflD1yUr6lA1FgGSv8lU/content.mp3?Expires=1795975200&KeyName=assets-cdn-key-1&Signature=4gqhj-72-r8SDJ43P3dSiPV15PE=",
+   "duration_s": 3.44,
+   "verify": "pass",
+   "diff": "",
+   "retakes": 0,
+   "descript_transcript": "Ha, gegen Allahs Zeichen hilft kein Zaubertrick",
+   "all_takes": [
+    {
+     "take": 0,
+     "generation_id": "YflD1yUr6lA1FgGSv8lU",
+     "verify": "pass",
+     "diff": ""
+    }
+   ]
+  },
+  {
+   "lang": "de",
+   "id": "s5d",
+   "speaker": "oma",
+   "generation_id": "3EJEYWk1qJ73At9QCBPT",
+   "content_url": "https://elevenlabsusercontent.com/database/workspace/23b215c39a81481a96c3ff194c7f69a7/content_generation/a6Jwedd8d3uiFd3LsFoK/3EJEYWk1qJ73At9QCBPT/content.mp3?Expires=1795975200&KeyName=assets-cdn-key-1&Signature=sDcJJdyuA9VfJnQXIU2MHlwdCDs=",
+   "duration_s": 16.88,
+   "verify": "pass",
+   "diff": "",
+   "retakes": 0,
+   "descript_transcript": "Da legten die Zauberer ihre Stirn auf den Boden und sagten: \"Wir glauben an den Herrn von Harun und Musa.\" Pharao drohte ihnen, aber sie blieben standhaft",
+   "all_takes": [
+    {
+     "take": 0,
+     "generation_id": "3EJEYWk1qJ73At9QCBPT",
+     "verify": "pass",
+     "diff": ""
+    }
+   ]
+  },
+  {
+   "lang": "de",
+   "id": "s6a",
+   "speaker": "oma",
+   "generation_id": "2NwJklFLUrihVXiSVcef",
+   "content_url": "https://elevenlabsusercontent.com/database/workspace/23b215c39a81481a96c3ff194c7f69a7/content_generation/Kzk0o3jKlu515ByuTgGT/2NwJklFLUrihVXiSVcef/content.mp3?Expires=1795975200&KeyName=assets-cdn-key-1&Signature=i_tX9koKHdYovp3pmMENJBOO2cQ=",
+   "duration_s": 18.64,
+   "verify": "fail",
+   "diff": "replace: 'israils' -> 'israels' | Nur Israils->Israels: Descript schreibt in allen 6 Takes mit 'Is-ra-iils' das deutsche Standardwort 'Israels' (wahrscheinlich ASR-Normalisierung, nicht hörbar prüfbar) – Besitzer bitte anhören.",
+   "retakes": 0,
+   "descript_transcript": "Dann zog Musa auf Allahs Befehl nachts mit den Kindern Israels fort. Pharao und sein Heer kamen hinterher. Vor ihnen lag das Meer. Musas Leute riefen: \"Gleich holen sie uns ein.\"",
+   "all_takes": [
+    {
+     "take": 0,
+     "generation_id": "2NwJklFLUrihVXiSVcef",
+     "verify": "fail",
+     "diff": "replace: 'israils' -> 'israels'"
+    }
+   ]
+  },
+  {
+   "lang": "de",
+   "id": "s6b",
+   "speaker": "ilyas",
+   "generation_id": "tKx9JtBwEHNEM7zAtlO4",
+   "content_url": "https://elevenlabsusercontent.com/database/workspace/23b215c39a81481a96c3ff194c7f69a7/content_generation/zDU260n8oRqtWrcloMPW/tKx9JtBwEHNEM7zAtlO4/content.mp3?Expires=1795975200&KeyName=assets-cdn-key-1&Signature=x4zPPpUK0drjOLWoFuco1fOB8xY=",
+   "duration_s": 1.76,
+   "verify": "pass",
+   "diff": "",
+   "retakes": 0,
+   "descript_transcript": "Oh, und was hat Musa gemacht?",
+   "all_takes": [
+    {
+     "take": 0,
+     "generation_id": "tKx9JtBwEHNEM7zAtlO4",
+     "verify": "pass",
+     "diff": ""
+    }
+   ]
+  },
+  {
+   "lang": "de",
+   "id": "s6c",
+   "speaker": "oma",
+   "generation_id": "blyd0UW3xZCmvJ1sdr4V",
+   "content_url": "https://elevenlabsusercontent.com/database/workspace/23b215c39a81481a96c3ff194c7f69a7/content_generation/oQR9Agph5H2lIpjAWrqn/blyd0UW3xZCmvJ1sdr4V/content.mp3?Expires=1795975200&KeyName=assets-cdn-key-1&Signature=Gdtsj1V6d9bj99JgJyUmVSC55QE=",
+   "duration_s": 43.92,
+   "verify": "pass",
+   "diff": "",
+   "retakes": 0,
+   "descript_transcript": "Aber Musa vertraute auf seinen Herrn. Ich lese euch aus dem Koran vor. Ich suche Zuflucht bei Allah vor dem gesteinigten Satan. Er sagte: „Keineswegs, denn mit mir ist mein Herr. Er wird mich leiten.“ Auf Allahs Befehl schlug Musa mit dem Stock auf das Meer. Da teilte sich das Meer und jede Seite war wie ein riesiger Berg und es entstand ein trockener Weg durch das Meer",
+   "all_takes": [
+    {
+     "take": 0,
+     "generation_id": "blyd0UW3xZCmvJ1sdr4V",
+     "verify": "pass",
+     "diff": ""
+    }
+   ]
+  },
+  {
+   "lang": "de",
+   "id": "s6d",
+   "speaker": "oma",
+   "generation_id": "SQGcqtDl8OxoDKgJRIaj",
+   "content_url": "https://elevenlabsusercontent.com/database/workspace/23b215c39a81481a96c3ff194c7f69a7/content_generation/jiy9w5n9U5pjh9NeQduQ/SQGcqtDl8OxoDKgJRIaj/content.mp3?Expires=1795975200&KeyName=assets-cdn-key-1&Signature=TSt-xh2lomTYWjGB6M3FgspZsKU=",
+   "duration_s": 34.0,
+   "verify": "fail",
+   "diff": "replace: 'israils' -> 'israels' | Nur Israils->Israels: Descript schreibt in allen 6 Takes mit 'Is-ra-iils' das deutsche Standardwort 'Israels' (wahrscheinlich ASR-Normalisierung, nicht hörbar prüfbar) – Besitzer bitte anhören.",
+   "retakes": 0,
+   "descript_transcript": "Musa und die Kinder Israels gingen sicher hindurch. Als Pharao mit seinem Heer folgte, schloss sich das Meer und Pharao und sein Heer konnten Musa nicht mehr erreichen. Ich lese euch aus dem Koran vor. Ich suche Zuflucht bei Allah vor dem gesteinigten Satan. Und wir retteten Musa und diejenigen, die mit ihm waren, allesamt",
+   "all_takes": [
+    {
+     "take": 0,
+     "generation_id": "SQGcqtDl8OxoDKgJRIaj",
+     "verify": "fail",
+     "diff": "replace: 'israils' -> 'israels'"
+    }
+   ]
+  },
+  {
+   "lang": "de",
+   "id": "s6e",
+   "speaker": "noah",
+   "generation_id": "Bak9M5fBhhv6LSoV4Kkb",
+   "content_url": "https://elevenlabsusercontent.com/database/workspace/23b215c39a81481a96c3ff194c7f69a7/content_generation/B0cTngbiMnZgkUQpJ5dz/Bak9M5fBhhv6LSoV4Kkb/content.mp3?Expires=1795975200&KeyName=assets-cdn-key-1&Signature=aI0L37bXH6ElxtmWpo1xattVcM0=",
+   "duration_s": 1.84,
+   "verify": "pass",
+   "diff": "",
+   "retakes": 0,
+   "descript_transcript": "Was für ein Wunder!",
+   "all_takes": [
+    {
+     "take": 0,
+     "generation_id": "Bak9M5fBhhv6LSoV4Kkb",
+     "verify": "pass",
+     "diff": ""
+    }
+   ]
+  },
+  {
+   "lang": "de",
+   "id": "s6f",
+   "speaker": "oma",
+   "generation_id": "xJmhxGPatDhRuLdm7hQX",
+   "content_url": "https://elevenlabsusercontent.com/database/workspace/23b215c39a81481a96c3ff194c7f69a7/content_generation/cBJk0QABxuRPaJ3cn8qq/xJmhxGPatDhRuLdm7hQX/content.mp3?Expires=1795975200&KeyName=assets-cdn-key-1&Signature=MURu6bvLe1TSXSwLch55iPqmMlw=",
+   "duration_s": 28.0,
+   "verify": "fail",
+   "diff": "replace: 'israils' -> 'israels' | Nur Israils->Israels: Descript schreibt in allen 6 Takes mit 'Is-ra-iils' das deutsche Standardwort 'Israels' (wahrscheinlich ASR-Normalisierung, nicht hörbar prüfbar) – Besitzer bitte anhören.",
+   "retakes": 0,
+   "descript_transcript": "Aschura ist der zehnte Tag im Monat Muharram. An diesem Tag hat Allah die Kinder Israels gerettet. Unser Prophet Muhammad, Allah segne ihn und schenke ihm Frieden, fastete an diesem Tag und befahl, an ihm zu fasten. Für uns ist dieses Fasten heute freiwillig",
+   "all_takes": [
+    {
+     "take": 0,
+     "generation_id": "xJmhxGPatDhRuLdm7hQX",
+     "verify": "fail",
+     "diff": "replace: 'israils' -> 'israels'"
+    }
+   ]
+  },
+  {
+   "lang": "de",
+   "id": "s7a",
+   "speaker": "oma",
+   "generation_id": "2QqtJYHgqwRi39gs0YNo",
+   "content_url": "https://elevenlabsusercontent.com/database/workspace/23b215c39a81481a96c3ff194c7f69a7/content_generation/hgGXJPOqqepi3M3mXZ54/2QqtJYHgqwRi39gs0YNo/content.mp3?Expires=1795975200&KeyName=assets-cdn-key-1&Signature=dQQU1SAKsWeVJUIxWRLU9cpYgGA=",
+   "duration_s": 26.08,
+   "verify": "pass",
+   "diff": "",
+   "retakes": 0,
+   "descript_transcript": "Oh, sie schlafen schon. Und ihr, die ihr zuhört, wenn ihr Angst habt, sagt wie Musa: Mit mir ist mein Herr. Und wenn etwas schwer ist, betet: Mein Herr, weite mir meine Brust und mache mir meine Angelegenheit leicht",
+   "all_takes": [
+    {
+     "take": 0,
+     "generation_id": "2QqtJYHgqwRi39gs0YNo",
+     "verify": "pass",
+     "diff": ""
+    }
+   ]
+  },
+  {
+   "lang": "de",
+   "id": "s7b",
+   "speaker": "oma",
+   "generation_id": "oPTmpuwgA7UxRV6fotGo",
+   "content_url": "https://elevenlabsusercontent.com/database/workspace/23b215c39a81481a96c3ff194c7f69a7/content_generation/67xYPXsxLfidmYQhnCb8/oPTmpuwgA7UxRV6fotGo/content.mp3?Expires=1795975200&KeyName=assets-cdn-key-1&Signature=hrlBsZEchMNK2_M6ZvGu_B1At78=",
+   "duration_s": 6.88,
+   "verify": "pass",
+   "diff": "",
+   "retakes": 0,
+   "descript_transcript": "Nächstes Mal erzähle ich euch von Harun. Friede sei mit ihm. Musas Bruder",
+   "all_takes": [
+    {
+     "take": 0,
+     "generation_id": "oPTmpuwgA7UxRV6fotGo",
+     "verify": "pass",
+     "diff": ""
+    }
+   ]
+  },
+  {
+   "lang": "de",
+   "id": "close",
+   "speaker": "oma",
+   "generation_id": "7qiaNKTMDyqBCF7cgRNf",
+   "content_url": "https://elevenlabsusercontent.com/database/workspace/23b215c39a81481a96c3ff194c7f69a7/content_generation/j2ESxQ9YQv4g1qxWT05q/7qiaNKTMDyqBCF7cgRNf/content.mp3?Expires=1795975200&KeyName=assets-cdn-key-1&Signature=jkK95dXq9tkbpJ8XShfWLLLG9Zs=",
+   "duration_s": 16.24,
+   "verify": "pass",
+   "diff": "",
+   "retakes": 0,
+   "descript_transcript": "Und ihr, liebe Väter und Mütter, abonniert unseren Kanal und teilt diese Geschichten mit denen, die ihr liebt, damit wir gemeinsam die schöne Botschaft des Islam an unsere Kinder weitergeben",
+   "all_takes": [
+    {
+     "take": 0,
+     "generation_id": "7qiaNKTMDyqBCF7cgRNf",
+     "verify": "pass",
+     "diff": ""
+    }
+   ]
+  },
+  {
+   "lang": "de",
+   "id": "final",
+   "speaker": "oma",
+   "generation_id": "ecVBb8WUyMHX1cG1DB0E",
+   "content_url": "https://elevenlabsusercontent.com/database/workspace/23b215c39a81481a96c3ff194c7f69a7/content_generation/Bo1dn8LZas6O5VUogIfM/ecVBb8WUyMHX1cG1DB0E/content.mp3?Expires=1795975200&KeyName=assets-cdn-key-1&Signature=hkMtrxML6wkPOZyfimibQ5w9paI=",
+   "duration_s": 4.48,
+   "verify": "pass",
+   "diff": "",
+   "retakes": 0,
+   "descript_transcript": "Schlaft gut, meine Lieben. Allah beschütze euch",
+   "all_takes": [
+    {
+     "take": 0,
+     "generation_id": "ecVBb8WUyMHX1cG1DB0E",
+     "verify": "pass",
+     "diff": ""
+    }
+   ]
+  },
+  {
+   "lang": "ar",
+   "id": "open",
+   "speaker": "oma",
+   "generation_id": "4NBqBYY74SHA98RPDMPR",
+   "content_url": "https://elevenlabsusercontent.com/database/workspace/23b215c39a81481a96c3ff194c7f69a7/content_generation/7d3ZZ8ypSCFBKHH2KjbS/4NBqBYY74SHA98RPDMPR/content.mp3?Expires=1795975200&KeyName=assets-cdn-key-1&Signature=h96XWScx_nOWpIXcorgwVlsPQTM=",
+   "duration_s": 3.92,
+   "verify": "pass",
+   "diff": "",
+   "retakes": 0,
+   "descript_transcript": "بسم الله. السلام عليكم يا أحبائي",
+   "all_takes": [
+    {
+     "take": 0,
+     "generation_id": "4NBqBYY74SHA98RPDMPR",
+     "verify": "pass",
+     "diff": ""
+    }
+   ]
+  },
+  {
+   "lang": "ar",
+   "id": "s1a",
+   "speaker": "oma",
+   "generation_id": "NtxUZEaXcxjOMv16XNPT",
+   "content_url": "https://elevenlabsusercontent.com/database/workspace/23b215c39a81481a96c3ff194c7f69a7/content_generation/ea3aRQi2xJxs0EphQttp/NtxUZEaXcxjOMv16XNPT/content.mp3?Expires=1795975200&KeyName=assets-cdn-key-1&Signature=V8AFMjdFGDgcEXzVXxOLmrBvz84=",
+   "duration_s": 7.52,
+   "verify": "pass",
+   "diff": "",
+   "retakes": 0,
+   "descript_transcript": "نوح، إلياس، وعدتكما بقصة عن رضيع في صندوق على نهر. من يضع رضيعًا في نهر؟",
+   "all_takes": [
+    {
+     "take": 0,
+     "generation_id": "NtxUZEaXcxjOMv16XNPT",
+     "verify": "pass",
+     "diff": ""
+    }
+   ]
+  },
+  {
+   "lang": "ar",
+   "id": "s1b",
+   "speaker": "ilyas",
+   "generation_id": "drkKZ73tg8kIKN86Qm7X",
+   "content_url": "https://elevenlabsusercontent.com/database/workspace/23b215c39a81481a96c3ff194c7f69a7/content_generation/x21uSmWL38IaKdyFLZy4/drkKZ73tg8kIKN86Qm7X/content.mp3?Expires=1795975200&KeyName=assets-cdn-key-1&Signature=YkAkZau2IzCpOF_gs17xEdjmOJI=",
+   "duration_s": 0.96,
+   "verify": "pass",
+   "diff": "",
+   "retakes": 1,
+   "descript_transcript": "هذا خطير.",
+   "all_takes": [
+    {
+     "take": 0,
+     "generation_id": "W7ctyG0JB2OQL9c1PBQD",
+     "verify": "fail",
+     "diff": "insert: '' -> 'للغايه'"
+    },
+    {
+     "take": 1,
+     "generation_id": "drkKZ73tg8kIKN86Qm7X",
+     "verify": "pass",
+     "diff": ""
+    }
+   ]
+  },
+  {
+   "lang": "ar",
+   "id": "s1c",
+   "speaker": "oma",
+   "generation_id": "x4pYVWR7vQCnQfKuOxKI",
+   "content_url": "https://elevenlabsusercontent.com/database/workspace/23b215c39a81481a96c3ff194c7f69a7/content_generation/Eo8Ot8C8PfjP1SzBJN07/x4pYVWR7vQCnQfKuOxKI/content.mp3?Expires=1795975200&KeyName=assets-cdn-key-1&Signature=jP3t-5tuMqp5lSZVi8C7uM0hn7Y=",
+   "duration_s": 3.44,
+   "verify": "pass",
+   "diff": "",
+   "retakes": 0,
+   "descript_transcript": "الليلة أحكي عن النبي موسى عليه السلام",
+   "all_takes": [
+    {
+     "take": 0,
+     "generation_id": "x4pYVWR7vQCnQfKuOxKI",
+     "verify": "pass",
+     "diff": ""
+    }
+   ]
+  },
+  {
+   "lang": "ar",
+   "id": "s2a",
+   "speaker": "oma",
+   "generation_id": "HW3FkQSCr6h2IDrBuXkD",
+   "content_url": "https://elevenlabsusercontent.com/database/workspace/23b215c39a81481a96c3ff194c7f69a7/content_generation/exYvdQXR0RdJL4WgKWXJ/HW3FkQSCr6h2IDrBuXkD/content.mp3?Expires=1795975200&KeyName=assets-cdn-key-1&Signature=98UYM6ovt1NIcM7uOQ37p5rwZRM=",
+   "duration_s": 14.96,
+   "verify": "pass",
+   "diff": "",
+   "retakes": 0,
+   "descript_transcript": "بنو إسرائيل هم أبناء النبي يعقوب عليه السلام. وفي مصر كان فرعون يظلم بني إسرائيل ولا يريد لأبنائهم الصغار أن يكبروا. وفي ذلك الوقت ولد لأم منهم طفل، موسى",
+   "all_takes": [
+    {
+     "take": 0,
+     "generation_id": "HW3FkQSCr6h2IDrBuXkD",
+     "verify": "pass",
+     "diff": ""
+    }
+   ]
+  },
+  {
+   "lang": "ar",
+   "id": "s2b",
+   "speaker": "oma",
+   "generation_id": "jxUlaPuZTYZ9kYo6YziB",
+   "content_url": "https://elevenlabsusercontent.com/database/workspace/23b215c39a81481a96c3ff194c7f69a7/content_generation/A3TpmsAXn98optoisT0X/jxUlaPuZTYZ9kYo6YziB/content.mp3?Expires=1795975200&KeyName=assets-cdn-key-1&Signature=BJzxr9GcuWSybWVg_yaLSq5iHzE=",
+   "duration_s": 21.44,
+   "verify": "fail",
+   "diff": "replace: 'فوضعته' -> 'فوبعته' | Koran-Teil im finalen Take korrekt (أرضعيه). Außerhalb des Verses hört Descript in allen 3 Takes 'فوضعته' als 'فوبعته/فوبعثه' (ض->ب) – Besitzer bitte anhören.",
+   "retakes": 2,
+   "descript_transcript": "أعوذ بالله من الشيطان الرجيم. وأوحينا إلى أم موسى أن أرضعيه، فإذا خفت عليه فألقيه في اليم، ولا تخافي ولا تحزني، إنا رادوه إليك وجاعلوه من المرسلين، فوبعته في صندوق على النهر",
+   "all_takes": [
+    {
+     "take": 0,
+     "generation_id": "q49LzTmjKYCwR3HcuHsG",
+     "verify": "fail",
+     "diff": "replace: 'ارضعيه' -> 'اربعيه'; replace: 'فوضعته' -> 'فوبعته'"
+    },
+    {
+     "take": 1,
+     "generation_id": "SblppNnQICVjaIt7H8di",
+     "verify": "fail",
+     "diff": "replace: 'فوضعته' -> 'فوبعثه'"
+    },
+    {
+     "take": 2,
+     "generation_id": "jxUlaPuZTYZ9kYo6YziB",
+     "verify": "fail",
+     "diff": "replace: 'فوضعته' -> 'فوبعته'"
+    }
+   ]
+  },
+  {
+   "lang": "ar",
+   "id": "s2c",
+   "speaker": "noah",
+   "generation_id": "Z775RjluOqOntC8mD0Gs",
+   "content_url": "https://elevenlabsusercontent.com/database/workspace/23b215c39a81481a96c3ff194c7f69a7/content_generation/he6YuirTGvzUyATUICN7/Z775RjluOqOntC8mD0Gs/content.mp3?Expires=1795975200&KeyName=assets-cdn-key-1&Signature=f7ENe9KdAuODlwj-ubsI84TsTxE=",
+   "duration_s": 1.84,
+   "verify": "pass",
+   "diff": "",
+   "retakes": 0,
+   "descript_transcript": "وإلى أين ذهب الصندوق؟",
+   "all_takes": [
+    {
+     "take": 0,
+     "generation_id": "Z775RjluOqOntC8mD0Gs",
+     "verify": "pass",
+     "diff": ""
+    }
+   ]
+  },
+  {
+   "lang": "ar",
+   "id": "s2d",
+   "speaker": "oma",
+   "generation_id": "PZ9BRqkSbevAZ319cGlO",
+   "content_url": "https://elevenlabsusercontent.com/database/workspace/23b215c39a81481a96c3ff194c7f69a7/content_generation/tpo5bFKv2fQz6DASrKZy/PZ9BRqkSbevAZ319cGlO/content.mp3?Expires=1795975200&KeyName=assets-cdn-key-1&Signature=J31GorEC7v-Fale2sZBgHnWo9aE=",
+   "duration_s": 13.28,
+   "verify": "pass",
+   "diff": "",
+   "retakes": 0,
+   "descript_transcript": "حمل الماء الصندوق إلى الشاطئ، فأخذه أهل فرعون. وقالت امرأة فرعون لفرعون: سيكون فرحة لي ولك، لا تؤذوه، لعله ينفعنا أو نتخذه ولدا.",
+   "all_takes": [
+    {
+     "take": 0,
+     "generation_id": "PZ9BRqkSbevAZ319cGlO",
+     "verify": "pass",
+     "diff": ""
+    }
+   ]
+  },
+  {
+   "lang": "ar",
+   "id": "s2e",
+   "speaker": "oma",
+   "generation_id": "pGf7gQM9fk5ueTWj6SHk",
+   "content_url": "https://elevenlabsusercontent.com/database/workspace/23b215c39a81481a96c3ff194c7f69a7/content_generation/IJ3SocyGKXTTbFHfDfzQ/pGf7gQM9fk5ueTWj6SHk/content.mp3?Expires=1795975200&KeyName=assets-cdn-key-1&Signature=6yUdttvccn-XyqreIa9SvBtAOW8=",
+   "duration_s": 16.72,
+   "verify": "fail",
+   "diff": "replace: 'يرضع' -> 'يربي' | In allen 3 Takes hört Descript 'يرضع' als 'يربى' (ض); Take 0 gewählt (nur diese 1 Abweichung; r1 zusätzlich 'لأن'->'يا أما', r2 zusätzlich eingefügtes 'ثور') – Besitzer bitte anhören.",
+   "retakes": 2,
+   "descript_transcript": "وكانت أخته تتبع الصندوق سرًا، ولم يقبل الرضيع أن يربى من أي امرأة لأن الله منعه، فدلتهم أخته على أهل بيت يعتنون به، فإذا بها أمه نفسها، ففرحت الأم، ووعد الله حق.",
+   "all_takes": [
+    {
+     "take": 0,
+     "generation_id": "pGf7gQM9fk5ueTWj6SHk",
+     "verify": "fail",
+     "diff": "replace: 'يرضع' -> 'يربي'"
+    },
+    {
+     "take": 1,
+     "generation_id": "klYYcXxXkLBkcvHlgdfL",
+     "verify": "fail",
+     "diff": "replace: 'يرضع' -> 'يربي'; replace: 'لان' -> 'يا اما'"
+    },
+    {
+     "take": 2,
+     "generation_id": "C3l4t2lZkBKs3A6nmdMK",
+     "verify": "fail",
+     "diff": "insert: '' -> 'ثور'; replace: 'يرضع' -> 'يربي'"
+    }
+   ]
+  },
+  {
+   "lang": "ar",
+   "id": "s3a",
+   "speaker": "oma",
+   "generation_id": "JVJPjPhZpEGYI7kQSQVm",
+   "content_url": "https://elevenlabsusercontent.com/database/workspace/23b215c39a81481a96c3ff194c7f69a7/content_generation/hAsobDcRLyi2MbITBaMT/JVJPjPhZpEGYI7kQSQVm/content.mp3?Expires=1795975200&KeyName=assets-cdn-key-1&Signature=itORzuvx-7VfADD0T7IkC_u_Q7U=",
+   "duration_s": 30.0,
+   "verify": "pass",
+   "diff": "",
+   "retakes": 0,
+   "descript_transcript": "كبر موسى في القصر، وفي يوم أراد أن يساعد رجلاً فدفع رجلاً آخر، فمات ذلك الرجل مع أن موسى لم يرد ذلك. فندم موسى ندماً شديداً واستغفر ربه بدعاء أقرأه لكم من القرآن. أعوذ بالله من الشيطان الرجيم. قال رب إني ظلمت نفسي فاغفر لي فغفر له إنه هو الغفور الرحيم.",
+   "all_takes": [
+    {
+     "take": 0,
+     "generation_id": "JVJPjPhZpEGYI7kQSQVm",
+     "verify": "pass",
+     "diff": ""
+    }
+   ]
+  },
+  {
+   "lang": "ar",
+   "id": "s3a_2",
+   "speaker": "oma",
+   "generation_id": "KGg5fuTtXDk8XjV11gOi",
+   "content_url": "https://elevenlabsusercontent.com/database/workspace/23b215c39a81481a96c3ff194c7f69a7/content_generation/CrezBndNA6EM9L5nowKv/KGg5fuTtXDk8XjV11gOi/content.mp3?Expires=1795975200&KeyName=assets-cdn-key-1&Signature=tGX6LYc9UkbJ05faROav9jYSWfQ=",
+   "duration_s": 9.76,
+   "verify": "pass",
+   "diff": "",
+   "retakes": 0,
+   "descript_transcript": "ثم أراد كبار القوم أن يؤذوا موسى، فجاءه رجل ينصحه. فخرج موسى من مصر خائفًا وتوجه إلى مدين",
+   "all_takes": [
+    {
+     "take": 0,
+     "generation_id": "KGg5fuTtXDk8XjV11gOi",
+     "verify": "pass",
+     "diff": ""
+    }
+   ]
+  },
+  {
+   "lang": "ar",
+   "id": "s3b",
+   "speaker": "oma",
+   "generation_id": "J0IAfx7pKQBIRP7tYAdD",
+   "content_url": "https://elevenlabsusercontent.com/database/workspace/23b215c39a81481a96c3ff194c7f69a7/content_generation/Iunsc3kZDlmGYBTmZDR7/J0IAfx7pKQBIRP7tYAdD/content.mp3?Expires=1795975200&KeyName=assets-cdn-key-1&Signature=Jxml61LgwrYufOTOGk7UjS6-9ek=",
+   "duration_s": 13.04,
+   "verify": "pass",
+   "diff": "",
+   "retakes": 0,
+   "descript_transcript": "وفي مدين كانت امرأتان عند الماء تمنعان مواشيهما حتى يفرغ الرعاة، وكان أبوهما شيخًا كبيرًا، فسقى موسى لهما، ثم دعا الله في الظل أن يرزقه خيرًا",
+   "all_takes": [
+    {
+     "take": 0,
+     "generation_id": "J0IAfx7pKQBIRP7tYAdD",
+     "verify": "pass",
+     "diff": ""
+    }
+   ]
+  },
+  {
+   "lang": "ar",
+   "id": "s3c",
+   "speaker": "noah",
+   "generation_id": "r0Pi3nnfi6z2IYcMNCRE",
+   "content_url": "https://elevenlabsusercontent.com/database/workspace/23b215c39a81481a96c3ff194c7f69a7/content_generation/ItUy2b24VmJMntxgV0tC/r0Pi3nnfi6z2IYcMNCRE/content.mp3?Expires=1795975200&KeyName=assets-cdn-key-1&Signature=5SMwmEiUiluo1U35CF_ugqF4O1U=",
+   "duration_s": 2.16,
+   "verify": "pass",
+   "diff": "",
+   "retakes": 0,
+   "descript_transcript": "وهل أرسل الله له خيرًا؟",
+   "all_takes": [
+    {
+     "take": 0,
+     "generation_id": "r0Pi3nnfi6z2IYcMNCRE",
+     "verify": "pass",
+     "diff": ""
+    }
+   ]
+  },
+  {
+   "lang": "ar",
+   "id": "s3d",
+   "speaker": "oma",
+   "generation_id": "KWNS3SCLM89qupOVq0tm",
+   "content_url": "https://elevenlabsusercontent.com/database/workspace/23b215c39a81481a96c3ff194c7f69a7/content_generation/tdea53HMwNXeIfR3pJ5B/KWNS3SCLM89qupOVq0tm/content.mp3?Expires=1795975200&KeyName=assets-cdn-key-1&Signature=u_AAsVovH2j12lFDM-vnEVKoD6A=",
+   "duration_s": 21.68,
+   "verify": "pass",
+   "diff": "",
+   "retakes": 1,
+   "descript_transcript": "جاءته إحداهما تمشي على استحياء وقالت إن أبي يريد أن يجزيك. فلما جاءه موسى وحكى له قصته قال أبوهما لا تخف نجوت من القوم الظالمين. وتزوج موسى إحدى ابنتيه على أن يعمل عنده ثماني سنين، فإن أتم عشرا فذلك تطوع منه.",
+   "all_takes": [
+    {
+     "take": 0,
+     "generation_id": "wqaF9gxWFpjhw2pj3yEm",
+     "verify": "fail",
+     "diff": "replace: 'ثماني' -> 'ثمان'"
+    },
+    {
+     "take": 1,
+     "generation_id": "KWNS3SCLM89qupOVq0tm",
+     "verify": "pass",
+     "diff": ""
+    }
+   ]
+  },
+  {
+   "lang": "ar",
+   "id": "s4a",
+   "speaker": "oma",
+   "generation_id": "6RpObbLwQvN0WPXB5oOp",
+   "content_url": "https://elevenlabsusercontent.com/database/workspace/23b215c39a81481a96c3ff194c7f69a7/content_generation/MC0FgVaGDsp5dX2IKzs6/6RpObbLwQvN0WPXB5oOp/content.mp3?Expires=1795975200&KeyName=assets-cdn-key-1&Signature=H-bkfLoJSNSz4R-7dWJzv5-5TQ0=",
+   "duration_s": 9.76,
+   "verify": "pass",
+   "diff": "",
+   "retakes": 0,
+   "descript_transcript": "وبعد تلك السنين سار موسى بأهله، فرأى من جانب الجبل نارًا فقال: امكثوا هنا لعلي آتيكم منها بشيء تستدفئون به",
+   "all_takes": [
+    {
+     "take": 0,
+     "generation_id": "6RpObbLwQvN0WPXB5oOp",
+     "verify": "pass",
+     "diff": ""
+    }
+   ]
+  },
+  {
+   "lang": "ar",
+   "id": "k_s4a",
+   "speaker": "noah",
+   "generation_id": "FsGZUDwnpNOKQm2UiTZH",
+   "content_url": "https://elevenlabsusercontent.com/database/workspace/23b215c39a81481a96c3ff194c7f69a7/content_generation/u0mnNpBQZTl4YMgVT3v8/FsGZUDwnpNOKQm2UiTZH/content.mp3?Expires=1795975200&KeyName=assets-cdn-key-1&Signature=uAk0aeK74pt5xt7j-4VR-5ugTys=",
+   "duration_s": 2.72,
+   "verify": "pass",
+   "diff": "",
+   "retakes": 0,
+   "descript_transcript": "نار؟ وماذا حدث بعد ذلك؟",
+   "all_takes": [
+    {
+     "take": 0,
+     "generation_id": "FsGZUDwnpNOKQm2UiTZH",
+     "verify": "pass",
+     "diff": ""
+    }
+   ]
+  },
+  {
+   "lang": "ar",
+   "id": "s4a_2",
+   "speaker": "oma",
+   "generation_id": "BIBJgzYNNDmmiER2vuAC",
+   "content_url": "https://elevenlabsusercontent.com/database/workspace/23b215c39a81481a96c3ff194c7f69a7/content_generation/r2uIDKPmTGTxBzasY8YH/BIBJgzYNNDmmiER2vuAC/content.mp3?Expires=1795975200&KeyName=assets-cdn-key-1&Signature=pOJutEfT5-AEK7JDtqb5X579hQw=",
+   "duration_s": 33.52,
+   "verify": "listen",
+   "diff": "replace: 'اتيها' -> 'اتاها'; replace: 'يموسي' -> 'يا موسي'; replace: 'طوي' -> 'طوري'; replace: 'الصلوه' -> 'الصلاه' | Nur Koran-Wörter abweichend; ACHTUNG: Descript hört 'طُوًى' als 'طوري' – bitte genau anhören. | يحتاج استماع المالك",
+   "retakes": 0,
+   "descript_transcript": "أعوذ بالله من الشيطان الرجيم. فلما أتاها نودي يا موسى إني أنا ربك فاخلع نعليك إنك بالواد المقدس طوري. ثم قال الله لموسى كلامًا آخر أقرأه لكم من القرآن. أعوذ بالله من الشيطان الرجيم. إنني أنا الله لا إله إلا أنا فاعبدني وأقم الصلاة لذكري",
+   "all_takes": [
+    {
+     "take": 0,
+     "generation_id": "BIBJgzYNNDmmiER2vuAC",
+     "verify": "listen",
+     "diff": "replace: 'اتيها' -> 'اتاها'; replace: 'يموسي' -> 'يا موسي'; replace: 'طوي' -> 'طوري'; replace: 'الصلوه' -> 'الصلاه'"
+    }
+   ]
+  },
+  {
+   "lang": "ar",
+   "id": "s4b",
+   "speaker": "ilyas",
+   "generation_id": "CQtp5XB8OcZcrNszhnzr",
+   "content_url": "https://elevenlabsusercontent.com/database/workspace/23b215c39a81481a96c3ff194c7f69a7/content_generation/9m9SxhRACZGdQm7jMbjt/CQtp5XB8OcZcrNszhnzr/content.mp3?Expires=1795975200&KeyName=assets-cdn-key-1&Signature=Y58uzr67_cRnwhkZQtOajb_WSAM=",
+   "duration_s": 2.0,
+   "verify": "pass",
+   "diff": "",
+   "retakes": 2,
+   "descript_transcript": "الله كلمه.",
+   "all_takes": [
+    {
+     "take": 0,
+     "generation_id": "TV0dq7zsSjTVlUxkwHbg",
+     "verify": "fail",
+     "diff": "replace: 'كلمه' -> 'كلم موسي'"
+    },
+    {
+     "take": 1,
+     "generation_id": "4VsMqGyzETmCHBLwuteR",
+     "verify": "fail",
+     "diff": "replace: 'كلمه' -> 'يكلمك'"
+    },
+    {
+     "take": 2,
+     "generation_id": "CQtp5XB8OcZcrNszhnzr",
+     "verify": "pass",
+     "diff": ""
+    }
+   ]
+  },
+  {
+   "lang": "ar",
+   "id": "s4c",
+   "speaker": "oma",
+   "generation_id": "IPkprC4Hw2wF3ZEPRl0F",
+   "content_url": "https://elevenlabsusercontent.com/database/workspace/23b215c39a81481a96c3ff194c7f69a7/content_generation/ce1PauyHKya6vyYYJJkQ/IPkprC4Hw2wF3ZEPRl0F/content.mp3?Expires=1795975200&KeyName=assets-cdn-key-1&Signature=nNiviw0oayHbkwCxK8KfcrMgxXg=",
+   "duration_s": 7.84,
+   "verify": "pass",
+   "diff": "",
+   "retakes": 0,
+   "descript_transcript": "نعم يا حبيبي. كلم الله موسى تكليما يعني كلمه هو بنفسه ولذلك يسمى كليم الله",
+   "all_takes": [
+    {
+     "take": 0,
+     "generation_id": "IPkprC4Hw2wF3ZEPRl0F",
+     "verify": "pass",
+     "diff": ""
+    }
+   ]
+  },
+  {
+   "lang": "ar",
+   "id": "s4d",
+   "speaker": "oma",
+   "generation_id": "Eap1SjqpnQSrwkyV1QKe",
+   "content_url": "https://elevenlabsusercontent.com/database/workspace/23b215c39a81481a96c3ff194c7f69a7/content_generation/UMAKy0DBr6LmopLIOgF8/Eap1SjqpnQSrwkyV1QKe/content.mp3?Expires=1795975200&KeyName=assets-cdn-key-1&Signature=VI7AgCevWWw6HHZRT8qa4PETz8g=",
+   "duration_s": 22.4,
+   "verify": "listen",
+   "diff": "replace: 'هرون' -> 'هارون' | يحتاج استماع المالك",
+   "retakes": 0,
+   "descript_transcript": "ثم أرسل الله موسى إلى فرعون، فدعا موسى ربه بدعاء جميل أقرأه لكم من القرآن. أعوذ بالله من الشيطان الرجيم. قال رب اشرح لي صدري ويسر لي أمري واحلل عقدة من لساني يفقهوا قولي. واجعل لي وزيرا من أهلي هارون أخي.",
+   "all_takes": [
+    {
+     "take": 0,
+     "generation_id": "Eap1SjqpnQSrwkyV1QKe",
+     "verify": "listen",
+     "diff": "replace: 'هرون' -> 'هارون'"
+    }
+   ]
+  },
+  {
+   "lang": "ar",
+   "id": "s4d_2",
+   "speaker": "oma",
+   "generation_id": "luFspUmXuac3Za4XPQby",
+   "content_url": "https://elevenlabsusercontent.com/database/workspace/23b215c39a81481a96c3ff194c7f69a7/content_generation/oJab4gBEqDsgbqtyiBkN/luFspUmXuac3Za4XPQby/content.mp3?Expires=1795975200&KeyName=assets-cdn-key-1&Signature=zuIwjVrAifGfJ-BRkU50czfwI8k=",
+   "duration_s": 10.4,
+   "verify": "listen",
+   "diff": "replace: 'يموسي' -> 'يا موسي' | يحتاج استماع المالك",
+   "retakes": 0,
+   "descript_transcript": "فاستجاب الله له. وأقرأ لكم من القرآن. أعوذ بالله من الشيطان الرجيم. قال قد أوتيت سؤلك يا موسى",
+   "all_takes": [
+    {
+     "take": 0,
+     "generation_id": "luFspUmXuac3Za4XPQby",
+     "verify": "listen",
+     "diff": "replace: 'يموسي' -> 'يا موسي'"
+    }
+   ]
+  },
+  {
+   "lang": "ar",
+   "id": "s5a",
+   "speaker": "oma",
+   "generation_id": "9wcfc2s6HACe8UcKWwDt",
+   "content_url": "https://elevenlabsusercontent.com/database/workspace/23b215c39a81481a96c3ff194c7f69a7/content_generation/wnqZRzPwjs2k8VYHCNEo/9wcfc2s6HACe8UcKWwDt/content.mp3?Expires=1795975200&KeyName=assets-cdn-key-1&Signature=0t2HxyIkwteTTALRyntNnOI4mzE=",
+   "duration_s": 12.56,
+   "verify": "pass",
+   "diff": "",
+   "retakes": 0,
+   "descript_transcript": "وجعل الله هارون عليه السلام نبيا أيضا، وأرسلهما إلى فرعون ليكلماه بلطف لعله يتذكر أو يخشى الله ويقولا له: \"دع بني إسرائيل يذهبون معنا\".",
+   "all_takes": [
+    {
+     "take": 0,
+     "generation_id": "9wcfc2s6HACe8UcKWwDt",
+     "verify": "pass",
+     "diff": ""
+    }
+   ]
+  },
+  {
+   "lang": "ar",
+   "id": "s5a_2",
+   "speaker": "oma",
+   "generation_id": "KPjdhLy6gkETO9a7ff3F",
+   "content_url": "https://elevenlabsusercontent.com/database/workspace/23b215c39a81481a96c3ff194c7f69a7/content_generation/O4ZFGUNnNMfOvMjkZtNN/KPjdhLy6gkETO9a7ff3F/content.mp3?Expires=1795975200&KeyName=assets-cdn-key-1&Signature=gml3xoyHIWX5i1CYIARAT5eZyZw=",
+   "duration_s": 13.28,
+   "verify": "pass",
+   "diff": "",
+   "retakes": 0,
+   "descript_transcript": "وأرى موسى فرعون آيتين من الله صارت عصاه حية وخرجت يده بيضاء من غير سوء. لكن فرعون لم يؤمن وقال هذا سحر. وجمع أمهر السحرة",
+   "all_takes": [
+    {
+     "take": 0,
+     "generation_id": "KPjdhLy6gkETO9a7ff3F",
+     "verify": "pass",
+     "diff": ""
+    }
+   ]
+  },
+  {
+   "lang": "ar",
+   "id": "s5b",
+   "speaker": "oma",
+   "generation_id": "jrpT0iIx5N0PTYQIa3Hq",
+   "content_url": "https://elevenlabsusercontent.com/database/workspace/23b215c39a81481a96c3ff194c7f69a7/content_generation/U8Ab1jZDkKOgOHxJ8FCx/jrpT0iIx5N0PTYQIa3Hq/content.mp3?Expires=1795975200&KeyName=assets-cdn-key-1&Signature=ABY9Pcq85atUbPsiDeyWy63DGKU=",
+   "duration_s": 18.24,
+   "verify": "pass",
+   "diff": "",
+   "retakes": 1,
+   "descript_transcript": "سأل السحرة موسى أتلقي أنت أولا أم نحن؟ قال موسى بل ألقوا أنتم. فخيل إليه من سحرهم أن حبالهم وعصيهم تسعى، فأوحى الله إلى موسى أن يلقي عصاه، فابتلعت العصا كل ما صنعوه",
+   "all_takes": [
+    {
+     "take": 0,
+     "generation_id": "Legjsp62BRyGCx5dOT7O",
+     "verify": "fail",
+     "diff": "replace: 'سال' -> 'قال'; replace: 'موسي' -> 'لموسي'; replace: 'صنعوه' -> 'صنعوا'"
+    },
+    {
+     "take": 1,
+     "generation_id": "jrpT0iIx5N0PTYQIa3Hq",
+     "verify": "pass",
+     "diff": ""
+    }
+   ]
+  },
+  {
+   "lang": "ar",
+   "id": "s5c",
+   "speaker": "noah",
+   "generation_id": "WtX1xtKiwoCOXmYXOyPE",
+   "content_url": "https://elevenlabsusercontent.com/database/workspace/23b215c39a81481a96c3ff194c7f69a7/content_generation/4WLOSRxB34WDsC45xs1Q/WtX1xtKiwoCOXmYXOyPE/content.mp3?Expires=1795975200&KeyName=assets-cdn-key-1&Signature=1MIolJR3l6m3-41v5dnEZNXnn0Q=",
+   "duration_s": 3.76,
+   "verify": "pass",
+   "diff": "",
+   "retakes": 0,
+   "descript_transcript": "ها لا ينفع سحر أمام آية الله",
+   "all_takes": [
+    {
+     "take": 0,
+     "generation_id": "WtX1xtKiwoCOXmYXOyPE",
+     "verify": "pass",
+     "diff": ""
+    }
+   ]
+  },
+  {
+   "lang": "ar",
+   "id": "s5d",
+   "speaker": "oma",
+   "generation_id": "K5Qru1lq3ulNqcuOPFin",
+   "content_url": "https://elevenlabsusercontent.com/database/workspace/23b215c39a81481a96c3ff194c7f69a7/content_generation/Htd5of51UUNVmw1zpmA1/K5Qru1lq3ulNqcuOPFin/content.mp3?Expires=1795975200&KeyName=assets-cdn-key-1&Signature=3v1nlP3iqy7A4-DkycLc4F3nqJo=",
+   "duration_s": 8.08,
+   "verify": "pass",
+   "diff": "",
+   "retakes": 0,
+   "descript_transcript": "فسجد السحرة وقالوا آمنا برب هارون وموسى. وهددهم فرعون لكنهم ثبتوا",
+   "all_takes": [
+    {
+     "take": 0,
+     "generation_id": "K5Qru1lq3ulNqcuOPFin",
+     "verify": "pass",
+     "diff": ""
+    }
+   ]
+  },
+  {
+   "lang": "ar",
+   "id": "s6a",
+   "speaker": "oma",
+   "generation_id": "pmt5qnOUDQhiKPypb1ej",
+   "content_url": "https://elevenlabsusercontent.com/database/workspace/23b215c39a81481a96c3ff194c7f69a7/content_generation/sN7uwoVaV7ZxpGvU3IbP/pmt5qnOUDQhiKPypb1ej/content.mp3?Expires=1795975200&KeyName=assets-cdn-key-1&Signature=-qrzBYBjD_0RXC0gArdhG66z-z8=",
+   "duration_s": 10.08,
+   "verify": "pass",
+   "diff": "",
+   "retakes": 0,
+   "descript_transcript": "ثم خرج موسى ببني إسرائيل ليلاً بأمر الله، فتبعهم فرعون بجنوده والبحر أمامهم، فقال أصحاب موسى سيلحقون بنا",
+   "all_takes": [
+    {
+     "take": 0,
+     "generation_id": "pmt5qnOUDQhiKPypb1ej",
+     "verify": "pass",
+     "diff": ""
+    }
+   ]
+  },
+  {
+   "lang": "ar",
+   "id": "s6b",
+   "speaker": "ilyas",
+   "generation_id": "xqjo6oS1qc5Mwe4RkBbf",
+   "content_url": "https://elevenlabsusercontent.com/database/workspace/23b215c39a81481a96c3ff194c7f69a7/content_generation/U4HbNHAAmNIqrOUiC4v7/xqjo6oS1qc5Mwe4RkBbf/content.mp3?Expires=1795975200&KeyName=assets-cdn-key-1&Signature=Fr_FpEFWX0kSYnQ2dvYfTVvkFes=",
+   "duration_s": 1.76,
+   "verify": "pass",
+   "diff": "",
+   "retakes": 0,
+   "descript_transcript": "آه، وماذا فعل موسى؟",
+   "all_takes": [
+    {
+     "take": 0,
+     "generation_id": "xqjo6oS1qc5Mwe4RkBbf",
+     "verify": "pass",
+     "diff": ""
+    }
+   ]
+  },
+  {
+   "lang": "ar",
+   "id": "s6c",
+   "speaker": "oma",
+   "generation_id": "oVTAoqiIOkcYeSBE9LV2",
+   "content_url": "https://elevenlabsusercontent.com/database/workspace/23b215c39a81481a96c3ff194c7f69a7/content_generation/cbszTDCk1tAVjk4RrKLX/oVTAoqiIOkcYeSBE9LV2/content.mp3?Expires=1795975200&KeyName=assets-cdn-key-1&Signature=f8kZvYZ1fYdnTUmJSk6GdlczTCQ=",
+   "duration_s": 22.96,
+   "verify": "pass",
+   "diff": "",
+   "retakes": 0,
+   "descript_transcript": "لكن موسى كان واثقًا بربه، وأقرأ لكم من القرآن. أعوذ بالله من الشيطان الرجيم. قال كلا إن معي ربي سيهدين. وبأمر الله ضرب موسى البحر بعصاه، فانشق البحر، وصار كل جانب منه كالجبل العظيم، وصار في البحر طريق يابس",
+   "all_takes": [
+    {
+     "take": 0,
+     "generation_id": "oVTAoqiIOkcYeSBE9LV2",
+     "verify": "pass",
+     "diff": ""
+    }
+   ]
+  },
+  {
+   "lang": "ar",
+   "id": "s6d",
+   "speaker": "oma",
+   "generation_id": "rOg6jtPewaE9621Obe7Q",
+   "content_url": "https://elevenlabsusercontent.com/database/workspace/23b215c39a81481a96c3ff194c7f69a7/content_generation/4ohvC1FnDle5rP3jQ5CT/rOg6jtPewaE9621Obe7Q/content.mp3?Expires=1795975200&KeyName=assets-cdn-key-1&Signature=8LkDn8vR7MH4RvtEOpgCbYg8JcU=",
+   "duration_s": 22.96,
+   "verify": "pass",
+   "diff": "",
+   "retakes": 0,
+   "descript_transcript": "فعبر موسى وبنو إسرائيل بأمان. ولما تبعهم فرعون بجنوده انطبق البحر، فلم يستطع فرعون وجنوده أن يصلوا إلى موسى. وأقرأ لكم من القرآن. أعوذ بالله من الشيطان الرجيم. وأنجينا موسى ومن معه أجمعين.",
+   "all_takes": [
+    {
+     "take": 0,
+     "generation_id": "rOg6jtPewaE9621Obe7Q",
+     "verify": "pass",
+     "diff": ""
+    }
+   ]
+  },
+  {
+   "lang": "ar",
+   "id": "s6e",
+   "speaker": "noah",
+   "generation_id": "pkRuaVanm6bv8VmivMWR",
+   "content_url": "https://elevenlabsusercontent.com/database/workspace/23b215c39a81481a96c3ff194c7f69a7/content_generation/363QdiIpFQTPXQ65BCBS/pkRuaVanm6bv8VmivMWR/content.mp3?Expires=1795975200&KeyName=assets-cdn-key-1&Signature=c80ZU1Y16sU65GN2J9vqBNan-nQ=",
+   "duration_s": 1.76,
+   "verify": "pass",
+   "diff": "",
+   "retakes": 0,
+   "descript_transcript": "يا لها من معجزة!",
+   "all_takes": [
+    {
+     "take": 0,
+     "generation_id": "pkRuaVanm6bv8VmivMWR",
+     "verify": "pass",
+     "diff": ""
+    }
+   ]
+  },
+  {
+   "lang": "ar",
+   "id": "s6f",
+   "speaker": "oma",
+   "generation_id": "Xkecukhevvap7lkQj15c",
+   "content_url": "https://elevenlabsusercontent.com/database/workspace/23b215c39a81481a96c3ff194c7f69a7/content_generation/CALOH7iQCTMZuqsTH0sK/Xkecukhevvap7lkQj15c/content.mp3?Expires=1795975200&KeyName=assets-cdn-key-1&Signature=SbSNw8jKwNC4eu52-bJTh5VegTg=",
+   "duration_s": 15.44,
+   "verify": "pass",
+   "diff": "",
+   "retakes": 0,
+   "descript_transcript": "عاشوراء هو اليوم العاشر من شهر المحرم. في هذا اليوم نجى الله بني إسرائيل، وقد صامه نبينا محمد صلى الله عليه وسلم، وأمر بصيامه. وصيامه في أيامنا اختياري.",
+   "all_takes": [
+    {
+     "take": 0,
+     "generation_id": "Xkecukhevvap7lkQj15c",
+     "verify": "pass",
+     "diff": ""
+    }
+   ]
+  },
+  {
+   "lang": "ar",
+   "id": "s7a",
+   "speaker": "oma",
+   "generation_id": "VdxofbTOCQl5CsJ0rw8g",
+   "content_url": "https://elevenlabsusercontent.com/database/workspace/23b215c39a81481a96c3ff194c7f69a7/content_generation/Z2NHLQpXhXXiOCVRdfDo/VdxofbTOCQl5CsJ0rw8g/content.mp3?Expires=1795975200&KeyName=assets-cdn-key-1&Signature=lk3J2Yot2W1U2aKLFktJmQetYcs=",
+   "duration_s": 13.6,
+   "verify": "fail",
+   "diff": "replace: 'لقد' -> 'قد'; replace: 'فادعوا' -> 'فدو' | Take r1 gewählt ('ناما' korrekt gehört, nur 'لقد'->'قد' und 'فادعوا'->'فدو'). r0/r2: 'ناما'->'نام' (r2 'فدعو' = nur stilles Wasl-Alif). Besitzer bitte anhören (r2 gen zK1cYWIH56aKOFW3MQgq).",
+   "retakes": 2,
+   "descript_transcript": "قد ناما. وأنتم يا من تستمعون إلينا، إذا خفتم فقولوا مثل موسى: إن معي ربي. وإذا صعب أمر فدو: رب اشرح لي صدري ويسر لي أمري",
+   "all_takes": [
+    {
+     "take": 0,
+     "generation_id": "9165QC9HUJYYupZxwSVs",
+     "verify": "fail",
+     "diff": "replace: 'ناما' -> 'نام'; replace: 'فادعوا' -> 'فدو'"
+    },
+    {
+     "take": 1,
+     "generation_id": "VdxofbTOCQl5CsJ0rw8g",
+     "verify": "fail",
+     "diff": "replace: 'لقد' -> 'قد'; replace: 'فادعوا' -> 'فدو'"
+    },
+    {
+     "take": 2,
+     "generation_id": "zK1cYWIH56aKOFW3MQgq",
+     "verify": "fail",
+     "diff": "replace: 'ناما' -> 'نام'; replace: 'فادعوا' -> 'فدعو'"
+    }
+   ]
+  },
+  {
+   "lang": "ar",
+   "id": "s7b",
+   "speaker": "oma",
+   "generation_id": "8rWNUdBPTiYNyEMSR50X",
+   "content_url": "https://elevenlabsusercontent.com/database/workspace/23b215c39a81481a96c3ff194c7f69a7/content_generation/ma94MCRDS6ihmwH3NDUM/8rWNUdBPTiYNyEMSR50X/content.mp3?Expires=1795975200&KeyName=assets-cdn-key-1&Signature=h2C2t8HhMUOmLzMgJEPvGr2m4Xw=",
+   "duration_s": 5.36,
+   "verify": "pass",
+   "diff": "",
+   "retakes": 0,
+   "descript_transcript": "والمرة القادمة أحكي لكم عن هارون عليه السلام وهو أخو موسى",
+   "all_takes": [
+    {
+     "take": 0,
+     "generation_id": "8rWNUdBPTiYNyEMSR50X",
+     "verify": "pass",
+     "diff": ""
+    }
+   ]
+  },
+  {
+   "lang": "ar",
+   "id": "close",
+   "speaker": "oma",
+   "generation_id": "LWp1voY4dCQFDpC31PGl",
+   "content_url": "https://elevenlabsusercontent.com/database/workspace/23b215c39a81481a96c3ff194c7f69a7/content_generation/q8wEzcGz3wDdFlnf8FMY/LWp1voY4dCQFDpC31PGl/content.mp3?Expires=1795975200&KeyName=assets-cdn-key-1&Signature=EYmwE4zdfG9mMMJuuWs5FijzrNE=",
+   "duration_s": 10.64,
+   "verify": "pass",
+   "diff": "",
+   "retakes": 0,
+   "descript_transcript": "وأنتم يا آبائنا وأمهاتنا اشتركوا في قناتنا وشاركوا هذه القصص مع من تحبون لنبلغ معًا رسالة الإسلام الجميلة لأطفالنا",
+   "all_takes": [
+    {
+     "take": 0,
+     "generation_id": "LWp1voY4dCQFDpC31PGl",
+     "verify": "pass",
+     "diff": ""
+    }
+   ]
+  },
+  {
+   "lang": "ar",
+   "id": "final",
+   "speaker": "oma",
+   "generation_id": "RtVVa2ltIdEm3GMjau8G",
+   "content_url": "https://elevenlabsusercontent.com/database/workspace/23b215c39a81481a96c3ff194c7f69a7/content_generation/NyhO47bPAs3nEME9ESOy/RtVVa2ltIdEm3GMjau8G/content.mp3?Expires=1795975200&KeyName=assets-cdn-key-1&Signature=BVDv_kHTPchSBhA0KYV4dCG11WU=",
+   "duration_s": 3.52,
+   "verify": "pass",
+   "diff": "",
+   "retakes": 0,
+   "descript_transcript": "تصبحون على خير يا أحبائي. حفظكم الله",
+   "all_takes": [
+    {
+     "take": 0,
+     "generation_id": "RtVVa2ltIdEm3GMjau8G",
+     "verify": "pass",
+     "diff": ""
+    }
+   ]
+  }
+ ]
+}
