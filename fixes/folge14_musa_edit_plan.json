@@ -1,0 +1,944 @@
+{
+ "episode": "folge14_musa",
+ "fps": 30,
+ "size": "1280x720",
+ "note": "Schnittplan v1 (29.11). Visuals aus Flow-Projekt dd3acead; Audio ElevenLabs flow Duos7YJZJR6cNkbLq0GY.",
+ "shots": [
+  {
+   "lang": "de",
+   "id": "open",
+   "speaker": "oma",
+   "audio_generation_id": "5YtgL3POxjdcUX3ALuvP",
+   "audio_s": 3.2,
+   "visual": {
+    "type": "still",
+    "flow_image": "Closed? no: open red storybook on blanket",
+    "motion": "slow zoom 1.00→1.06"
+   },
+   "pad_after_s": 0.4
+  },
+  {
+   "lang": "de",
+   "id": "s1a",
+   "speaker": "oma",
+   "audio_generation_id": "FC1HAYCvyyr2RtvArJhq",
+   "audio_s": 16.64,
+   "visual": {
+    "type": "still",
+    "flow_image": "boys + book with box on river",
+    "motion": "slow zoom 1.00→1.06"
+   },
+   "pad_after_s": 0.4
+  },
+  {
+   "lang": "de",
+   "id": "s1b",
+   "speaker": "ilyas",
+   "audio_generation_id": "OGQRNymYLdjoarX053TB",
+   "audio_s": 1.44,
+   "visual": {
+    "type": "still",
+    "flow_image": "Boy sitting in bed surprised",
+    "motion": "slow zoom 1.00→1.06"
+   },
+   "pad_after_s": 0.4
+  },
+  {
+   "lang": "de",
+   "id": "s1c",
+   "speaker": "oma",
+   "audio_generation_id": "5LIjPDZdxTp5Y9Xe7oBS",
+   "audio_s": 4.72,
+   "visual": {
+    "type": "still",
+    "flow_image": "Grandmother reading storybook to… (newer)",
+    "motion": "slow zoom 1.00→1.06"
+   },
+   "pad_after_s": 0.4
+  },
+  {
+   "lang": "de",
+   "id": "s2a",
+   "speaker": "oma",
+   "audio_generation_id": "dYZGJBanfB3eXlAWmlMD",
+   "audio_s": 23.44,
+   "visual": {
+    "type": "video",
+    "flow_edit": "9e5dd153",
+    "motion": "loop/trim to audio"
+   },
+   "pad_after_s": 0.4
+  },
+  {
+   "lang": "de",
+   "id": "s2b",
+   "speaker": "oma",
+   "audio_generation_id": "PEzkCVrCY26dZZNHOB20",
+   "audio_s": 33.68,
+   "visual": {
+    "type": "video",
+    "flow_edit": "608315fe",
+    "motion": "loop/trim to audio"
+   },
+   "pad_after_s": 0.4
+  },
+  {
+   "lang": "de",
+   "id": "s2c",
+   "speaker": "noah",
+   "audio_generation_id": "H7dRQGE875Y5d9BCEIwY",
+   "audio_s": 2.24,
+   "visual": {
+    "type": "still",
+    "flow_image": "Boy sitting on bed (pillow)",
+    "motion": "slow zoom 1.00→1.06"
+   },
+   "pad_after_s": 0.4
+  },
+  {
+   "lang": "de",
+   "id": "s2d",
+   "speaker": "oma",
+   "audio_generation_id": "4v0SflOtpuqcFqwA8IKI",
+   "audio_s": 22.16,
+   "visual": {
+    "type": "video",
+    "flow_edit": "406bbf97",
+    "motion": "loop/trim to audio"
+   },
+   "pad_after_s": 0.4
+  },
+  {
+   "lang": "de",
+   "id": "s2e",
+   "speaker": "oma",
+   "audio_generation_id": "AAYOAgMAqULrKx4dcP7H",
+   "audio_s": 28.0,
+   "visual": {
+    "type": "video",
+    "flow_edit": "a91d112b",
+    "motion": "loop/trim to audio"
+   },
+   "pad_after_s": 0.4
+  },
+  {
+   "lang": "de",
+   "id": "s3a",
+   "speaker": "oma",
+   "audio_generation_id": "jhV0izN8oKwxvAWtJ5oG",
+   "audio_s": 47.68,
+   "visual": {
+    "type": "video",
+    "flow_edit": "f39974eb",
+    "motion": "loop/trim to audio"
+   },
+   "pad_after_s": 0.4
+  },
+  {
+   "lang": "de",
+   "id": "s3a_2",
+   "speaker": "oma",
+   "audio_generation_id": "jj4lUGyxJDQTGgcTEjmn",
+   "audio_s": 14.32,
+   "visual": {
+    "type": "video",
+    "flow_edit": "2060029b",
+    "motion": "loop/trim to audio"
+   },
+   "pad_after_s": 0.4
+  },
+  {
+   "lang": "de",
+   "id": "s3b",
+   "speaker": "oma",
+   "audio_generation_id": "FfIOB1rnANxuFkIT3F52",
+   "audio_s": 18.0,
+   "visual": {
+    "type": "video",
+    "flow_edit": "c174b73f",
+    "motion": "loop/trim to audio"
+   },
+   "pad_after_s": 0.4
+  },
+  {
+   "lang": "de",
+   "id": "s3c",
+   "speaker": "noah",
+   "audio_generation_id": "4UVr73lFowL8NutrQ7cO",
+   "audio_s": 2.08,
+   "visual": {
+    "type": "still",
+    "flow_image": "Boy sitting on bed holding pillow (curious)",
+    "motion": "slow zoom 1.00→1.06"
+   },
+   "pad_after_s": 0.4
+  },
+  {
+   "lang": "de",
+   "id": "s3d",
+   "speaker": "oma",
+   "audio_generation_id": "t0FSIIsdJdJ9egtrKAk2",
+   "audio_s": 33.2,
+   "visual": {
+    "type": "video",
+    "flow_edit": "02c7f3b8",
+    "motion": "loop/trim to audio"
+   },
+   "pad_after_s": 0.4
+  },
+  {
+   "lang": "de",
+   "id": "s4a",
+   "speaker": "oma",
+   "audio_generation_id": "M40WbVT1vUgoyobFc9s1",
+   "audio_s": 15.36,
+   "visual": {
+    "type": "video",
+    "flow_edit": "491a2343",
+    "motion": "loop/trim to audio"
+   },
+   "pad_after_s": 0.4
+  },
+  {
+   "lang": "de",
+   "id": "k_s4a",
+   "speaker": "noah",
+   "audio_generation_id": "ZNR2TR15Osivf7N39Lxi",
+   "audio_s": 3.04,
+   "visual": {
+    "type": "still",
+    "flow_image": "Boy amazed with pillow",
+    "motion": "slow zoom 1.00→1.06"
+   },
+   "pad_after_s": 0.4
+  },
+  {
+   "lang": "de",
+   "id": "s4a_2",
+   "speaker": "oma",
+   "audio_generation_id": "2dmXGYko80QOEzMxpA24",
+   "audio_s": 46.0,
+   "visual": {
+    "type": "video",
+    "flow_edit": "5e544433",
+    "motion": "loop/trim to audio"
+   },
+   "pad_after_s": 0.4
+  },
+  {
+   "lang": "de",
+   "id": "s4b",
+   "speaker": "ilyas",
+   "audio_generation_id": "qcPVYrvAiq2p6AJbO5eM",
+   "audio_s": 1.84,
+   "visual": {
+    "type": "still",
+    "flow_image": "Brother sitting whispering",
+    "motion": "slow zoom 1.00→1.06"
+   },
+   "pad_after_s": 0.4
+  },
+  {
+   "lang": "de",
+   "id": "s4c",
+   "speaker": "oma",
+   "audio_generation_id": "KqNwVGbtjhZnw9inEPMY",
+   "audio_s": 14.0,
+   "visual": {
+    "type": "still",
+    "flow_image": "Brother sitting near Qur'an book",
+    "motion": "slow zoom 1.00→1.06"
+   },
+   "pad_after_s": 0.4
+  },
+  {
+   "lang": "de",
+   "id": "s4d",
+   "speaker": "oma",
+   "audio_generation_id": "YFbWVMq1yewy1diB21FF",
+   "audio_s": 44.88,
+   "visual": {
+    "type": "video",
+    "flow_edit": "b6c85436",
+    "motion": "loop/trim to audio"
+   },
+   "pad_after_s": 0.4
+  },
+  {
+   "lang": "de",
+   "id": "s4d_2",
+   "speaker": "oma",
+   "audio_generation_id": "tsjiaCXOO7OyJ1OOwBkQ",
+   "audio_s": 18.88,
+   "visual": {
+    "type": "still",
+    "flow_image": "Sunrise over desert dunes",
+    "motion": "slow zoom 1.00→1.06"
+   },
+   "pad_after_s": 0.4
+  },
+  {
+   "lang": "de",
+   "id": "s5a",
+   "speaker": "oma",
+   "audio_generation_id": "V0lN0sW5l9q1qTkGBXHN",
+   "audio_s": 23.04,
+   "visual": {
+    "type": "video",
+    "flow_edit": "adc353a7",
+    "motion": "loop/trim to audio"
+   },
+   "pad_after_s": 0.4
+  },
+  {
+   "lang": "de",
+   "id": "s5a_2",
+   "speaker": "oma",
+   "audio_generation_id": "LdTfuLr7N6bcFK2Cwbdg",
+   "audio_s": 21.12,
+   "visual": {
+    "type": "video",
+    "flow_edit": "ea1e55df",
+    "motion": "loop/trim to audio"
+   },
+   "pad_after_s": 0.4
+  },
+  {
+   "lang": "de",
+   "id": "s5b",
+   "speaker": "oma",
+   "audio_generation_id": "Ah8Lh92KyOUJ4ZSbQg8b",
+   "audio_s": 26.16,
+   "visual": {
+    "type": "video",
+    "flow_edit": "d781ff8d",
+    "motion": "loop/trim to audio"
+   },
+   "pad_after_s": 0.4
+  },
+  {
+   "lang": "de",
+   "id": "s5c",
+   "speaker": "noah",
+   "audio_generation_id": "YflD1yUr6lA1FgGSv8lU",
+   "audio_s": 3.44,
+   "visual": {
+    "type": "still",
+    "flow_image": "Boy cheers on bed",
+    "motion": "slow zoom 1.00→1.06"
+   },
+   "pad_after_s": 0.4
+  },
+  {
+   "lang": "de",
+   "id": "s5d",
+   "speaker": "oma",
+   "audio_generation_id": "3EJEYWk1qJ73At9QCBPT",
+   "audio_s": 16.88,
+   "visual": {
+    "type": "video",
+    "flow_edit": "164f550b",
+    "motion": "loop/trim to audio"
+   },
+   "pad_after_s": 0.4
+  },
+  {
+   "lang": "de",
+   "id": "s6a",
+   "speaker": "oma",
+   "audio_generation_id": "2NwJklFLUrihVXiSVcef",
+   "audio_s": 18.64,
+   "visual": {
+    "type": "video",
+    "flow_edit": "55ce6dd3",
+    "motion": "loop/trim to audio"
+   },
+   "pad_after_s": 0.4
+  },
+  {
+   "lang": "de",
+   "id": "s6b",
+   "speaker": "ilyas",
+   "audio_generation_id": "tKx9JtBwEHNEM7zAtlO4",
+   "audio_s": 1.76,
+   "visual": {
+    "type": "still",
+    "flow_image": "Worried boy sitting on bed",
+    "motion": "slow zoom 1.00→1.06"
+   },
+   "pad_after_s": 0.4
+  },
+  {
+   "lang": "de",
+   "id": "s6c",
+   "speaker": "oma",
+   "audio_generation_id": "blyd0UW3xZCmvJ1sdr4V",
+   "audio_s": 43.92,
+   "visual": {
+    "type": "video",
+    "flow_edit": "66bcb800",
+    "motion": "loop/trim to audio"
+   },
+   "pad_after_s": 0.4
+  },
+  {
+   "lang": "de",
+   "id": "s6d",
+   "speaker": "oma",
+   "audio_generation_id": "SQGcqtDl8OxoDKgJRIaj",
+   "audio_s": 34.0,
+   "visual": {
+    "type": "video",
+    "flow_edit": "88eebda3",
+    "motion": "loop/trim to audio"
+   },
+   "pad_after_s": 0.4
+  },
+  {
+   "lang": "de",
+   "id": "s6e",
+   "speaker": "noah",
+   "audio_generation_id": "Bak9M5fBhhv6LSoV4Kkb",
+   "audio_s": 1.84,
+   "visual": {
+    "type": "still",
+    "flow_image": "Boy sitting on bed in amazement",
+    "motion": "slow zoom 1.00→1.06"
+   },
+   "pad_after_s": 0.4
+  },
+  {
+   "lang": "de",
+   "id": "s6f",
+   "speaker": "oma",
+   "audio_generation_id": "xJmhxGPatDhRuLdm7hQX",
+   "audio_s": 28.0,
+   "visual": {
+    "type": "video",
+    "flow_edit": "678f81b9",
+    "motion": "loop/trim to audio"
+   },
+   "pad_after_s": 0.4
+  },
+  {
+   "lang": "de",
+   "id": "s7a",
+   "speaker": "oma",
+   "audio_generation_id": "2QqtJYHgqwRi39gs0YNo",
+   "audio_s": 26.08,
+   "visual": {
+    "type": "still",
+    "flow_image": "Brothers sleeping in bedroom",
+    "motion": "slow zoom 1.00→1.06"
+   },
+   "pad_after_s": 0.4
+  },
+  {
+   "lang": "de",
+   "id": "s7b",
+   "speaker": "oma",
+   "audio_generation_id": "oPTmpuwgA7UxRV6fotGo",
+   "audio_s": 6.88,
+   "visual": {
+    "type": "still",
+    "flow_image": "Grandmother looking at the moon (v2)",
+    "motion": "slow zoom 1.00→1.06"
+   },
+   "pad_after_s": 0.4
+  },
+  {
+   "lang": "de",
+   "id": "close",
+   "speaker": "oma",
+   "audio_generation_id": "7qiaNKTMDyqBCF7cgRNf",
+   "audio_s": 16.24,
+   "visual": {
+    "type": "still",
+    "flow_image": "Closed red storybook on nightstand",
+    "motion": "slow zoom 1.00→1.06"
+   },
+   "pad_after_s": 0.4
+  },
+  {
+   "lang": "de",
+   "id": "final",
+   "speaker": "oma",
+   "audio_generation_id": "ecVBb8WUyMHX1cG1DB0E",
+   "audio_s": 4.48,
+   "visual": {
+    "type": "still",
+    "flow_image": "Child bedroom with window at night",
+    "motion": "slow zoom 1.00→1.06"
+   },
+   "pad_after_s": 0.4
+  },
+  {
+   "lang": "ar",
+   "id": "open",
+   "speaker": "oma",
+   "audio_generation_id": "4NBqBYY74SHA98RPDMPR",
+   "audio_s": 3.92,
+   "visual": {
+    "type": "still",
+    "flow_image": "Closed? no: open red storybook on blanket",
+    "motion": "slow zoom 1.00→1.06"
+   },
+   "pad_after_s": 0.4
+  },
+  {
+   "lang": "ar",
+   "id": "s1a",
+   "speaker": "oma",
+   "audio_generation_id": "NtxUZEaXcxjOMv16XNPT",
+   "audio_s": 7.52,
+   "visual": {
+    "type": "still",
+    "flow_image": "boys + book with box on river",
+    "motion": "slow zoom 1.00→1.06"
+   },
+   "pad_after_s": 0.4
+  },
+  {
+   "lang": "ar",
+   "id": "s1b",
+   "speaker": "ilyas",
+   "audio_generation_id": "drkKZ73tg8kIKN86Qm7X",
+   "audio_s": 0.96,
+   "visual": {
+    "type": "still",
+    "flow_image": "Boy sitting in bed surprised",
+    "motion": "slow zoom 1.00→1.06"
+   },
+   "pad_after_s": 0.4
+  },
+  {
+   "lang": "ar",
+   "id": "s1c",
+   "speaker": "oma",
+   "audio_generation_id": "x4pYVWR7vQCnQfKuOxKI",
+   "audio_s": 3.44,
+   "visual": {
+    "type": "still",
+    "flow_image": "Grandmother reading storybook to… (newer)",
+    "motion": "slow zoom 1.00→1.06"
+   },
+   "pad_after_s": 0.4
+  },
+  {
+   "lang": "ar",
+   "id": "s2a",
+   "speaker": "oma",
+   "audio_generation_id": "HW3FkQSCr6h2IDrBuXkD",
+   "audio_s": 14.96,
+   "visual": {
+    "type": "video",
+    "flow_edit": "9e5dd153",
+    "motion": "loop/trim to audio"
+   },
+   "pad_after_s": 0.4
+  },
+  {
+   "lang": "ar",
+   "id": "s2b",
+   "speaker": "oma",
+   "audio_generation_id": "DZCWE4AaMdrtdIFP6wVi",
+   "audio_s": 19.88,
+   "visual": {
+    "type": "video",
+    "flow_edit": "608315fe",
+    "motion": "loop/trim to audio"
+   },
+   "pad_after_s": 0.4
+  },
+  {
+   "lang": "ar",
+   "id": "s2c",
+   "speaker": "noah",
+   "audio_generation_id": "Z775RjluOqOntC8mD0Gs",
+   "audio_s": 1.84,
+   "visual": {
+    "type": "still",
+    "flow_image": "Boy sitting on bed (pillow)",
+    "motion": "slow zoom 1.00→1.06"
+   },
+   "pad_after_s": 0.4
+  },
+  {
+   "lang": "ar",
+   "id": "s2d",
+   "speaker": "oma",
+   "audio_generation_id": "PZ9BRqkSbevAZ319cGlO",
+   "audio_s": 13.28,
+   "visual": {
+    "type": "video",
+    "flow_edit": "406bbf97",
+    "motion": "loop/trim to audio"
+   },
+   "pad_after_s": 0.4
+  },
+  {
+   "lang": "ar",
+   "id": "s2e",
+   "speaker": "oma",
+   "audio_generation_id": "4UnxsP0iWdigUQ0myUC3",
+   "audio_s": 18.99,
+   "visual": {
+    "type": "video",
+    "flow_edit": "a91d112b",
+    "motion": "loop/trim to audio"
+   },
+   "pad_after_s": 0.4
+  },
+  {
+   "lang": "ar",
+   "id": "s3a",
+   "speaker": "oma",
+   "audio_generation_id": "JVJPjPhZpEGYI7kQSQVm",
+   "audio_s": 30.0,
+   "visual": {
+    "type": "video",
+    "flow_edit": "f39974eb",
+    "motion": "loop/trim to audio"
+   },
+   "pad_after_s": 0.4
+  },
+  {
+   "lang": "ar",
+   "id": "s3a_2",
+   "speaker": "oma",
+   "audio_generation_id": "KGg5fuTtXDk8XjV11gOi",
+   "audio_s": 9.76,
+   "visual": {
+    "type": "video",
+    "flow_edit": "2060029b",
+    "motion": "loop/trim to audio"
+   },
+   "pad_after_s": 0.4
+  },
+  {
+   "lang": "ar",
+   "id": "s3b",
+   "speaker": "oma",
+   "audio_generation_id": "J0IAfx7pKQBIRP7tYAdD",
+   "audio_s": 13.04,
+   "visual": {
+    "type": "video",
+    "flow_edit": "c174b73f",
+    "motion": "loop/trim to audio"
+   },
+   "pad_after_s": 0.4
+  },
+  {
+   "lang": "ar",
+   "id": "s3c",
+   "speaker": "noah",
+   "audio_generation_id": "r0Pi3nnfi6z2IYcMNCRE",
+   "audio_s": 2.16,
+   "visual": {
+    "type": "still",
+    "flow_image": "Boy sitting on bed holding pillow (curious)",
+    "motion": "slow zoom 1.00→1.06"
+   },
+   "pad_after_s": 0.4
+  },
+  {
+   "lang": "ar",
+   "id": "s3d",
+   "speaker": "oma",
+   "audio_generation_id": "KWNS3SCLM89qupOVq0tm",
+   "audio_s": 21.68,
+   "visual": {
+    "type": "video",
+    "flow_edit": "02c7f3b8",
+    "motion": "loop/trim to audio"
+   },
+   "pad_after_s": 0.4
+  },
+  {
+   "lang": "ar",
+   "id": "s4a",
+   "speaker": "oma",
+   "audio_generation_id": "6RpObbLwQvN0WPXB5oOp",
+   "audio_s": 9.76,
+   "visual": {
+    "type": "video",
+    "flow_edit": "491a2343",
+    "motion": "loop/trim to audio"
+   },
+   "pad_after_s": 0.4
+  },
+  {
+   "lang": "ar",
+   "id": "k_s4a",
+   "speaker": "noah",
+   "audio_generation_id": "FsGZUDwnpNOKQm2UiTZH",
+   "audio_s": 2.72,
+   "visual": {
+    "type": "still",
+    "flow_image": "Boy amazed with pillow",
+    "motion": "slow zoom 1.00→1.06"
+   },
+   "pad_after_s": 0.4
+  },
+  {
+   "lang": "ar",
+   "id": "s4a_2",
+   "speaker": "oma",
+   "audio_generation_id": "DWb57oV3YqblD4Kt5s7P",
+   "audio_s": 30.04,
+   "visual": {
+    "type": "video",
+    "flow_edit": "5e544433",
+    "motion": "loop/trim to audio"
+   },
+   "pad_after_s": 0.4
+  },
+  {
+   "lang": "ar",
+   "id": "s4b",
+   "speaker": "ilyas",
+   "audio_generation_id": "CQtp5XB8OcZcrNszhnzr",
+   "audio_s": 2.0,
+   "visual": {
+    "type": "still",
+    "flow_image": "Brother sitting whispering",
+    "motion": "slow zoom 1.00→1.06"
+   },
+   "pad_after_s": 0.4
+  },
+  {
+   "lang": "ar",
+   "id": "s4c",
+   "speaker": "oma",
+   "audio_generation_id": "IPkprC4Hw2wF3ZEPRl0F",
+   "audio_s": 7.84,
+   "visual": {
+    "type": "still",
+    "flow_image": "Brother sitting near Qur'an book",
+    "motion": "slow zoom 1.00→1.06"
+   },
+   "pad_after_s": 0.4
+  },
+  {
+   "lang": "ar",
+   "id": "s4d",
+   "speaker": "oma",
+   "audio_generation_id": "Eap1SjqpnQSrwkyV1QKe",
+   "audio_s": 22.4,
+   "visual": {
+    "type": "video",
+    "flow_edit": "b6c85436",
+    "motion": "loop/trim to audio"
+   },
+   "pad_after_s": 0.4
+  },
+  {
+   "lang": "ar",
+   "id": "s4d_2",
+   "speaker": "oma",
+   "audio_generation_id": "luFspUmXuac3Za4XPQby",
+   "audio_s": 10.4,
+   "visual": {
+    "type": "still",
+    "flow_image": "Sunrise over desert dunes",
+    "motion": "slow zoom 1.00→1.06"
+   },
+   "pad_after_s": 0.4
+  },
+  {
+   "lang": "ar",
+   "id": "s5a",
+   "speaker": "oma",
+   "audio_generation_id": "9wcfc2s6HACe8UcKWwDt",
+   "audio_s": 12.56,
+   "visual": {
+    "type": "video",
+    "flow_edit": "adc353a7",
+    "motion": "loop/trim to audio"
+   },
+   "pad_after_s": 0.4
+  },
+  {
+   "lang": "ar",
+   "id": "s5a_2",
+   "speaker": "oma",
+   "audio_generation_id": "KPjdhLy6gkETO9a7ff3F",
+   "audio_s": 13.28,
+   "visual": {
+    "type": "video",
+    "flow_edit": "ea1e55df",
+    "motion": "loop/trim to audio"
+   },
+   "pad_after_s": 0.4
+  },
+  {
+   "lang": "ar",
+   "id": "s5b",
+   "speaker": "oma",
+   "audio_generation_id": "jrpT0iIx5N0PTYQIa3Hq",
+   "audio_s": 18.24,
+   "visual": {
+    "type": "video",
+    "flow_edit": "d781ff8d",
+    "motion": "loop/trim to audio"
+   },
+   "pad_after_s": 0.4
+  },
+  {
+   "lang": "ar",
+   "id": "s5c",
+   "speaker": "noah",
+   "audio_generation_id": "WtX1xtKiwoCOXmYXOyPE",
+   "audio_s": 3.76,
+   "visual": {
+    "type": "still",
+    "flow_image": "Boy cheers on bed",
+    "motion": "slow zoom 1.00→1.06"
+   },
+   "pad_after_s": 0.4
+  },
+  {
+   "lang": "ar",
+   "id": "s5d",
+   "speaker": "oma",
+   "audio_generation_id": "K5Qru1lq3ulNqcuOPFin",
+   "audio_s": 8.08,
+   "visual": {
+    "type": "video",
+    "flow_edit": "164f550b",
+    "motion": "loop/trim to audio"
+   },
+   "pad_after_s": 0.4
+  },
+  {
+   "lang": "ar",
+   "id": "s6a",
+   "speaker": "oma",
+   "audio_generation_id": "pmt5qnOUDQhiKPypb1ej",
+   "audio_s": 10.08,
+   "visual": {
+    "type": "video",
+    "flow_edit": "55ce6dd3",
+    "motion": "loop/trim to audio"
+   },
+   "pad_after_s": 0.4
+  },
+  {
+   "lang": "ar",
+   "id": "s6b",
+   "speaker": "ilyas",
+   "audio_generation_id": "xqjo6oS1qc5Mwe4RkBbf",
+   "audio_s": 1.76,
+   "visual": {
+    "type": "still",
+    "flow_image": "Worried boy sitting on bed",
+    "motion": "slow zoom 1.00→1.06"
+   },
+   "pad_after_s": 0.4
+  },
+  {
+   "lang": "ar",
+   "id": "s6c",
+   "speaker": "oma",
+   "audio_generation_id": "oVTAoqiIOkcYeSBE9LV2",
+   "audio_s": 22.96,
+   "visual": {
+    "type": "video",
+    "flow_edit": "66bcb800",
+    "motion": "loop/trim to audio"
+   },
+   "pad_after_s": 0.4
+  },
+  {
+   "lang": "ar",
+   "id": "s6d",
+   "speaker": "oma",
+   "audio_generation_id": "rOg6jtPewaE9621Obe7Q",
+   "audio_s": 22.96,
+   "visual": {
+    "type": "video",
+    "flow_edit": "88eebda3",
+    "motion": "loop/trim to audio"
+   },
+   "pad_after_s": 0.4
+  },
+  {
+   "lang": "ar",
+   "id": "s6e",
+   "speaker": "noah",
+   "audio_generation_id": "pkRuaVanm6bv8VmivMWR",
+   "audio_s": 1.76,
+   "visual": {
+    "type": "still",
+    "flow_image": "Boy sitting on bed in amazement",
+    "motion": "slow zoom 1.00→1.06"
+   },
+   "pad_after_s": 0.4
+  },
+  {
+   "lang": "ar",
+   "id": "s6f",
+   "speaker": "oma",
+   "audio_generation_id": "Xkecukhevvap7lkQj15c",
+   "audio_s": 15.44,
+   "visual": {
+    "type": "video",
+    "flow_edit": "678f81b9",
+    "motion": "loop/trim to audio"
+   },
+   "pad_after_s": 0.4
+  },
+  {
+   "lang": "ar",
+   "id": "s7a",
+   "speaker": "oma",
+   "audio_generation_id": "PE9ABOvhnDYZV2viOwsH",
+   "audio_s": 13.6,
+   "visual": {
+    "type": "still",
+    "flow_image": "Brothers sleeping in bedroom",
+    "motion": "slow zoom 1.00→1.06"
+   },
+   "pad_after_s": 0.4
+  },
+  {
+   "lang": "ar",
+   "id": "s7b",
+   "speaker": "oma",
+   "audio_generation_id": "8rWNUdBPTiYNyEMSR50X",
+   "audio_s": 5.36,
+   "visual": {
+    "type": "still",
+    "flow_image": "Grandmother looking at the moon (v2)",
+    "motion": "slow zoom 1.00→1.06"
+   },
+   "pad_after_s": 0.4
+  },
+  {
+   "lang": "ar",
+   "id": "close",
+   "speaker": "oma",
+   "audio_generation_id": "LWp1voY4dCQFDpC31PGl",
+   "audio_s": 10.64,
+   "visual": {
+    "type": "still",
+    "flow_image": "Closed red storybook on nightstand",
+    "motion": "slow zoom 1.00→1.06"
+   },
+   "pad_after_s": 0.4
+  },
+  {
+   "lang": "ar",
+   "id": "final",
+   "speaker": "oma",
+   "audio_generation_id": "RtVVa2ltIdEm3GMjau8G",
+   "audio_s": 3.52,
+   "visual": {
+    "type": "still",
+    "flow_image": "Child bedroom with window at night",
+    "motion": "slow zoom 1.00→1.06"
+   },
+   "pad_after_s": 0.4
+  }
+ ]
+}
