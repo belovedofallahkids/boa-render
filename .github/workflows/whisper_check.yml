@@ -7,6 +7,9 @@ on:
       ep:
         description: "Ordner unter assets/ar_nullfehler, z.B. folge15_harun"
         required: true
+      root:
+        description: "Wurzel, Standard assets/ar_nullfehler (für neue Takes: assets/ar_pending)"
+        default: "assets/ar_nullfehler"
 
 permissions:
   contents: write
@@ -24,6 +27,7 @@ jobs:
       - name: Transcribe
         env:
           WC_EP: ${{ github.event.inputs.ep }}
+          WC_ROOT: ${{ github.event.inputs.root }}
         run: python3 tools/whisper_check.py
       - name: Commit
         run: |

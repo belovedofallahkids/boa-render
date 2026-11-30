@@ -12,7 +12,7 @@ from faster_whisper import WhisperModel
 
 ep = os.environ["WC_EP"]
 model_name = os.environ.get("WC_MODEL", "large-v3")
-src = pathlib.Path("assets/ar_nullfehler") / ep
+src = pathlib.Path(os.environ.get("WC_ROOT", "assets/ar_nullfehler")) / ep
 out = pathlib.Path("reviews/whisper") / ep
 out.mkdir(parents=True, exist_ok=True)
 
