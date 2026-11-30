@@ -1,0 +1,74 @@
+{
+ "ep": "folge05_salih",
+ "model": "large-v3",
+ "files": {
+  "ilyas.mp3": {
+   "duration": 18.32,
+   "segments": 6
+  },
+  "noah.mp3": {
+   "duration": 21.6,
+   "segments": 5
+  },
+  "s1a.mp3": {
+   "duration": 11.84,
+   "segments": 3
+  },
+  "s2a.mp3": {
+   "duration": 11.36,
+   "segments": 4
+  },
+  "s2b.mp3": {
+   "duration": 9.92,
+   "segments": 3
+  },
+  "s2d.mp3": {
+   "duration": 4.64,
+   "segments": 1
+  },
+  "s3a.mp3": {
+   "duration": 7.44,
+   "segments": 3
+  },
+  "s3b.mp3": {
+   "duration": 11.68,
+   "segments": 4
+  },
+  "s3c.mp3": {
+   "duration": 11.28,
+   "segments": 5
+  },
+  "s3e.mp3": {
+   "duration": 2.72,
+   "segments": 1
+  },
+  "s4c.mp3": {
+   "duration": 13.68,
+   "segments": 4
+  },
+  "s5a.mp3": {
+   "duration": 7.44,
+   "segments": 2
+  },
+  "s5b.mp3": {
+   "duration": 9.52,
+   "segments": 3
+  },
+  "s5c.mp3": {
+   "duration": 8.0,
+   "segments": 3
+  },
+  "s6b.mp3": {
+   "duration": 9.76,
+   "segments": 4
+  },
+  "s7a.mp3": {
+   "duration": 14.0,
+   "segments": 4
+  },
+  "s7b.mp3": {
+   "duration": 21.84,
+   "segments": 8
+  }
+ }
+}
