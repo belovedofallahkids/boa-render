@@ -1,0 +1,33 @@
+name: whisper_check
+
+# Unabhängige Zweitprüfung arabischer Takes mit whisper large-v3 (kostenlos, kein ElevenLabs).
+on:
+  workflow_dispatch:
+    inputs:
+      ep:
+        description: "Ordner unter assets/ar_nullfehler, z.B. folge15_harun"
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -q faster-whisper
+      - name: Transcribe
+        env:
+          WC_EP: ${{ github.event.inputs.ep }}
+        run: python3 tools/whisper_check.py
+      - name: Commit
+        run: |
+          git config user.name "boa-bot"; git config user.email "boa-bot@users.noreply.github.com"
+          git add reviews/whisper/
+          git commit -m "whisper large-v3 Zweitprüfung ${{ github.event.inputs.ep }}" || exit 0
+          git pull --rebase && git push
