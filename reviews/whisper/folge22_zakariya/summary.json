@@ -1,0 +1,82 @@
+{
+ "ep": "folge22_zakariya",
+ "model": "large-v3",
+ "files": {
+  "ilyas.mp3": {
+   "duration": 21.36,
+   "segments": 7
+  },
+  "noah.mp3": {
+   "duration": 24.0,
+   "segments": 10
+  },
+  "s1a.mp3": {
+   "duration": 8.24,
+   "segments": 2
+  },
+  "s1a_hadith.mp3": {
+   "duration": 6.46,
+   "segments": 1
+  },
+  "s1d.mp3": {
+   "duration": 8.4,
+   "segments": 2
+  },
+  "s2a.mp3": {
+   "duration": 17.44,
+   "segments": 5
+  },
+  "s2c.mp3": {
+   "duration": 11.04,
+   "segments": 4
+  },
+  "s3a.mp3": {
+   "duration": 8.64,
+   "segments": 3
+  },
+  "s3b.mp3": {
+   "duration": 12.0,
+   "segments": 1
+  },
+  "s4a.mp3": {
+   "duration": 9.12,
+   "segments": 3
+  },
+  "s4c.mp3": {
+   "duration": 14.16,
+   "segments": 3
+  },
+  "s4d.mp3": {
+   "duration": 6.08,
+   "segments": 1
+  },
+  "s4e.mp3": {
+   "duration": 15.2,
+   "segments": 4
+  },
+  "s5a.mp3": {
+   "duration": 6.96,
+   "segments": 3
+  },
+  "s5b.mp3": {
+   "duration": 9.68,
+   "segments": 1
+  },
+  "s5d.mp3": {
+   "duration": 5.28,
+   "segments": 2
+  },
+  "s5h.mp3": {
+   "duration": 3.2,
+   "segments": 1
+  },
+  "s6a.mp3": {
+   "duration": 17.12,
+   "segments": 7
+  },
+  "s6b.mp3": {
+   "duration": 23.04,
+   "segments": 6
+  }
+ }
+}
