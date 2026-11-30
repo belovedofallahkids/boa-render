@@ -18,7 +18,7 @@ Alle Dateien = per echter Scribe-Transkription geprüfte Takes (Notion-Folgensei
 | s4a | s4a.mp3 | YvJg5NlYhYDgjMFXiwVV | 6k77n2GWuhxmmPB1LqPs |
 | s4d | s4d.mp3 | fLJgrA4FPar0ZtBnX5gU | YXqtVbFEJYVlt7feleHz |
 | s4e | s4e.mp3 | 4qlKiA9BgQEPL9kGxB5x | XhgL4W3eAlfluOIdATIw |
-| s6a | s6a.mp3 | wdkKbmZK64RZGIvP3NJG | EHiIC85wYdhkpp46J0F8 |
+| s6a | s6a.mp3 | m8xr2EVPz7QcHEzxqCjH | auECWfDxd11bKupEqWFR · 30.11 NEU: «لقد نامَ إلياسُ ونوح…» – alte Fassung (wdkKbmZK64RZGIvP3NJG, «ناما») wurde von whisper als «لقد نام» (Singular) gehört = Sinnfehler; Scribe neu 29/29 ✅ |
 | s6b | s6b.mp3 | 2cqNz3ZZe2itkjL0fmzx | lIoK50HCPLDH4uidVE5u |
 
 ## Kinder (Aufnahme 22.11., mehrzeilig – beim Schnitt auf die Zeilen aufteilen)
