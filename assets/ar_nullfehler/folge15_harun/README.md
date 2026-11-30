@@ -16,6 +16,7 @@ Alle Dateien = per echter Scribe-Transkription geprüfte Takes (siehe Notion-Fol
 | s4d | s4d.mp3 | h2RDhxw58ZintuRKmsg5 | 4hSWZVptPbae7yXxhCmP |
 | s5c | s5c.mp3 | J7kNGgHX8XKBWX7Bmxnk | 3zqUm84PuH08Z9deEqPp |
 | s5d Hadith | s5d_hadith.mp3 | j0qfeUhKoEoCFElvvNo2 (mv2) | tF80iEOmnZHKhuj8LZYi |
+| s6b | s6b.mp3 | X1uathWYnRMXg9bfmxxW | osajpm4eA1FL5GVwPkpC · «يا آباءنا وأمّهاتنا»→«أيّها الآباءُ والأمّهات» · whisper large-v3 = 100% (30.11) |
 
 ## Oma – alte Mehrzeilen-Teile (Quelle für s1a, s3a, s3d, s4a, s4c, s5b, s5f, s6a, s6b)
 ⚠️ Beim Schnitt NUR die Zeilen oben nehmen; enthalten auch alte Formulierungen (تدثّرا / ناما / يا آباءنا) und TTS-Verse – diese Stellen NICHT verwenden (Verse = Husary).
@@ -34,3 +35,9 @@ Alle Dateien = per echter Scribe-Transkription geprüfte Takes (siehe Notion-Fol
 
 ## Husary (Standard, everyayah.com/data/Husary_128kbps)
 019053, 020029–020032, 028034, 020045–020046, 007142, 020090, 007151, 037120 → `husary/`
+
+## ⚠️ Offen (30.11, whisper large-v3 Zweitprüfung – reviews/whisper/folge15_harun)
+- s1a: nur in partA (mit «تدثّرا», «أحدُهما»→gehört «أحدهم» in beiden Takes) ← NEU aufnehmen: «أحسنتَ يا نوح، وأحسنتَ يا إلياس! أخوانِ، يُعينُ كلُّ واحدٍ أخاه… هيّا نتدثّرُ جيّدًا…»
+- s6a: nur in partD (mit «ناما») ← NEU aufnehmen: «لقد نامَ إلياسُ ونوح…»
+- Noah s0a: whisper hört «لا أصي» statt «لا أصل» ← unsicher, prüfen/neu.
+- Alle übrigen Einzelzeilen + Kinder: whisper = Text ✅.
