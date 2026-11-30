@@ -1,0 +1,71 @@
+{
+ "ep": "folge16_dhulkifl",
+ "model": "large-v3",
+ "source": "Job-Log (Commit-Schritt scheiterte am parallelen Push, 30.11.2026)",
+ "files": {
+  "ilyas.mp3": {
+   "duration": 24.6,
+   "segments": 5
+  },
+  "noah.mp3": {
+   "duration": 22.2,
+   "segments": 6
+  },
+  "s1a.mp3": {
+   "duration": 17.8,
+   "segments": 5
+  },
+  "s1c.mp3": {
+   "duration": 16.7,
+   "segments": 6
+  },
+  "s1d.mp3": {
+   "duration": 6.8,
+   "segments": 2
+  },
+  "s2b.mp3": {
+   "duration": 15.7,
+   "segments": 5
+  },
+  "s2d.mp3": {
+   "duration": 15.7,
+   "segments": 4
+  },
+  "s3a.mp3": {
+   "duration": 10.5,
+   "segments": 4
+  },
+  "s3c.mp3": {
+   "duration": 3.7,
+   "segments": 1
+  },
+  "s3d.mp3": {
+   "duration": 8.7,
+   "segments": 3
+  },
+  "s3e_hadith.mp3": {
+   "duration": 9.4,
+   "segments": 2
+  },
+  "s4a.mp3": {
+   "duration": 10.2,
+   "segments": 3
+  },
+  "s4d.mp3": {
+   "duration": 8.7,
+   "segments": 3
+  },
+  "s4e.mp3": {
+   "duration": 3.3,
+   "segments": 1
+  },
+  "s6a.mp3": {
+   "duration": 15.8,
+   "segments": 4
+  },
+  "s6b.mp3": {
+   "duration": 22.1,
+   "segments": 6
+  }
+ }
+}

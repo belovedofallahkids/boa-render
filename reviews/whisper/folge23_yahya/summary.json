@@ -1,0 +1,79 @@
+{
+ "ep": "folge23_yahya",
+ "model": "large-v3",
+ "source": "Job-Log (Commit-Schritt scheiterte am parallelen Push, 30.11.2026)",
+ "files": {
+  "ilyas.mp3": {
+   "duration": 28.6,
+   "segments": 9
+  },
+  "noah.mp3": {
+   "duration": 22.6,
+   "segments": 7
+  },
+  "noah_s4c_v2.mp3": {
+   "duration": 3.2,
+   "segments": 1
+  },
+  "s1a.mp3": {
+   "duration": 10.4,
+   "segments": 3
+  },
+  "s1c.mp3": {
+   "duration": 11.2,
+   "segments": 4
+  },
+  "s2a.mp3": {
+   "duration": 7.6,
+   "segments": 3
+  },
+  "s2b.mp3": {
+   "duration": 11.8,
+   "segments": 3
+  },
+  "s2d.mp3": {
+   "duration": 3.7,
+   "segments": 1
+  },
+  "s3a.mp3": {
+   "duration": 8.1,
+   "segments": 3
+  },
+  "s3b.mp3": {
+   "duration": 11.6,
+   "segments": 3
+  },
+  "s3d.mp3": {
+   "duration": 6.3,
+   "segments": 1
+  },
+  "s4a.mp3": {
+   "duration": 11.7,
+   "segments": 4
+  },
+  "s4b_hadith.mp3": {
+   "duration": 12.6,
+   "segments": 1
+  },
+  "s4d.mp3": {
+   "duration": 4.0,
+   "segments": 1
+  },
+  "s5a.mp3": {
+   "duration": 8.7,
+   "segments": 3
+  },
+  "s5f.mp3": {
+   "duration": 7.7,
+   "segments": 3
+  },
+  "s6a.mp3": {
+   "duration": 16.0,
+   "segments": 4
+  },
+  "s6b.mp3": {
+   "duration": 25.3,
+   "segments": 9
+  }
+ }
+}

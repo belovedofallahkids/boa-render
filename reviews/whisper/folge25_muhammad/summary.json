@@ -1,0 +1,91 @@
+{
+ "ep": "folge25_muhammad",
+ "model": "large-v3",
+ "source": "Job-Log (Commit-Schritt scheiterte am parallelen Push, 30.11.2026)",
+ "files": {
+  "ilyas.mp3": {
+   "duration": 33.9,
+   "segments": 10
+  },
+  "noah.mp3": {
+   "duration": 20.0,
+   "segments": 6
+  },
+  "s1a.mp3": {
+   "duration": 13.6,
+   "segments": 3
+  },
+  "s1c_hadith.mp3": {
+   "duration": 8.7,
+   "segments": 2
+  },
+  "s2a.mp3": {
+   "duration": 12.1,
+   "segments": 4
+  },
+  "s3a_hadith.mp3": {
+   "duration": 22.5,
+   "segments": 1
+  },
+  "s3b.mp3": {
+   "duration": 13.8,
+   "segments": 5
+  },
+  "s3d.mp3": {
+   "duration": 4.8,
+   "segments": 1
+  },
+  "s4a_hadith.mp3": {
+   "duration": 23.5,
+   "segments": 2
+  },
+  "s4b.mp3": {
+   "duration": 11.3,
+   "segments": 1
+  },
+  "s4c0.mp3": {
+   "duration": 4.3,
+   "segments": 1
+  },
+  "s4c_hadith.mp3": {
+   "duration": 21.6,
+   "segments": 5
+  },
+  "s5a.mp3": {
+   "duration": 7.1,
+   "segments": 3
+  },
+  "s5b.mp3": {
+   "duration": 7.3,
+   "segments": 3
+  },
+  "s5c_hadith.mp3": {
+   "duration": 22.7,
+   "segments": 5
+  },
+  "s5e.mp3": {
+   "duration": 7.1,
+   "segments": 1
+  },
+  "s5f.mp3": {
+   "duration": 26.2,
+   "segments": 8
+  },
+  "s5h.mp3": {
+   "duration": 4.6,
+   "segments": 1
+  },
+  "s5l.mp3": {
+   "duration": 5.2,
+   "segments": 2
+  },
+  "s6a.mp3": {
+   "duration": 20.0,
+   "segments": 8
+  },
+  "s6b.mp3": {
+   "duration": 23.9,
+   "segments": 9
+  }
+ }
+}

@@ -1,0 +1,79 @@
+{
+ "ep": "folge08_ismail",
+ "model": "large-v3",
+ "source": "Job-Log (Commit-Schritt scheiterte am parallelen Push, 30.11.2026)",
+ "files": {
+  "ilyas.mp3": {
+   "duration": 20.1,
+   "segments": 7
+  },
+  "noah.mp3": {
+   "duration": 29.2,
+   "segments": 6
+  },
+  "s1a.mp3": {
+   "duration": 12.5,
+   "segments": 4
+  },
+  "s2a.mp3": {
+   "duration": 23.7,
+   "segments": 4
+  },
+  "s2b.mp3": {
+   "duration": 23.7,
+   "segments": 2
+  },
+  "s2d.mp3": {
+   "duration": 13.7,
+   "segments": 4
+  },
+  "s3a.mp3": {
+   "duration": 21.0,
+   "segments": 2
+  },
+  "s3c.mp3": {
+   "duration": 17.3,
+   "segments": 2
+  },
+  "s4a.mp3": {
+   "duration": 21.6,
+   "segments": 6
+  },
+  "s4c.mp3": {
+   "duration": 14.8,
+   "segments": 6
+  },
+  "s4d.mp3": {
+   "duration": 18.4,
+   "segments": 6
+  },
+  "s4e.mp3": {
+   "duration": 16.1,
+   "segments": 5
+  },
+  "s4f.mp3": {
+   "duration": 9.8,
+   "segments": 3
+  },
+  "s5a.mp3": {
+   "duration": 28.0,
+   "segments": 6
+  },
+  "s5d.mp3": {
+   "duration": 13.4,
+   "segments": 4
+  },
+  "s5f.mp3": {
+   "duration": 9.8,
+   "segments": 3
+  },
+  "s6a.mp3": {
+   "duration": 17.4,
+   "segments": 7
+  },
+  "s6b.mp3": {
+   "duration": 23.6,
+   "segments": 8
+  }
+ }
+}

@@ -1,0 +1,99 @@
+{
+ "ep": "folge14_musa",
+ "model": "large-v3",
+ "source": "Job-Log (Commit-Schritt scheiterte am parallelen Push, 30.11.2026)",
+ "files": {
+  "ilyas.mp3": {
+   "duration": 17.0,
+   "segments": 7
+  },
+  "noah.mp3": {
+   "duration": 24.0,
+   "segments": 7
+  },
+  "s1a.mp3": {
+   "duration": 13.8,
+   "segments": 5
+  },
+  "s1b.mp3": {
+   "duration": 9.0,
+   "segments": 4
+  },
+  "s1c.mp3": {
+   "duration": 8.0,
+   "segments": 3
+  },
+  "s1e.mp3": {
+   "duration": 20.3,
+   "segments": 2
+  },
+  "s1f.mp3": {
+   "duration": 14.7,
+   "segments": 6
+  },
+  "s2a.mp3": {
+   "duration": 17.8,
+   "segments": 5
+  },
+  "s2c.mp3": {
+   "duration": 11.5,
+   "segments": 2
+  },
+  "s3a.mp3": {
+   "duration": 16.6,
+   "segments": 6
+  },
+  "s3c.mp3": {
+   "duration": 15.9,
+   "segments": 1
+  },
+  "s3d.mp3": {
+   "duration": 11.4,
+   "segments": 4
+  },
+  "s3e.mp3": {
+   "duration": 6.2,
+   "segments": 2
+  },
+  "s4a.mp3": {
+   "duration": 6.2,
+   "segments": 2
+  },
+  "s4c.mp3": {
+   "duration": 20.8,
+   "segments": 4
+  },
+  "s4d.mp3": {
+   "duration": 4.7,
+   "segments": 2
+  },
+  "s5a.mp3": {
+   "duration": 14.2,
+   "segments": 4
+  },
+  "s5c.mp3": {
+   "duration": 10.6,
+   "segments": 3
+  },
+  "s5c2.mp3": {
+   "duration": 3.2,
+   "segments": 1
+  },
+  "s5e.mp3": {
+   "duration": 7.2,
+   "segments": 1
+  },
+  "s5f_hadith.mp3": {
+   "duration": 20.9,
+   "segments": 1
+  },
+  "s6a.mp3": {
+   "duration": 19.7,
+   "segments": 7
+  },
+  "s6b.mp3": {
+   "duration": 23.3,
+   "segments": 5
+  }
+ }
+}

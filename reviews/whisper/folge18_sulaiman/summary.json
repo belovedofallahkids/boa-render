@@ -1,0 +1,83 @@
+{
+ "ep": "folge18_sulaiman",
+ "model": "large-v3",
+ "source": "Job-Log (Commit-Schritt scheiterte am parallelen Push, 30.11.2026)",
+ "files": {
+  "ilyas.mp3": {
+   "duration": 17.0,
+   "segments": 7
+  },
+  "istiadha_s1b_s2c.mp3": {
+   "duration": 4.9,
+   "segments": 2
+  },
+  "noah.mp3": {
+   "duration": 20.9,
+   "segments": 8
+  },
+  "noah_s0c_einzeln.mp3": {
+   "duration": 7.0,
+   "segments": 1
+  },
+  "noah_take1_MMZFO9.mp3": {
+   "duration": 20.1,
+   "segments": 8
+  },
+  "s1a.mp3": {
+   "duration": 11.4,
+   "segments": 3
+  },
+  "s1d.mp3": {
+   "duration": 15.4,
+   "segments": 5
+  },
+  "s1f.mp3": {
+   "duration": 7.6,
+   "segments": 3
+  },
+  "s1h.mp3": {
+   "duration": 9.8,
+   "segments": 3
+  },
+  "s2a.mp3": {
+   "duration": 6.5,
+   "segments": 2
+  },
+  "s2d.mp3": {
+   "duration": 18.9,
+   "segments": 5
+  },
+  "s2f.mp3": {
+   "duration": 12.9,
+   "segments": 4
+  },
+  "s3a.mp3": {
+   "duration": 12.1,
+   "segments": 5
+  },
+  "s3b.mp3": {
+   "duration": 23.0,
+   "segments": 4
+  },
+  "s3d.mp3": {
+   "duration": 18.2,
+   "segments": 4
+  },
+  "s4b.mp3": {
+   "duration": 6.6,
+   "segments": 2
+  },
+  "s4c.mp3": {
+   "duration": 3.2,
+   "segments": 1
+  },
+  "s6a.mp3": {
+   "duration": 15.1,
+   "segments": 4
+  },
+  "s6b.mp3": {
+   "duration": 23.0,
+   "segments": 9
+  }
+ }
+}

@@ -1,0 +1,87 @@
+{
+ "ep": "folge17_dawud",
+ "model": "large-v3",
+ "source": "Job-Log (Commit-Schritt scheiterte am parallelen Push, 30.11.2026)",
+ "files": {
+  "ilyas.mp3": {
+   "duration": 26.2,
+   "segments": 9
+  },
+  "noah.mp3": {
+   "duration": 14.9,
+   "segments": 4
+  },
+  "s1a.mp3": {
+   "duration": 14.6,
+   "segments": 5
+  },
+  "s1b.mp3": {
+   "duration": 19.2,
+   "segments": 4
+  },
+  "s1d.mp3": {
+   "duration": 21.2,
+   "segments": 6
+  },
+  "s1e.mp3": {
+   "duration": 8.2,
+   "segments": 3
+  },
+  "s1f.mp3": {
+   "duration": 9.8,
+   "segments": 4
+  },
+  "s1h.mp3": {
+   "duration": 3.8,
+   "segments": 1
+  },
+  "s2a.mp3": {
+   "duration": 11.3,
+   "segments": 4
+  },
+  "s2c.mp3": {
+   "duration": 10.6,
+   "segments": 4
+  },
+  "s2d.mp3": {
+   "duration": 20.5,
+   "segments": 6
+  },
+  "s2f.mp3": {
+   "duration": 4.9,
+   "segments": 1
+  },
+  "s3a.mp3": {
+   "duration": 12.6,
+   "segments": 4
+  },
+  "s3c.mp3": {
+   "duration": 5.1,
+   "segments": 1
+  },
+  "s3d_hadith.mp3": {
+   "duration": 16.2,
+   "segments": 2
+  },
+  "s4a_hadith.mp3": {
+   "duration": 21.8,
+   "segments": 10
+  },
+  "s4c.mp3": {
+   "duration": 5.9,
+   "segments": 1
+  },
+  "s4e.mp3": {
+   "duration": 3.4,
+   "segments": 1
+  },
+  "s6a.mp3": {
+   "duration": 16.2,
+   "segments": 4
+  },
+  "s6b.mp3": {
+   "duration": 23.7,
+   "segments": 6
+  }
+ }
+}
