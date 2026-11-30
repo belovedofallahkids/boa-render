@@ -16,6 +16,7 @@ Alle Dateien = per echter Scribe-Transkription geprüfte Takes (siehe Notion-Fol
 | s4d | s4d.mp3 | h2RDhxw58ZintuRKmsg5 | 4hSWZVptPbae7yXxhCmP |
 | s5c | s5c.mp3 | J7kNGgHX8XKBWX7Bmxnk | 3zqUm84PuH08Z9deEqPp |
 | s5d Hadith | s5d_hadith.mp3 | j0qfeUhKoEoCFElvvNo2 (mv2) | tF80iEOmnZHKhuj8LZYi |
+| s6a | s6a.mp3 | rouaEXBicUz8Q9wLVkxs | Jd6RfpUVO4Gs8l5BSHZC · «لقد نامَ إلياسُ ونوح…» (statt «ناما») · echte Scribe-Transkription (Asset oU6OhzSkxR2kuC1tqMYT) 28/28 Wörter = Text ✅ (30.11) |
 | s6b | s6b.mp3 | X1uathWYnRMXg9bfmxxW | osajpm4eA1FL5GVwPkpC · «يا آباءنا وأمّهاتنا»→«أيّها الآباءُ والأمّهات» · whisper large-v3 = 100% (30.11) |
 
 ## Oma – alte Mehrzeilen-Teile (Quelle für s1a, s3a, s3d, s4a, s4c, s5b, s5f, s6a, s6b)
@@ -37,7 +38,7 @@ Alle Dateien = per echter Scribe-Transkription geprüfte Takes (siehe Notion-Fol
 019053, 020029–020032, 028034, 020045–020046, 007142, 020090, 007151, 037120 → `husary/`
 
 ## ⚠️ Offen (30.11, whisper large-v3 Zweitprüfung – reviews/whisper/folge15_harun)
-- s1a: nur in partA (mit «تدثّرا», «أحدُهما»→gehört «أحدهم» in beiden Takes) ← NEU aufnehmen: «أحسنتَ يا نوح، وأحسنتَ يا إلياس! أخوانِ، يُعينُ كلُّ واحدٍ أخاه… هيّا نتدثّرُ جيّدًا…»
-- s6a: nur in partD (mit «ناما») ← NEU aufnehmen: «لقد نامَ إلياسُ ونوح…»
+- s1a (30.11 Versuch 1 yaCZYOmAiH9juKfgdj2X / tmMZL1jBCEERmcJaT50c ❌: Scribe «نتدفّر» statt «نتدثّر», «إخوان» statt «أخوان» → nicht abgelegt): nur in partA (mit «تدثّرا», «أحدُهما»→gehört «أحدهم» in beiden Takes) ← NEU aufnehmen: «أحسنتَ يا نوح، وأحسنتَ يا إلياس! أخوانِ، يُعينُ كلُّ واحدٍ أخاه… هيّا نتدثّرُ جيّدًا…»
+- ✅ s6a: neu aufgenommen 30.11 (s6a.mp3, oben), Scribe 28/28.
 - Noah s0a: whisper hört «لا أصي» statt «لا أصل» ← unsicher, prüfen/neu.
 - Alle übrigen Einzelzeilen + Kinder: whisper = Text ✅.
