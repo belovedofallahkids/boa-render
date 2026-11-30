@@ -6,6 +6,7 @@ Alle Dateien = per echter Scribe-Transkription geprüfte Takes (siehe Notion-Fol
 ## Oma – Einzelzeilen (neu, korrigierte Fassung)
 | Zeile | Datei | Knoten | Generation |
 |---|---|---|---|
+| s1a | s1a.mp3 | 7EUOH10CL5wYstZXn0XH | wppWFPFsglDxupgkJ6Wt · «أحسنتَ يا نوح، وأحسنتَ يا إلياس! نوحٌ يُعينُ إلياس، وإلياسُ يُعينُ نوحًا… هيّا نتغطّى جيّدًا…» · Scribe 29/29 ✅ (30.11) |
 | s1b | s1b.mp3 | b5dONylScsDenflUnuWL | qv8wr2uOirRz9xfYNg6L |
 | s1d | s1d.mp3 | j3HWYlzSFRvnfT3XbJ0g | IgOF4K8dsmAZ0HEp4hks |
 | s1f | s1f.mp3 | DAgvxOk2774HjPtCAjue | xghCaXdYmdLioWkxrozY |
@@ -38,7 +39,7 @@ Alle Dateien = per echter Scribe-Transkription geprüfte Takes (siehe Notion-Fol
 019053, 020029–020032, 028034, 020045–020046, 007142, 020090, 007151, 037120 → `husary/`
 
 ## ⚠️ Offen (30.11, whisper large-v3 Zweitprüfung – reviews/whisper/folge15_harun)
-- s1a (30.11 Versuch 1 yaCZYOmAiH9juKfgdj2X / tmMZL1jBCEERmcJaT50c ❌: Scribe «نتدفّر» statt «نتدثّر», «إخوان» statt «أخوان» → nicht abgelegt): nur in partA (mit «تدثّرا», «أحدُهما»→gehört «أحدهم» in beiden Takes) ← NEU aufnehmen: «أحسنتَ يا نوح، وأحسنتَ يا إلياس! أخوانِ، يُعينُ كلُّ واحدٍ أخاه… هيّا نتدثّرُ جيّدًا…»
+- ✅ s1a: 30.11 neu (s1a.mp3, oben), 29/29. Abgelehnt: Versuch 1 (yaCZYOmAiH9juKfgdj2X: «نتدفّر», «إخوان»), Versuch 2 (C2YmyATrkHPI5y8GHpf2: «إخوان» trotz Taschkil) → neue TTS-Regel: «أخوان» meiden, Namen verwenden; «نتدثّر» → «نتغطّى».
 - ✅ s6a: neu aufgenommen 30.11 (s6a.mp3, oben), Scribe 28/28.
 - Noah s0a: whisper hört «لا أصي» statt «لا أصل» ← unsicher, prüfen/neu.
 - Alle übrigen Einzelzeilen + Kinder: whisper = Text ✅.
