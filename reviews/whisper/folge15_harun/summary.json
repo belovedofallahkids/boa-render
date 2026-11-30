@@ -1,0 +1,78 @@
+{
+ "ep": "folge15_harun",
+ "model": "large-v3",
+ "files": {
+  "ilyas.mp3": {
+   "duration": 21.6,
+   "segments": 7
+  },
+  "noah.mp3": {
+   "duration": 15.6,
+   "segments": 5
+  },
+  "partA_take1.mp3": {
+   "duration": 74.88,
+   "segments": 25
+  },
+  "partA_take2.mp3": {
+   "duration": 77.84,
+   "segments": 28
+  },
+  "partB_take1.mp3": {
+   "duration": 89.76,
+   "segments": 19
+  },
+  "partB_take2.mp3": {
+   "duration": 87.68,
+   "segments": 13
+  },
+  "partC.mp3": {
+   "duration": 66.48,
+   "segments": 20
+  },
+  "partD.mp3": {
+   "duration": 46.08,
+   "segments": 13
+  },
+  "s1b.mp3": {
+   "duration": 5.92,
+   "segments": 2
+  },
+  "s1d.mp3": {
+   "duration": 14.48,
+   "segments": 3
+  },
+  "s1f.mp3": {
+   "duration": 11.6,
+   "segments": 4
+  },
+  "s1g.mp3": {
+   "duration": 10.8,
+   "segments": 4
+  },
+  "s2a.mp3": {
+   "duration": 8.08,
+   "segments": 3
+  },
+  "s2c.mp3": {
+   "duration": 15.52,
+   "segments": 6
+  },
+  "s3c.mp3": {
+   "duration": 15.44,
+   "segments": 3
+  },
+  "s4d.mp3": {
+   "duration": 7.6,
+   "segments": 3
+  },
+  "s5c.mp3": {
+   "duration": 6.16,
+   "segments": 2
+  },
+  "s5d_hadith.mp3": {
+   "duration": 17.51,
+   "segments": 4
+  }
+ }
+}
