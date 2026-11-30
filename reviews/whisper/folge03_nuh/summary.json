@@ -1,0 +1,82 @@
+{
+ "ep": "folge03_nuh",
+ "model": "large-v3",
+ "files": {
+  "ilyas.mp3": {
+   "duration": 21.76,
+   "segments": 6
+  },
+  "noah.mp3": {
+   "duration": 21.04,
+   "segments": 4
+  },
+  "s1a.mp3": {
+   "duration": 12.8,
+   "segments": 4
+  },
+  "s2a.mp3": {
+   "duration": 11.2,
+   "segments": 4
+  },
+  "s2b.mp3": {
+   "duration": 7.92,
+   "segments": 3
+  },
+  "s2c.mp3": {
+   "duration": 5.2,
+   "segments": 1
+  },
+  "s2e.mp3": {
+   "duration": 9.76,
+   "segments": 4
+  },
+  "s3b.mp3": {
+   "duration": 11.12,
+   "segments": 4
+  },
+  "s3c.mp3": {
+   "duration": 9.68,
+   "segments": 3
+  },
+  "s3c2.mp3": {
+   "duration": 2.88,
+   "segments": 1
+  },
+  "s4a.mp3": {
+   "duration": 8.48,
+   "segments": 3
+  },
+  "s4d.mp3": {
+   "duration": 15.2,
+   "segments": 3
+  },
+  "s5c.mp3": {
+   "duration": 3.36,
+   "segments": 1
+  },
+  "s6b.mp3": {
+   "duration": 10.4,
+   "segments": 5
+  },
+  "s6c.mp3": {
+   "duration": 10.16,
+   "segments": 1
+  },
+  "s7c.mp3": {
+   "duration": 12.56,
+   "segments": 2
+  },
+  "s8b.mp3": {
+   "duration": 8.72,
+   "segments": 2
+  },
+  "s9a.mp3": {
+   "duration": 19.04,
+   "segments": 8
+  },
+  "s9b.mp3": {
+   "duration": 21.28,
+   "segments": 6
+  }
+ }
+}
