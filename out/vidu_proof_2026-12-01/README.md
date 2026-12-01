@@ -28,3 +28,15 @@ Lesson: Reference-to-Video needs a clear face crop per character. For a scene we
 ## Vidu AI Lip Sync test (20 credits, approved by owner)
 Input: p2_noah_mute.mp4 + de02_s2a (Noah, German, Scribe-verified). Output 5.12 s 1080p.
 Identity unchanged (hair, face, pyjama), only the mouth is re-rendered. Final file uses our ORIGINAL audio track (ls_noah_final.mp4). Waiting for owner's eye check of the sync.
+
+## Zero-error review of the lip sync (01.12.2026)
+- Text: Whisper word timestamps = approved s2a text word for word ✅ ("empor gehoben" spelling only).
+- Audio in final file = our original verified MP3 ✅.
+- Changed area (aligned diff map ls_diffmap2.png): only mouth/lower face ✅; hair, face, pyjama, room unchanged ✅.
+- Sync (ls_words.jpg + MediaPipe mouth opening, tools/mouth_sync_check.py):
+  - ❌ "Oma" (0.0–0.7 s): mouth almost closed; mouth opens in the pause after it (0.85 s) -> start out of sync.
+  - ✅ wohin / Allah / empor / Höher / die / Wolken: mouth open on the words.
+  - ⚠️ pause 3.5–4.0 s: mouth half open (smile) instead of closed.
+- ⚠️ clip ends exactly on the last word (no hold) -> needs extra frames in the montage.
+VERDICT: ❌ not zero-error yet. Cause: source clip already had its own "talking" mouth (Vidu speech) that fights the new audio.
+FIX for next test: source clip with mouth CLOSED (listening, small nods) + 0.4 s silence before the first word, then lip sync, then trim.
