@@ -16,3 +16,11 @@ Note: Vidu Q4 adds its own English voice track -> all clips muted (_mute.mp4). L
 | r4 boys sleeping | kinder_schlafen + noah_full + ilyas_master | ❌ | Noah's curls still weak |
 | r5 Oma window | oma_window_night + oma_face | ✅ | cartoon face, round glasses, white under-scarf band |
 Lesson: Reference-to-Video needs a clear face crop per character. For a scene we already have as an image (sleeping), Image-to-Video (first frame = reference) is the next test.
+
+## i4 boys sleeping – Image-to-Video (first frame = kinder_schlafen), 30 credits spent BY MISTAKE (click landed on Create)
+❌ camera pushes in despite "static", Noah's curls get weaker. Root cause: in kinder_schlafen itself Noah's curls are already weaker than in noah_full -> make a new sleep still with strong curls first.
+
+## Lip sync research
+- Vidu "Audio" in Reference-to-Video = voice timbre only (Vidu generates its own speech) -> NOT usable (text must be our verified audio).
+- ElevenLabs lipsync (minimax-h3-max-lipsync / omnihuman): works with our audio, but ~5,800 credits per 5 s at 1080p; Vidu clip upload was blocked by ElevenLabs filter.
+- Vidu AI Lip Sync (vidu.com/create/lip-sync): video + our MP3 -> 20 Vidu credits for the 8 s Noah clip. Prepared, NOT run (needs owner's OK).
