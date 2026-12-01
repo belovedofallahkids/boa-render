@@ -7,3 +7,12 @@
 | 4 boys sleeping | kinder_schlafen_full | ❌ | Noah's curls lost, camera zooms in |
 | 5 Oma at window | oma_window_night_full | ❌ | face realistic/thin, different glasses, no white under-scarf |
 Note: Vidu Q4 adds its own English voice track -> all clips muted (_mute.mp4). Lips move but are not synced to our audio.
+
+## Retry with multi-reference (scene image + face crop of each character), Off-Peak, 0 credits
+| Shot | References | Result | Note |
+|---|---|---|---|
+| r1 family | master + oma_face + ilyas_master + noah_full | ✅ characters | all 3 identical to reference; but Oma keeps finger on lips the whole clip (no reading) -> usable only as a "shh" moment |
+| r3 Ilyas talks | ilyas_full + ilyas_master | ✅ | same hair, eyes, pyjama with rockets; frontal view |
+| r4 boys sleeping | kinder_schlafen + noah_full + ilyas_master | ❌ | Noah's curls still weak |
+| r5 Oma window | oma_window_night + oma_face | ✅ | cartoon face, round glasses, white under-scarf band |
+Lesson: Reference-to-Video needs a clear face crop per character. For a scene we already have as an image (sleeping), Image-to-Video (first frame = reference) is the next test.
