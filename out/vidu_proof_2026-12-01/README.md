@@ -24,3 +24,7 @@ Lesson: Reference-to-Video needs a clear face crop per character. For a scene we
 - Vidu "Audio" in Reference-to-Video = voice timbre only (Vidu generates its own speech) -> NOT usable (text must be our verified audio).
 - ElevenLabs lipsync (minimax-h3-max-lipsync / omnihuman): works with our audio, but ~5,800 credits per 5 s at 1080p; Vidu clip upload was blocked by ElevenLabs filter.
 - Vidu AI Lip Sync (vidu.com/create/lip-sync): video + our MP3 -> 20 Vidu credits for the 8 s Noah clip. Prepared, NOT run (needs owner's OK).
+
+## Vidu AI Lip Sync test (20 credits, approved by owner)
+Input: p2_noah_mute.mp4 + de02_s2a (Noah, German, Scribe-verified). Output 5.12 s 1080p.
+Identity unchanged (hair, face, pyjama), only the mouth is re-rendered. Final file uses our ORIGINAL audio track (ls_noah_final.mp4). Waiting for owner's eye check of the sync.
