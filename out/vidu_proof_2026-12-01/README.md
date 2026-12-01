@@ -40,3 +40,8 @@ Identity unchanged (hair, face, pyjama), only the mouth is re-rendered. Final fi
 - ⚠️ clip ends exactly on the last word (no hold) -> needs extra frames in the montage.
 VERDICT: ❌ not zero-error yet. Cause: source clip already had its own "talking" mouth (Vidu speech) that fights the new audio.
 FIX for next test: source clip with mouth CLOSED (listening, small nods) + 0.4 s silence before the first word, then lip sync, then trim.
+
+## Audio-driven generation test 02.12.2026 (image noah_full + our s2a audio, ElevenLabs, owner approved, 3,160 credits)
+- LTX audio-to-video (1,342 cr): ❌ 960x512 only, mouth almost does not move (opening std 0.006).
+- HeyGen Avatar 6 turbo (1,818 cr): best so far. 1080p, face and mouth SHARP (no blur like Vidu Lip Sync), audio = our verified text word for word, mouth/speech correlation 0.28–0.35 (Vidu lip sync: -0.06), mouth leads sound by ~80 ms. ⚠️ identity drift: eyes slightly smaller, eyebrows thicker/lower than noah_full; mouth half open ("o") in pause 3.5–4.0 s (anticipating "Höher"). Waiting for owner's eye.
+- Wan2.2-S2V (free HF space): queue 32 people / ~80 min, not finished.
