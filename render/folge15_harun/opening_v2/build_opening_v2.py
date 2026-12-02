@@ -53,8 +53,10 @@ for i, (a, b, src, sin) in enumerate(shots):
     o = f"/tmp/op2_seg{i}.mp4"
     sd = dur(src) - sin
     pad = max(0.0, d - sd + 0.05)
+    lead = 0.3 if i == 0 else 0.0  # erster Satz beginnt bei 0.3 s -> erstes Bild 0.3 s halten (Lippensync!)
+    pad = max(0.0, d - lead - sd + 0.05)
     vf = (f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},fps={FPS},"
-          f"tpad=stop_mode=clone:stop_duration={pad:.3f},setsar=1,format=yuv420p")
+          f"tpad=start_mode=clone:start_duration={lead}:stop_mode=clone:stop_duration={pad:.3f},setsar=1,format=yuv420p")
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", f"{sin}", "-i", src, "-t", f"{d:.3f}", "-vf", vf,
                     "-an", "-c:v", "libx264", "-preset", "veryfast", "-crf", "16", o], check=True)
     segs.append(o)
