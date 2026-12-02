@@ -20,12 +20,12 @@ Jede Datei = neueste Generation ihres Knotens (= geprüfte Fassung); Dauer stimm
 | s4a.mp3 | aDfhDyuA9CuJr275QzrX | kqjdHX3Ddw7EEODVY5xz | danach husary/020043–020044 |
 | s4c.mp3 | dNNZIpmddFuCJDvINwuh | cn3OOvYN9twcfQF9MujK |  |
 | s4d.mp3 | ebHEdIhHQKGbWc0KdRL0 | Ra5r5HysIdHSuK6DX20Y | Isti'adha; danach husary/020070 |
-| s5a.mp3 | DQ3m1pkxVB53WckubXWO | cZrcsxmsgfsBfaAx5SnH | danach husary/026061–026062 |
-| s5c.mp3 | OloAMuVXqO5dA5eLUz3h | qUgDyoeBxUhrRW5q0DJr | v2 «طريقًا جافًّا»; danach husary/026063 |
-| s5c2.mp3 | p8I02NJnBNDEOVvPuVh9 | Q76ZbLIdAbtE0iXQaBEK | danach husary/026065 (Reihenfolge laut Notion) |
+| s5a.mp3 | DQ3m1pkxVB53WckubXWO | cZrcsxmsgfsBfaAx5SnH | danach husary/026061–026063 (korrigiert 2.12. laut Text v2) |
+| s5c.mp3 | OloAMuVXqO5dA5eLUz3h | qUgDyoeBxUhrRW5q0DJr | v2 «طريقًا جافًّا»; danach husary/026065, dann s5c2 (korrigiert 2.12.) |
+| s5c2.mp3 | p8I02NJnBNDEOVvPuVh9 | Q76ZbLIdAbtE0iXQaBEK | nach husary/026065 (Reihenfolge laut Text v2) |
 | s5e.mp3 | eANz02AJ3Xlo4YUB1BlY | KNW3JumIPeymfU8bsunJ |  |
 | s5f_hadith.mp3 | ZlwtfIOXz9iypmUbx87H | H8HnHMCtGkO55CGLkw2z | mv2, Bukhari 2004 |
-| s6a.mp3 | B6L1jRkDDKG1dycYNDlC | fE7QhFdnwa8oQOskIUe5 | «نامَ الولدان» |
+| s6a.mp3 | m78Ss5z48XZkaT6ADpSw | RPcohiGSX2mFCXL0wLiR | **v3 (2.12.2026)** «لقد نامَ إلياسُ ونوح… القصّةُ طَوِيلَةٌ… وأن يُيَسِّرَ أمرَكم» – Scribe 37/37 ✅ · whisper large-v3: «طويلة» ✅, «إلياس ونوح» ✅, 👂 «يُيَسِّرَ» als «يسر» geschrieben (Doppel-Ya fällt in der Schrift weg?) → Besitzer hört. Ersetzt v1 B6L1jRkDDKG1dycYNDlC (whisper «طوية»). |
 | s6b.mp3 | EYhYZqLHjSvggWjAJQNL | 2viwOBneaabPhxBZ1DAN | «أيّها الآباءُ والأمّهات» |
 | ilyas.mp3 | GBsMyfPPZ3H5gmIYJ7sO | BZfkVyIf0jf1MZdJdBSp | geprüfte Take |
 | noah.mp3 | 9CohvtmAKe2D6hDwJYJ5 | O9KhjGU7PWLqhqwoCPME | geprüfte Take |
