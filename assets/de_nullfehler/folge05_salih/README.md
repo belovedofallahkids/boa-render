@@ -44,10 +44,13 @@ Prüfung: tools/verify_lines.py large-v3 21/34 OK auf Anhieb. Rest:
 | s5cA | KcgFZ8xioFKGGFaMLvMN + 0.6 s + fixed_clips/de/oma_istiadha_allah_sagt.mp3 → Husary 007079 |
 | s5cB | pVAP71saPda6Jab9DT3J |
 | s5d | n21MUL478omJ8MswyGvD |
-| s6a | NVpJn878h31MUBrSprLn |
+| s6a | Et4uwVT3vrgBudjb8zpw (Fix 2.12., «Schlaf jetzt… Noah») |
 | s6b | QAqAT5QwJFXuIla3dJzX |
 | s6cA | ar_nullfehler/folge05_salih/noah.mp3 ab 17.68 s (large-v3 + medium ar «بسمك اللهم أموت وأحيا» ✅) |
 | s6cB | 7lqAHQufdf8lowjh9GeA |
 | s7aA | = fixed_clips/de/oma_iljas_und_noah_schlafen_schon.mp3 |
 | s7aB | WzvvSdJldCj9yzxIXILl |
 | s7b | CenfwO0y3Mlldp48aqtl |
+
+## ✅ Fix 2.12.2026
+- s6a: alt «Noah» als «nur» gehört (large-v3 + Scribe) → neu mit Pause vor dem Namen «Schlaf jetzt… Noah.» → whisper large-v3 «Noah» ✅ · Scribe «Noah» ✅.

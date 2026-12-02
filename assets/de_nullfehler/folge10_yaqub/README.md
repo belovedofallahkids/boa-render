@@ -16,17 +16,17 @@ Prüfung: tools/verify_lines.py (large-v3) 25/40 OK auf Anhieb. Rest:
 | s0c | QLDOYIi0BZpkpwbVimVs |
 | s1a | u9EciWU0W9NlBhrQvj75 |
 | s1b | GrCkS55ZNa5FImBTGl4y |
-| s1cA | AcZr9qiNZikfzzhxcCik + 0.6 s + fixed_clips/de/oma_istiadha_allah_sagt.mp3 → Husary 038045 |
-| s1cB | xDkWavDGFzK7pInr45Ot |
+| s1cA | 3YaTspL0h9axnuoCr3YQ (Fix 2.12., «إِسْحَاق») + 0.6 s + fixed_clips/de/oma_istiadha_allah_sagt.mp3 → Husary 038045 |
+| s1cB | 1VrVul6R2YJwiFyQBNxh bis 12,9 s + 0,5 s + M7J9BheZCDzJCgJHh9Lo (Fix 2.12.) |
 | s2aA | GWVVtHn6DPo4RvCJA8vB + 0.6 s + fixed_clips/de/oma_istiadha_allah_sagt.mp3 → Husary 002132 |
-| s2aB | sTslbagYCwHJ2L9BFKkY |
+| s2aB | 0CUkoQqJ8MeAsOJwJTyl (Fix 2.12., «befahl es,») |
 | s2b | xejGoTI0W6IzcpqtWNCl |
 | s2c | 1SMunWCIR0H0m1AObgpW |
 | s3aA | GEYvuxA6XPvWFvvVo6nV + 0.6 s + fixed_clips/de/oma_istiadha_allah_sagt.mp3 → Husary 012004 |
 | s3aB | NTugFeoOryWxsuJeTsTp |
 | s3b | WwebwOxTqagC5a8BSt9J |
 | s3cA | rA4FJpAfkL98YrI0KlbC + 0.6 s + fixed_clips/de/oma_istiadha_allah_sagt.mp3 → Husary 012005 |
-| s3cB | G3ZcpHoBsu7RcIJ1n5xC |
+| s3cB | CAMbUqxZpvtRXrL3tTV7 bis 20,0 s + sDS8hMdzzetp9PWEOAWh (Fix 2.12.) |
 | s3d | kFK62ZUU59gN6QkZVf43 |
 | s3e | 8wLJebBVbc6kpsTULcgL (Take 2; Take 1 1/Hi9A1K08FngfHiQahrDq «Traumbesicht» ❌) |
 | s4a | RSrcaVKK5WtXjzkaEVNU |
@@ -42,7 +42,7 @@ Prüfung: tools/verify_lines.py (large-v3) 25/40 OK auf Anhieb. Rest:
 | s5d | cIxzJSUBHsQ8QWqDhIyx |
 | s5e | IRsHyydYo9laG0RlGuUB |
 | s5fA | ord2DGus8ZRPEd2La4gq + 0.6 s + fixed_clips/de/oma_istiadha_allah_sagt.mp3 → Husary 002133 |
-| s5fB | tr0EgOl3VFJL1OCjzRtz |
+| s5fB | SkKgxboPceVZ5sXac4yz (Fix 2.12., «إِسْحَاق») |
 | s5g | 6Vwy7wZao2ww5UxJJaAD |
 | s5h | mSlHS3I9mmG6Uj9U0A6c |
 | s5hH | sXykyhjO6n7AtEAjkVdz |
@@ -54,3 +54,10 @@ Prüfung: tools/verify_lines.py (large-v3) 25/40 OK auf Anhieb. Rest:
 | s6aA | = fixed_clips/de/oma_iljas_und_noah_schlafen_schon.mp3 |
 | s6aB | FDdu5mKXc7hyRxjHEcid |
 | s6b | zNWgrdz2BVApyG0R9kem |
+
+## ✅ Fix 2.12.2026 (strenge Prüfung: whisper large-v3 UND Scribe, beide gleich)
+- «Ishaq» wurde «Isaak» gehört → Name in arabischen Buchstaben «إِسْحَاق» → beide hören «Ishaq/Ishak» (= gleiche Aussprache) ✅ in s1cA, s1cB, s3cB, s5fB.
+- s2aB «befahl es seinen» (vorher «befahle») → Komma «befahl es, seinen» → beide ✅.
+- s1cB Satz 2: «stark im Gehorsam» → beide «in Gehorsam»; «in ihrem» → whisper «ihren» → ohne Kasus-Endung: «Sie waren stark darin, Allah zu gehorchen» (= أقوياء في طاعة الله) → beide ✅.
+- s3cB Satz 2: «dass Allah ihn erwählen» → beide «ihm» → direkte Rede wie im Koran 12:6 (يجتبيك ربك ويعلمك): «Allah wird dich erwählen, dich … lehren und Seine Gnade an dir vollenden … an deinen Vätern» → beide ✅.
+- Schnitte nur in Stille (silencedetect), Pausen 1,0–1,2 s.
