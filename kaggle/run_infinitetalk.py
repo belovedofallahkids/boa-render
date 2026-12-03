@@ -106,9 +106,9 @@ INP = f"{ROOT}/input"
 os.makedirs(INP, exist_ok=True)
 SEED = 7
 JOBS = [
-    dict(name="it_ar_noah_s1e_v3s7", seed=7, image="render/free_lipsync_test/ar/noah_puzzled_closed.jpg",
+    dict(name="it_ar_noah_s1e_v4a2", seed=7, acfg=2.0, image="render/free_lipsync_test/ar/noah_puzzled_closed.jpg",
          audio="render/free_lipsync_test/ar/noah_ar_s1e.wav", prompt="3D Pixar style animated cartoon. A cute 7-year-old boy with big curly black hair in green star pajamas sits on his bed and asks a curious question with a puzzled, wondering look, gentle natural lip movement matching the speech, eyes open, cozy bedroom at night."),
-    dict(name="it_ar_noah_s1e_v3s21", seed=21, image="render/free_lipsync_test/ar/noah_puzzled_closed.jpg",
+    dict(name="it_ar_noah_s1e_v4a1", seed=7, acfg=1.0, image="render/free_lipsync_test/ar/noah_puzzled_closed.jpg",
          audio="render/free_lipsync_test/ar/noah_ar_s1e.wav", prompt="3D Pixar style animated cartoon. A cute 7-year-old boy with big curly black hair in green star pajamas sits on his bed and asks a curious question with a puzzled, wondering look, gentle natural lip movement matching the speech, eyes open, cozy bedroom at night."),
 ]
 for j in JOBS:
@@ -176,10 +176,10 @@ def run(job):
             v["inputs"]["frame_window_size"] = nf  # one window only (no second pass)
             v["inputs"]["force_offload"] = True
         if v["class_type"] == "MultiTalkWav2VecEmbeds":
-            v["inputs"]["audio_cfg_scale"] = 4.0  # owner protocol: Audio CFG = 4
+            v["inputs"]["audio_cfg_scale"] = job.get("acfg", 4.0)  # owner protocol default 4
         if v["class_type"] == "WanVideoSampler":
             v["inputs"]["seed"] = job.get("seed", SEED)
-    log(job["name"], "audio", round(dur, 2), "s -> frames", nf, "seed", job.get("seed", SEED), "audio_cfg 4.0, lora lightx2v (no FusionX)")
+    log(job["name"], "audio", round(dur, 2), "s -> frames", nf, "seed", job.get("seed", SEED), "audio_cfg", job.get("acfg", 4.0), "lora lightx2v (no FusionX)")
     # width/height constants feeding the resize node
     for k, v in a.items():
         if v["class_type"] == "ImageResizeKJv2":
