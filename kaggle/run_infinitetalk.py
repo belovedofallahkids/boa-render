@@ -201,9 +201,10 @@ def run(job):
             log("timeout", job["name"]); return
         if int(time.time() - t0) % 300 < 20:
             log(subprocess.run(f"tail -c 400 {OUT}/comfy_server.log | tr '\\r' '\\n' | tail -2; free -g | sed -n 2p; nvidia-smi --query-gpu=memory.used --format=csv,noheader", shell=True, capture_output=True, text=True).stdout)
-    for f in sorted(os.listdir(f"{ROOT}/output")):
+    for d in (f"{ROOT}/output", f"{ROOT}/temp"):  # VHS saves to temp when save_output is off
+      for f in sorted(os.listdir(d)) if os.path.isdir(d) else []:
         if f.startswith(job["name"]) and f.endswith(".mp4"):
-            shutil.copy(f"{ROOT}/output/{f}", f"{OUT}/{f}")
+            shutil.copy(f"{d}/{f}", f"{OUT}/{f}")
             sh(f"ffmpeg -v quiet -y -i {OUT}/{f} -vf fps=3,scale=320:-1,tile=8x2 -frames:v 1 {OUT}/{f}.jpg", check=False)
             log("saved", f, f"{os.path.getsize(f'{OUT}/{f}')/1e6:.1f}MB")
 
