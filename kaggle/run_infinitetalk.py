@@ -123,7 +123,7 @@ urllib.request.urlretrieve(RAW + "kaggle/ui2api.py", "/tmp/ui2api.py")
 
 # ---------- 4. start server ----------
 subprocess.run("pkill -f 'main.py --listen 127.0.0.1 --port 8188'; sleep 3", shell=True)
-srv = subprocess.Popen(f"cd {ROOT} && python main.py --listen 127.0.0.1 --port 8188 --disable-auto-launch > {OUT}/comfy_server.log 2>&1", shell=True)
+srv = subprocess.Popen(f"cd {ROOT} && setsid nohup python main.py --listen 127.0.0.1 --port 8188 --disable-auto-launch > {OUT}/comfy_server.log 2>&1", shell=True)
 for _ in range(180):
     try:
         urllib.request.urlopen("http://127.0.0.1:8188/object_info", timeout=5); break
@@ -152,8 +152,8 @@ setin(122, model="WanVideo/wan2.1-i2v-14b-480p-Q4_K_M.gguf", base_precision="fp1
 setin(120, model="WanVideo/InfiniteTalk/Wan2_1-InfiniteTalk_Single_Q8.gguf")
 setin(129, model_name="wanvideo/Wan2_1_VAE_bf16.safetensors", precision="fp32")
 setin(138, lora="WanVideo/lightx2v_I2V_14B_480p_cfg_step_distill_rank64_bf16.safetensors")
-setin(134, blocks_to_swap=40)
-setin(241, model_name="umt5-xxl-enc-bf16.safetensors", precision="bf16", device="cpu")
+setin(134, blocks_to_swap=30)
+setin(241, model_name="umt5-xxl-enc-bf16.safetensors", precision="bf16", device="gpu")
 setin(281, width=832, height=480)
 for k in list(api):
     if api[k]["class_type"] == "INTConstant" and api[k]["inputs"].get("value") == 640:
@@ -172,6 +172,9 @@ def run(job):
     for k, v in a.items():
         if v["class_type"] == "INTConstant" and k == "270":
             v["inputs"]["value"] = nf
+        if v["class_type"] == "WanVideoImageToVideoMultiTalk":
+            v["inputs"]["frame_window_size"] = nf  # one window only (no second pass)
+            v["inputs"]["force_offload"] = True
     log(job["name"], "audio", round(dur, 2), "s -> frames", nf)
     # width/height constants feeding the resize node
     for k, v in a.items():
@@ -197,7 +200,7 @@ def run(job):
         if time.time() - t0 > 3 * 3600:
             log("timeout", job["name"]); return
         if int(time.time() - t0) % 300 < 20:
-            sh(f"tail -3 {OUT}/comfy_server.log; nvidia-smi --query-gpu=memory.used --format=csv,noheader", check=False)
+            log(subprocess.run(f"tail -c 400 {OUT}/comfy_server.log | tr '\\r' '\\n' | tail -2; free -g | sed -n 2p; nvidia-smi --query-gpu=memory.used --format=csv,noheader", shell=True, capture_output=True, text=True).stdout)
     for f in sorted(os.listdir(f"{ROOT}/output")):
         if f.startswith(job["name"]) and f.endswith(".mp4"):
             shutil.copy(f"{ROOT}/output/{f}", f"{OUT}/{f}")
