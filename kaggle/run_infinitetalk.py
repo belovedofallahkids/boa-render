@@ -104,11 +104,12 @@ sh("df -h /tmp | tail -1; free -g | head -2; nvidia-smi --query-gpu=name,memory.
 # ---------- 3. inputs ----------
 INP = f"{ROOT}/input"
 os.makedirs(INP, exist_ok=True)
-SEED = 7  # fixed, written in the log (retest 2: new seed)
+SEED = 7
 JOBS = [
-    dict(name="it_ar_noah_s1e_v2", image="out/folge16_dhulkifl_imgcheck/noah_full.jpg",
-         audio="render/free_lipsync_test/ar/noah_ar_s1e.wav",
-         prompt="3D Pixar style animated cartoon. A cute 7-year-old boy with big curly black hair in green star pajamas sits on his bed and asks a curious question with a puzzled, wondering look, gentle natural lip movement matching the speech, blinking, cozy bedroom at night."),
+    dict(name="it_ar_noah_s1e_v3s7", seed=7, image="render/free_lipsync_test/ar/noah_puzzled_closed.jpg",
+         audio="render/free_lipsync_test/ar/noah_ar_s1e.wav", prompt="3D Pixar style animated cartoon. A cute 7-year-old boy with big curly black hair in green star pajamas sits on his bed and asks a curious question with a puzzled, wondering look, gentle natural lip movement matching the speech, eyes open, cozy bedroom at night."),
+    dict(name="it_ar_noah_s1e_v3s21", seed=21, image="render/free_lipsync_test/ar/noah_puzzled_closed.jpg",
+         audio="render/free_lipsync_test/ar/noah_ar_s1e.wav", prompt="3D Pixar style animated cartoon. A cute 7-year-old boy with big curly black hair in green star pajamas sits on his bed and asks a curious question with a puzzled, wondering look, gentle natural lip movement matching the speech, eyes open, cozy bedroom at night."),
 ]
 for j in JOBS:
     for k in ("image", "audio"):
@@ -177,8 +178,8 @@ def run(job):
         if v["class_type"] == "MultiTalkWav2VecEmbeds":
             v["inputs"]["audio_cfg_scale"] = 4.0  # owner protocol: Audio CFG = 4
         if v["class_type"] == "WanVideoSampler":
-            v["inputs"]["seed"] = SEED
-    log(job["name"], "audio", round(dur, 2), "s -> frames", nf, "seed", SEED, "audio_cfg 4.0, lora lightx2v (no FusionX)")
+            v["inputs"]["seed"] = job.get("seed", SEED)
+    log(job["name"], "audio", round(dur, 2), "s -> frames", nf, "seed", job.get("seed", SEED), "audio_cfg 4.0, lora lightx2v (no FusionX)")
     # width/height constants feeding the resize node
     for k, v in a.items():
         if v["class_type"] == "ImageResizeKJv2":
