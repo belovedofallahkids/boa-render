@@ -163,6 +163,7 @@ def run(job):
     a["284"]["inputs"]["image"] = job["image_fn"]
     a["125"]["inputs"]["audio"] = job["audio_fn"]
     a["241"]["inputs"]["positive_prompt"] = job["prompt"]
+    a["241"]["inputs"]["negative_prompt"] = (a["241"]["inputs"].get("negative_prompt") or "") + ", wide grin, big toothy smile, exaggerated mouth, deformed mouth, extra teeth"
     a["131"]["inputs"]["filename_prefix"] = job["name"]
     dur = float(subprocess.run(f"ffprobe -v quiet -show_entries format=duration -of csv=p=0 {INP}/{job['audio_fn']}", shell=True, capture_output=True, text=True).stdout.strip())
     import math
