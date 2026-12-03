@@ -104,13 +104,14 @@ sh("df -h /tmp | tail -1; free -g | head -2; nvidia-smi --query-gpu=name,memory.
 # ---------- 3. inputs ----------
 INP = f"{ROOT}/input"
 os.makedirs(INP, exist_ok=True)
+SEED = 42  # fixed, written in the log
 JOBS = [
-    dict(name="it_noah_s1e", image="render/folge15_harun/opening_v2/stills/k_s1e_noah.jpg",
-         audio="render/folge15_harun/opening_v2/audio/s1e.mp3",
-         prompt="3D Pixar style animated cartoon. A cute boy with big curly black hair in green star pajamas lies on his tummy on the bed, chin on his hands, tilts his head and asks a curious question, natural mouth movement, blinking, cozy bedroom at night."),
-    dict(name="it_oma_gutgemacht", image="render/folge15_harun/opening_v2/refs/F03_oma_frame_3s.jpg",
-         audio="render/folge15_harun/opening_v2/audio/s1a_gutgemacht_oma.mp3",
-         prompt="3D Pixar style animated cartoon. A kind grandmother with round glasses and a pink headscarf smiles warmly and praises the children while speaking softly, natural mouth movement, cozy bedroom at night."),
+    dict(name="it_ar_noah_s1e", image="render/folge15_harun/opening_v2/stills/k_s1e_noah.jpg",
+         audio="render/free_lipsync_test/ar/noah_ar_s1e.wav",
+         prompt="3D Pixar style animated cartoon. A cute boy with big curly black hair in green star pajamas lies on his tummy on the bed, chin on his hands, asks a curious question, natural lip movement matching the speech, blinking, cozy bedroom at night."),
+    dict(name="it_ar_oma_s1a", image="render/free_lipsync_test/ar/oma_nohands.jpg",
+         audio="render/free_lipsync_test/ar/oma_ar_s1a.wav",
+         prompt="3D Pixar style animated cartoon. A kind grandmother with round glasses and a pink headscarf looks up warmly and praises the children while speaking softly, natural lip movement matching the speech, cozy bedroom at night."),
 ]
 for j in JOBS:
     for k in ("image", "audio"):
@@ -175,7 +176,11 @@ def run(job):
         if v["class_type"] == "WanVideoImageToVideoMultiTalk":
             v["inputs"]["frame_window_size"] = nf  # one window only (no second pass)
             v["inputs"]["force_offload"] = True
-    log(job["name"], "audio", round(dur, 2), "s -> frames", nf)
+        if v["class_type"] == "MultiTalkWav2VecEmbeds":
+            v["inputs"]["audio_cfg_scale"] = 4.0  # owner protocol: Audio CFG = 4
+        if v["class_type"] == "WanVideoSampler":
+            v["inputs"]["seed"] = SEED
+    log(job["name"], "audio", round(dur, 2), "s -> frames", nf, "seed", SEED, "audio_cfg 4.0, lora lightx2v (no FusionX)")
     # width/height constants feeding the resize node
     for k, v in a.items():
         if v["class_type"] == "ImageResizeKJv2":
