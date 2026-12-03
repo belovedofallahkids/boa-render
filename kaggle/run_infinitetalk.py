@@ -101,8 +101,11 @@ api = convert(ui, info, [131])
 def setin(nid, **kw):
     api[str(nid)]["inputs"].update(kw)
 
-# rewire audio: skip vocal separator
+# rewire audio: skip vocal separator (clean TTS audio, no music)
 api["194"]["inputs"]["audio_1"] = ["125", 0]
+for k in ("301", "302", "300"):
+    api.pop(k, None)
+log("api nodes:", sorted((k, v["class_type"]) for k, v in api.items()))
 setin(122, model="WanVideo/wan2.1-i2v-14b-480p-Q4_K_M.gguf", base_precision="fp16", quantization="disabled",
       load_device="offload_device", attention_mode="sdpa")
 setin(120, model="WanVideo/InfiniteTalk/Wan2_1-InfiniteTalk_Single_Q8.gguf")

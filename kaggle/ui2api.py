@@ -31,7 +31,7 @@ def convert(ui, info, outputs):
         if t in SKIP or n.get("mode", 0) in (2, 4):
             continue
         if t not in info:
-            raise SystemExit(f"node type missing on server: {t}")
+            print("WARN skip node type missing on server:", t, n["id"]); continue
         spec = info[t]["input"]
         order = list(spec.get("required", {}).items()) + list(spec.get("optional", {}).items())
         linked = {i["name"]: i.get("link") for i in n.get("inputs", []) if i.get("link") is not None}
