@@ -104,14 +104,11 @@ sh("df -h /tmp | tail -1; free -g | head -2; nvidia-smi --query-gpu=name,memory.
 # ---------- 3. inputs ----------
 INP = f"{ROOT}/input"
 os.makedirs(INP, exist_ok=True)
-SEED = 42  # fixed, written in the log
+SEED = 7  # fixed, written in the log (retest 2: new seed)
 JOBS = [
-    dict(name="it_ar_noah_s1e", image="render/folge15_harun/opening_v2/stills/k_s1e_noah.jpg",
+    dict(name="it_ar_noah_s1e_v2", image="out/folge16_dhulkifl_imgcheck/noah_full.jpg",
          audio="render/free_lipsync_test/ar/noah_ar_s1e.wav",
-         prompt="3D Pixar style animated cartoon. A cute boy with big curly black hair in green star pajamas lies on his tummy on the bed, chin on his hands, asks a curious question, natural lip movement matching the speech, blinking, cozy bedroom at night."),
-    dict(name="it_ar_oma_s1a", image="render/free_lipsync_test/ar/oma_nohands.jpg",
-         audio="render/free_lipsync_test/ar/oma_ar_s1a.wav",
-         prompt="3D Pixar style animated cartoon. A kind grandmother with round glasses and a pink headscarf looks up warmly and praises the children while speaking softly, natural lip movement matching the speech, cozy bedroom at night."),
+         prompt="3D Pixar style animated cartoon. A cute 7-year-old boy with big curly black hair in green star pajamas sits on his bed and asks a curious question with a puzzled, wondering look, gentle natural lip movement matching the speech, blinking, cozy bedroom at night."),
 ]
 for j in JOBS:
     for k in ("image", "audio"):
