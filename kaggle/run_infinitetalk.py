@@ -1,0 +1,159 @@
+#!/usr/bin/env python3
+"""BoA free lipsync test on Kaggle (2x T4): InfiniteTalk via ComfyUI + WanVideoWrapper, GGUF.
+Usage in a Kaggle cell:
+  !curl -sL https://raw.githubusercontent.com/belovedofallahkids/boa-render/main/kaggle/run_infinitetalk.py -o /kaggle/working/run_it.py && python /kaggle/working/run_it.py
+Writes results to /kaggle/working/out/ and prints PROGRESS lines."""
+import os, sys, subprocess, time, json, shutil, urllib.request
+
+RAW = "https://raw.githubusercontent.com/belovedofallahkids/boa-render/main/"
+ROOT = "/tmp/ComfyUI"
+OUT = "/kaggle/working/out"
+os.makedirs(OUT, exist_ok=True)
+LOG = open(f"{OUT}/log.txt", "a")
+
+def log(*a):
+    s = time.strftime("%H:%M:%S ") + " ".join(str(x) for x in a)
+    print("PROGRESS", s, flush=True); LOG.write(s + "\n"); LOG.flush()
+
+def sh(cmd, check=True):
+    log("$", cmd[:160])
+    r = subprocess.run(cmd, shell=True, capture_output=True, text=True)
+    if r.returncode != 0:
+        log("ERR", r.stdout[-1500:], r.stderr[-2500:])
+        if check: raise SystemExit(1)
+    return r.stdout
+
+# ---------- 1. ComfyUI + nodes ----------
+if not os.path.exists(ROOT):
+    sh(f"git clone -q --depth 1 https://github.com/comfyanonymous/ComfyUI {ROOT}")
+    for repo in ["kijai/ComfyUI-WanVideoWrapper", "kijai/ComfyUI-KJNodes",
+                 "Kosinkadink/ComfyUI-VideoHelperSuite", "city96/ComfyUI-GGUF"]:
+        sh(f"git clone -q --depth 1 https://github.com/{repo} {ROOT}/custom_nodes/{repo.split('/')[1]}")
+    sh(f"pip install -q -r {ROOT}/requirements.txt")
+    for d in ["ComfyUI-WanVideoWrapper", "ComfyUI-KJNodes", "ComfyUI-VideoHelperSuite", "ComfyUI-GGUF"]:
+        p = f"{ROOT}/custom_nodes/{d}/requirements.txt"
+        if os.path.exists(p):
+            sh(f"pip install -q -r {p}", check=False)
+    sh("pip install -q gguf accelerate", check=False)
+log("comfy ready")
+
+# ---------- 2. models ----------
+from huggingface_hub import hf_hub_download
+M = f"{ROOT}/models"
+FILES = [
+    ("city96/Wan2.1-I2V-14B-480P-gguf", "wan2.1-i2v-14b-480p-Q4_K_M.gguf", "diffusion_models/WanVideo"),
+    ("Kijai/WanVideo_comfy_GGUF", "InfiniteTalk/Wan2_1-InfiniteTalk_Single_Q8.gguf", "diffusion_models/WanVideo"),
+    ("Kijai/WanVideo_comfy", "Wan2_1_VAE_bf16.safetensors", "vae/wanvideo"),
+    ("Kijai/WanVideo_comfy", "umt5-xxl-enc-bf16.safetensors", "text_encoders"),
+    ("Kijai/WanVideo_comfy", "Lightx2v/lightx2v_I2V_14B_480p_cfg_step_distill_rank64_bf16.safetensors", "loras/WanVideo"),
+    ("Comfy-Org/Wan_2.1_ComfyUI_repackaged", "split_files/clip_vision/clip_vision_h.safetensors", "clip_vision"),
+]
+for repo, fn, sub in FILES:
+    dst = f"{M}/{sub}"
+    os.makedirs(dst, exist_ok=True)
+    target = f"{dst}/{os.path.basename(fn) if sub != 'diffusion_models/WanVideo' or not fn.startswith('InfiniteTalk') else fn}"
+    if os.path.exists(target):
+        continue
+    t0 = time.time()
+    p = hf_hub_download(repo, fn, local_dir=f"/tmp/hf/{repo.replace('/', '_')}")
+    os.makedirs(os.path.dirname(target), exist_ok=True)
+    shutil.move(p, target)
+    log("downloaded", fn, f"{os.path.getsize(target)/1e9:.1f}GB", f"{time.time()-t0:.0f}s")
+sh("df -h /tmp | tail -1; free -g | head -2; nvidia-smi --query-gpu=name,memory.total --format=csv")
+
+# ---------- 3. inputs ----------
+INP = f"{ROOT}/input"
+os.makedirs(INP, exist_ok=True)
+JOBS = [
+    dict(name="it_noah_s1e", image="render/folge15_harun/opening_v2/stills/k_s1e_noah.jpg",
+         audio="render/folge15_harun/opening_v2/audio/s1e.mp3",
+         prompt="3D Pixar style animated cartoon. A cute boy with big curly black hair in green star pajamas lies on his tummy on the bed, chin on his hands, tilts his head and asks a curious question, natural mouth movement, blinking, cozy bedroom at night."),
+    dict(name="it_oma_gutgemacht", image="render/folge15_harun/opening_v2/refs/F03_oma_frame_3s.jpg",
+         audio="render/folge15_harun/opening_v2/audio/s1a_gutgemacht_oma.mp3",
+         prompt="3D Pixar style animated cartoon. A kind grandmother with round glasses and a pink headscarf smiles warmly and praises the children while speaking softly, natural mouth movement, cozy bedroom at night."),
+]
+for j in JOBS:
+    for k in ("image", "audio"):
+        fn = os.path.basename(j[k])
+        if not os.path.exists(f"{INP}/{fn}"):
+            urllib.request.urlretrieve(RAW + j[k], f"{INP}/{fn}")
+        j[k + "_fn"] = fn
+urllib.request.urlretrieve(RAW + "kaggle/wf_infinitetalk_ui.json", "/tmp/wf_ui.json")
+urllib.request.urlretrieve(RAW + "kaggle/ui2api.py", "/tmp/ui2api.py")
+
+# ---------- 4. start server ----------
+srv = subprocess.Popen(f"cd {ROOT} && python main.py --listen 127.0.0.1 --port 8188 --disable-auto-launch > {OUT}/comfy_server.log 2>&1", shell=True)
+for _ in range(180):
+    try:
+        urllib.request.urlopen("http://127.0.0.1:8188/object_info", timeout=5); break
+    except Exception:
+        time.sleep(5)
+else:
+    log("server did not start"); sh(f"tail -50 {OUT}/comfy_server.log", check=False); raise SystemExit(1)
+log("server up")
+
+sys.path.insert(0, "/tmp")
+from ui2api import convert
+ui = json.load(open("/tmp/wf_ui.json"))
+info = json.load(urllib.request.urlopen("http://127.0.0.1:8188/object_info"))
+api = convert(ui, info, [131])
+
+def setin(nid, **kw):
+    api[str(nid)]["inputs"].update(kw)
+
+# rewire audio: skip vocal separator
+api["194"]["inputs"]["audio_1"] = ["125", 0]
+setin(122, model="WanVideo/wan2.1-i2v-14b-480p-Q4_K_M.gguf", base_precision="fp16", quantization="disabled",
+      load_device="offload_device", attention_mode="sdpa")
+setin(120, model="WanVideo/InfiniteTalk/Wan2_1-InfiniteTalk_Single_Q8.gguf")
+setin(129, model_name="wanvideo/Wan2_1_VAE_bf16.safetensors", precision="fp32")
+setin(138, lora="WanVideo/lightx2v_I2V_14B_480p_cfg_step_distill_rank64_bf16.safetensors")
+setin(134, blocks_to_swap=40)
+setin(241, model_name="umt5-xxl-enc-bf16.safetensors", precision="bf16", device="cpu")
+setin(281, width=832, height=480)
+for k in list(api):
+    if api[k]["class_type"] == "INTConstant" and api[k]["inputs"].get("value") == 640:
+        pass
+api_tpl = json.dumps(api)
+
+def run(job):
+    a = json.loads(api_tpl)
+    a["284"]["inputs"]["image"] = job["image_fn"]
+    a["125"]["inputs"]["audio"] = job["audio_fn"]
+    a["241"]["inputs"]["positive_prompt"] = job["prompt"]
+    a["131"]["inputs"]["filename_prefix"] = job["name"]
+    # width/height constants feeding the resize node
+    for k, v in a.items():
+        if v["class_type"] == "ImageResizeKJv2":
+            v["inputs"]["width"], v["inputs"]["height"] = 832, 480
+    json.dump(a, open(f"{OUT}/{job['name']}_api.json", "w"), indent=1)
+    req = urllib.request.Request("http://127.0.0.1:8188/prompt", data=json.dumps({"prompt": a}).encode(),
+                                 headers={"Content-Type": "application/json"})
+    try:
+        pid = json.load(urllib.request.urlopen(req))["prompt_id"]
+    except urllib.error.HTTPError as e:
+        log("queue error", e.read().decode()[:3000]); return
+    t0 = time.time(); log("queued", job["name"], pid)
+    while True:
+        time.sleep(20)
+        h = json.load(urllib.request.urlopen(f"http://127.0.0.1:8188/history/{pid}"))
+        if pid in h:
+            st = h[pid].get("status", {})
+            if st.get("status_str") == "error":
+                log("FAILED", job["name"], json.dumps(st.get("messages", []))[-3000:]); return
+            log("done", job["name"], f"{time.time()-t0:.0f}s")
+            break
+        if time.time() - t0 > 3 * 3600:
+            log("timeout", job["name"]); return
+        if int(time.time() - t0) % 300 < 20:
+            sh(f"tail -3 {OUT}/comfy_server.log; nvidia-smi --query-gpu=memory.used --format=csv,noheader", check=False)
+    for f in sorted(os.listdir(f"{ROOT}/output")):
+        if f.startswith(job["name"]) and f.endswith(".mp4"):
+            shutil.copy(f"{ROOT}/output/{f}", f"{OUT}/{f}")
+            sh(f"ffmpeg -v quiet -y -i {OUT}/{f} -vf fps=3,scale=320:-1,tile=8x2 -frames:v 1 {OUT}/{f}.jpg", check=False)
+            log("saved", f, f"{os.path.getsize(f'{OUT}/{f}')/1e6:.1f}MB")
+
+for j in JOBS:
+    run(j)
+log("ALL DONE")
+srv.terminate()
