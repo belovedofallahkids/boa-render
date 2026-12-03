@@ -106,9 +106,9 @@ INP = f"{ROOT}/input"
 os.makedirs(INP, exist_ok=True)
 SEED = 7
 JOBS = [
-    dict(name="it_ar_noah_s1e_v5c", seed=7, acfg=1.0, ascale=1.0, image="render/free_lipsync_test/ar/noah_puzzled_closed.jpg",
+    dict(name="it_ar_noah_s1e_v5c", seed=7, acfg=2.0, ascale=1.0, image="render/free_lipsync_test/ar/noah_puzzled_closed.jpg",
          audio="render/free_lipsync_test/ar/noah_ar_s1e.wav", prompt="3D Pixar style animated cartoon. A cute 7-year-old boy with big curly black hair in green star pajamas sits calmly on his bed and speaks softly, relaxed face, soft lips, small natural mouth movements, lips gently closed in pauses, eyes open, cozy bedroom at night."),
-    dict(name="it_ar_noah_s1e_v5c08", seed=7, acfg=1.0, ascale=0.8, image="render/free_lipsync_test/ar/noah_puzzled_closed.jpg",
+    dict(name="it_ar_noah_s1e_v5c08", seed=7, acfg=2.0, ascale=0.8, image="render/free_lipsync_test/ar/noah_puzzled_closed.jpg",
          audio="render/free_lipsync_test/ar/noah_ar_s1e.wav", prompt="3D Pixar style animated cartoon. A cute 7-year-old boy with big curly black hair in green star pajamas sits calmly on his bed and speaks softly, relaxed face, soft lips, small natural mouth movements, lips gently closed in pauses, eyes open, cozy bedroom at night."),
 ]
 for j in JOBS:
