@@ -35,10 +35,45 @@ if not os.path.exists(ROOT):
         if os.path.exists(p):
             sh(f"pip install -q -r {p}", check=False)
     sh("pip install -q gguf accelerate", check=False)
-# transformers 5.x ignores output_hidden_states in Wav2Vec2Encoder -> hidden_states None (InfiniteTalk audio embeds)
-import importlib.metadata as md
-if int(md.version("transformers").split(".")[0]) >= 5:
-    sh('pip install -q "transformers>=4.51,<5"')
+# transformers 5.x: Wav2Vec2Encoder ignores output_hidden_states -> hidden_states None.
+# Keep the preinstalled (new) transformers/huggingface_hub (diffusers needs them) and patch the
+# wrapper's wav2vec forward to collect the hidden states layer by layer (same math as transformers 4.x).
+if not os.path.exists("/tmp/.boa_env_ok"):
+    sh('pip install -q -U "transformers>=5" "huggingface_hub>=1"', check=False)
+    open("/tmp/.boa_env_ok", "w").write("1")
+wp = f"{ROOT}/custom_nodes/ComfyUI-WanVideoWrapper/multitalk/wav2vec2.py"
+src = open(wp).read()
+if "BOA_PATCH" not in src:
+    a = src.index("        encoder_outputs = self.encoder(")
+    b = src.index("        hidden_states = encoder_outputs[0]", a)
+    patch = """        # BOA_PATCH: manual encoder pass that always returns all hidden states
+        enc = self.encoder
+        _hs = hidden_states
+        if getattr(self.config, "do_stable_layer_norm", False):
+            _hs = _hs + enc.pos_conv_embed(_hs)
+            _all = []
+            for layer in enc.layers:
+                _all.append(_hs)
+                _o = layer(_hs, attention_mask=None)
+                _hs = _o[0] if isinstance(_o, (tuple, list)) else _o
+            _hs = enc.layer_norm(_hs)
+            _all.append(_hs)
+        else:
+            _hs = _hs + enc.pos_conv_embed(_hs)
+            _hs = enc.layer_norm(_hs)
+            _all = []
+            for layer in enc.layers:
+                _all.append(_hs)
+                _o = layer(_hs, attention_mask=None)
+                _hs = _o[0] if isinstance(_o, (tuple, list)) else _o
+            _all.append(_hs)
+        encoder_outputs = BaseModelOutput(last_hidden_state=_hs, hidden_states=tuple(_all), attentions=None)
+"""
+    src = src[:a] + patch + src[b:]
+    if "BaseModelOutput" not in src.split("class Wav2Vec2Model")[0]:
+        src = "from transformers.modeling_outputs import BaseModelOutput\n" + src
+    open(wp, "w").write(src)
+    log("patched wav2vec2.py")
 log("transformers", subprocess.run("python -c 'import transformers;print(transformers.__version__)'", shell=True, capture_output=True, text=True).stdout.strip())
 log("comfy ready")
 
