@@ -41,7 +41,7 @@ Story-Clips: LTX 2 Fast 8 s (≈1,939 Credits) · vorhandene geprüfte Clips je 
 | 34 | s5b | 12.4 | Oma | Oma Aurora (Lehre) – ganzer Satz | Aurora 12 s |
 | 35 | s5cA+Vers 37:120 | 17.3 | Oma/Husary | (a) zwei Sterne leuchten nebeneinander (b) Abendrot | LTX ×2 |
 | 36 | s5cB | 5.2 | Oma | Oma Aurora «Friede sei auf Musa und Harun» | Aurora |
-| 37 | s5d Hadith | 23.2 | Oma | (a) Wüstenweg nach Norden (Tabuk) bei Morgen (b) Stadt Medina-Silhouette ohne Menschen (H2: keine Darstellung) (c) ✅ s6b_buch_stern | LTX ×2 + ✅ |
+| 37 | s5d Hadith | 23.2 | Oma | **Neu 03.12 (Besitzer: «beste kostenlose Methode»):** (1) 0–6.6 s «…nach Tabuk aufbrach» = Oasenstadt bei Morgengrauen von fern: niedrige Lehmhäuser mit Flachdach + Dattelpalmen, KEINE Kuppeln/Minarette (gab es damals nicht), keine Menschen, kein Weg, keine Spuren · (2) 6.6–14.0 s «ließ er Ali … zurück» = Palmenhain derselben Stadt am Morgen, Wedel im Wind, ein Tonkrug am Stamm (= daheim bleiben und sorgen) · (3) 14.0–18.5 s Zitat = ✅ noah_zuhoeren_4s5 (Reaktion) · (4) 18.5–23.2 s «…keinen Propheten gibt» = ✅ s6b_buch_stern NUR der Teil, in dem das Buch zugeht, VOR dem Stern (kein Licht als Symbol für den Propheten ﷺ). Alter Weg (a) Wüstenweg = endgültig gestrichen (3× fehlgeschlagen). | Vidu Off-Peak T2V ×2 (0 Credits) + ✅ ×2 |
 | 38 | s5e | 2.7 | Ilyas | versteht | ✅ OmniHuman |
 | 39 | s5f | 7.6 | Oma | Oma Aurora «Ganz genau…» | Aurora |
 | 40 | s5g | 7.3 | Ilyas | Schlafdua | ✅ OmniHuman |
