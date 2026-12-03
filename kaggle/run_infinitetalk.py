@@ -35,6 +35,11 @@ if not os.path.exists(ROOT):
         if os.path.exists(p):
             sh(f"pip install -q -r {p}", check=False)
     sh("pip install -q gguf accelerate", check=False)
+# transformers 5.x ignores output_hidden_states in Wav2Vec2Encoder -> hidden_states None (InfiniteTalk audio embeds)
+import importlib.metadata as md
+if int(md.version("transformers").split(".")[0]) >= 5:
+    sh('pip install -q "transformers>=4.51,<5"')
+log("transformers", subprocess.run("python -c 'import transformers;print(transformers.__version__)'", shell=True, capture_output=True, text=True).stdout.strip())
 log("comfy ready")
 
 # ---------- 2. models ----------
@@ -82,6 +87,7 @@ urllib.request.urlretrieve(RAW + "kaggle/wf_infinitetalk_ui.json", "/tmp/wf_ui.j
 urllib.request.urlretrieve(RAW + "kaggle/ui2api.py", "/tmp/ui2api.py")
 
 # ---------- 4. start server ----------
+subprocess.run("pkill -f 'main.py --listen 127.0.0.1 --port 8188'; sleep 3", shell=True)
 srv = subprocess.Popen(f"cd {ROOT} && python main.py --listen 127.0.0.1 --port 8188 --disable-auto-launch > {OUT}/comfy_server.log 2>&1", shell=True)
 for _ in range(180):
     try:
@@ -125,6 +131,13 @@ def run(job):
     a["125"]["inputs"]["audio"] = job["audio_fn"]
     a["241"]["inputs"]["positive_prompt"] = job["prompt"]
     a["131"]["inputs"]["filename_prefix"] = job["name"]
+    dur = float(subprocess.run(f"ffprobe -v quiet -show_entries format=duration -of csv=p=0 {INP}/{job['audio_fn']}", shell=True, capture_output=True, text=True).stdout.strip())
+    import math
+    nf = 4 * math.ceil(dur * 25 / 4) + 1
+    for k, v in a.items():
+        if v["class_type"] == "INTConstant" and k == "270":
+            v["inputs"]["value"] = nf
+    log(job["name"], "audio", round(dur, 2), "s -> frames", nf)
     # width/height constants feeding the resize node
     for k, v in a.items():
         if v["class_type"] == "ImageResizeKJv2":
