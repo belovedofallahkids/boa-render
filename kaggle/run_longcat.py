@@ -1,0 +1,206 @@
+#!/usr/bin/env python3
+"""BoA free lipsync test on Kaggle (2x T4): LongCat-Video-Avatar 1.6 (fp8 scaled) via ComfyUI + WanVideoWrapper.
+Usage in a Kaggle cell:
+  !curl -sL https://raw.githubusercontent.com/belovedofallahkids/boa-render/main/kaggle/run_infinitetalk.py -o /kaggle/working/run_it.py && python /kaggle/working/run_it.py
+Writes results to /kaggle/working/out/ and prints PROGRESS lines."""
+import os, sys, subprocess, time, json, shutil, urllib.request
+
+RAW = "https://raw.githubusercontent.com/belovedofallahkids/boa-render/main/"
+ROOT = "/tmp/ComfyUI"
+OUT = "/kaggle/working/out"
+os.makedirs(OUT, exist_ok=True)
+LOG = open(f"{OUT}/log.txt", "a")
+
+def log(*a):
+    s = time.strftime("%H:%M:%S ") + " ".join(str(x) for x in a)
+    print("PROGRESS", s, flush=True); LOG.write(s + "\n"); LOG.flush()
+
+def sh(cmd, check=True):
+    log("$", cmd[:160])
+    r = subprocess.run(cmd, shell=True, capture_output=True, text=True)
+    if r.returncode != 0:
+        log("ERR", r.stdout[-1500:], r.stderr[-2500:])
+        if check: raise SystemExit(1)
+    return r.stdout
+
+# ---------- 1. ComfyUI + nodes ----------
+if not os.path.exists(ROOT):
+    sh(f"git clone -q --depth 1 https://github.com/comfyanonymous/ComfyUI {ROOT}")
+    for repo in ["kijai/ComfyUI-WanVideoWrapper", "kijai/ComfyUI-KJNodes",
+                 "Kosinkadink/ComfyUI-VideoHelperSuite", "city96/ComfyUI-GGUF"]:
+        sh(f"git clone -q --depth 1 https://github.com/{repo} {ROOT}/custom_nodes/{repo.split('/')[1]}")
+    sh(f"pip install -q -r {ROOT}/requirements.txt")
+    for d in ["ComfyUI-WanVideoWrapper", "ComfyUI-KJNodes", "ComfyUI-VideoHelperSuite", "ComfyUI-GGUF"]:
+        p = f"{ROOT}/custom_nodes/{d}/requirements.txt"
+        if os.path.exists(p):
+            sh(f"pip install -q -r {p}", check=False)
+    sh("pip install -q gguf accelerate", check=False)
+# transformers 5.x: Wav2Vec2Encoder ignores output_hidden_states -> hidden_states None.
+# Keep the preinstalled (new) transformers/huggingface_hub (diffusers needs them) and patch the
+# wrapper's wav2vec forward to collect the hidden states layer by layer (same math as transformers 4.x).
+if not os.path.exists("/tmp/.boa_env_ok"):
+    sh('pip install -q -U "transformers>=5" "huggingface_hub>=1"', check=False)
+    open("/tmp/.boa_env_ok", "w").write("1")
+wp = f"{ROOT}/custom_nodes/ComfyUI-WanVideoWrapper/multitalk/wav2vec2.py"
+src = open(wp).read()
+if "BOA_PATCH" not in src:
+    a = src.index("        encoder_outputs = self.encoder(")
+    b = src.index("        hidden_states = encoder_outputs[0]", a)
+    patch = """        # BOA_PATCH: manual encoder pass that always returns all hidden states
+        enc = self.encoder
+        _hs = hidden_states
+        if getattr(self.config, "do_stable_layer_norm", False):
+            _hs = _hs + enc.pos_conv_embed(_hs)
+            _all = []
+            for layer in enc.layers:
+                _all.append(_hs)
+                _o = layer(_hs, attention_mask=None)
+                _hs = _o[0] if isinstance(_o, (tuple, list)) else _o
+            _hs = enc.layer_norm(_hs)
+            _all.append(_hs)
+        else:
+            _hs = _hs + enc.pos_conv_embed(_hs)
+            _hs = enc.layer_norm(_hs)
+            _all = []
+            for layer in enc.layers:
+                _all.append(_hs)
+                _o = layer(_hs, attention_mask=None)
+                _hs = _o[0] if isinstance(_o, (tuple, list)) else _o
+            _all.append(_hs)
+        encoder_outputs = BaseModelOutput(last_hidden_state=_hs, hidden_states=tuple(_all), attentions=None)
+"""
+    src = src[:a] + patch + src[b:]
+    if "BaseModelOutput" not in src.split("class Wav2Vec2Model")[0]:
+        src = "from transformers.modeling_outputs import BaseModelOutput\n" + src
+    open(wp, "w").write(src)
+    log("patched wav2vec2.py")
+log("transformers", subprocess.run("python -c 'import transformers;print(transformers.__version__)'", shell=True, capture_output=True, text=True).stdout.strip())
+log("comfy ready")
+
+# ---------- 2. models ----------
+from huggingface_hub import hf_hub_download
+M = f"{ROOT}/models"
+FILES = [
+    ("Kijai/LongCat-Video_comfy", "Avatar/LongCat-Avatar-single_fp8_e4m3fn_scaled_mixed_KJ.safetensors", "diffusion_models/WanVideo/LongCat"),
+    ("Kijai/LongCat-Video_comfy", "LongCat_distill_lora_alpha64_bf16.safetensors", "loras/WanVideo"),
+    ("Kijai/WanVideo_comfy", "Wan2_1_VAE_bf16.safetensors", "vae/wanvideo"),
+    ("Kijai/WanVideo_comfy", "umt5-xxl-enc-bf16.safetensors", "text_encoders"),
+]
+for repo, fn, sub in FILES:
+    dst = f"{M}/{sub}"
+    os.makedirs(dst, exist_ok=True)
+    target = f"{dst}/{os.path.basename(fn)}"
+    if os.path.exists(target):
+        continue
+    t0 = time.time()
+    p = hf_hub_download(repo, fn, local_dir=f"/tmp/hf/{repo.replace('/', '_')}")
+    os.makedirs(os.path.dirname(target), exist_ok=True)
+    shutil.move(p, target)
+    log("downloaded", fn, f"{os.path.getsize(target)/1e9:.1f}GB", f"{time.time()-t0:.0f}s")
+sh("df -h /tmp | tail -1; free -g | head -2; nvidia-smi --query-gpu=name,memory.total --format=csv")
+
+# ---------- 3. inputs ----------
+INP = f"{ROOT}/input"
+os.makedirs(INP, exist_ok=True)
+SEED = 42  # fixed, written in the log
+JOBS = [
+    dict(name="lc_ar_noah_s1e", image="render/folge15_harun/opening_v2/stills/k_s1e_noah.jpg",
+         audio="render/free_lipsync_test/ar/noah_ar_s1e.wav",
+         prompt="3D Pixar style animated cartoon. A cute boy with big curly black hair in green star pajamas lies on his tummy on the bed, chin on his hands, asks a curious question, natural lip movement matching the speech, blinking, cozy bedroom at night."),
+    dict(name="lc_ar_oma_s1a", image="render/free_lipsync_test/ar/oma_nohands.jpg",
+         audio="render/free_lipsync_test/ar/oma_ar_s1a.wav",
+         prompt="3D Pixar style animated cartoon. A kind grandmother with round glasses and a pink headscarf looks up warmly and praises the children while speaking softly, natural lip movement matching the speech, cozy bedroom at night."),
+]
+for j in JOBS:
+    for k in ("image", "audio"):
+        fn = os.path.basename(j[k])
+        if not os.path.exists(f"{INP}/{fn}"):
+            urllib.request.urlretrieve(RAW + j[k], f"{INP}/{fn}")
+        j[k + "_fn"] = fn
+urllib.request.urlretrieve(RAW + "kaggle/wf_longcat_ui.json", "/tmp/wf_ui.json")
+urllib.request.urlretrieve(RAW + "kaggle/ui2api.py", "/tmp/ui2api.py")
+
+# ---------- 4. start server ----------
+subprocess.run("pkill -f 'main.py --listen 127.0.0.1 --port 8188'; sleep 3", shell=True)
+srv = subprocess.Popen(f"cd {ROOT} && setsid nohup python main.py --listen 127.0.0.1 --port 8188 --disable-auto-launch > {OUT}/comfy_server.log 2>&1", shell=True)
+for _ in range(180):
+    try:
+        urllib.request.urlopen("http://127.0.0.1:8188/object_info", timeout=5); break
+    except Exception:
+        time.sleep(5)
+else:
+    log("server did not start"); sh(f"tail -50 {OUT}/comfy_server.log", check=False); raise SystemExit(1)
+log("server up")
+
+sys.path.insert(0, "/tmp")
+from ui2api import convert
+ui = json.load(open("/tmp/wf_ui.json"))
+info = json.load(urllib.request.urlopen("http://127.0.0.1:8188/object_info"))
+api = convert(ui, info, [320])
+
+def setin(nid, **kw):
+    api[str(nid)]["inputs"].update(kw)
+
+# skip vocal separator: clean TTS voice
+api["194"]["inputs"]["audio_1"] = ["317", 0]
+for k in ("301", "302", "300"):
+    api.pop(k, None)
+setin(122, model="WanVideo/LongCat/LongCat-Avatar-single_fp8_e4m3fn_scaled_mixed_KJ.safetensors", base_precision="fp16",
+      quantization="fp8_e4m3fn_scaled", load_device="offload_device", attention_mode="sdpa")
+setin(129, model_name="wanvideo/Wan2_1_VAE_bf16.safetensors", precision="fp32")
+setin(138, lora="WanVideo/LongCat_distill_lora_alpha64_bf16.safetensors")
+setin(134, blocks_to_swap=40)
+setin(241, model_name="umt5-xxl-enc-bf16.safetensors", precision="bf16", device="gpu")
+setin(281, width=832, height=480)
+setin(194, audio_cfg_scale=4.0)          # owner protocol: Audio CFG = 4
+setin(324, seed=SEED)
+setin(320, trim_to_audio=True)
+log("api nodes:", sorted((k, v["class_type"]) for k, v in api.items()))
+api_tpl = json.dumps(api)
+
+def run(job):
+    a = json.loads(api_tpl)
+    a["284"]["inputs"]["image"] = job["image_fn"]
+    a["125"]["inputs"]["audio"] = job["audio_fn"]
+    a["241"]["inputs"]["positive_prompt"] = job["prompt"]
+    a["320"]["inputs"]["filename_prefix"] = job["name"]
+    dur = float(subprocess.run(f"ffprobe -v quiet -show_entries format=duration -of csv=p=0 {INP}/{job['audio_fn']}", shell=True, capture_output=True, text=True).stdout.strip())
+    import math
+    nf = 93  # LongCat avatar window (16 fps); audio padded, output trimmed to audio
+    log(job["name"], "audio", round(dur, 2), "s -> frames", nf, "seed", SEED, "audio_cfg 4.0, LongCat distill lora, 12 steps")
+    # width/height constants feeding the resize node
+    for k, v in a.items():
+        if v["class_type"] == "ImageResizeKJv2":
+            v["inputs"]["width"], v["inputs"]["height"] = 832, 480
+    json.dump(a, open(f"{OUT}/{job['name']}_api.json", "w"), indent=1)
+    req = urllib.request.Request("http://127.0.0.1:8188/prompt", data=json.dumps({"prompt": a}).encode(),
+                                 headers={"Content-Type": "application/json"})
+    try:
+        pid = json.load(urllib.request.urlopen(req))["prompt_id"]
+    except urllib.error.HTTPError as e:
+        log("queue error", e.read().decode()[:3000]); return
+    t0 = time.time(); log("queued", job["name"], pid)
+    while True:
+        time.sleep(20)
+        h = json.load(urllib.request.urlopen(f"http://127.0.0.1:8188/history/{pid}"))
+        if pid in h:
+            st = h[pid].get("status", {})
+            if st.get("status_str") == "error":
+                log("FAILED", job["name"], json.dumps(st.get("messages", []))[-3000:]); return
+            log("done", job["name"], f"{time.time()-t0:.0f}s")
+            break
+        if time.time() - t0 > 3 * 3600:
+            log("timeout", job["name"]); return
+        if int(time.time() - t0) % 300 < 20:
+            log(subprocess.run(f"tail -c 400 {OUT}/comfy_server.log | tr '\\r' '\\n' | tail -2; free -g | sed -n 2p; nvidia-smi --query-gpu=memory.used --format=csv,noheader", shell=True, capture_output=True, text=True).stdout)
+    for d in (f"{ROOT}/output", f"{ROOT}/temp"):  # VHS saves to temp when save_output is off
+      for f in sorted(os.listdir(d)) if os.path.isdir(d) else []:
+        if f.startswith(job["name"]) and f.endswith(".mp4"):
+            shutil.copy(f"{d}/{f}", f"{OUT}/{f}")
+            sh(f"ffmpeg -v quiet -y -i {OUT}/{f} -vf fps=3,scale=320:-1,tile=8x2 -frames:v 1 {OUT}/{f}.jpg", check=False)
+            log("saved", f, f"{os.path.getsize(f'{OUT}/{f}')/1e6:.1f}MB")
+
+for j in JOBS:
+    run(j)
+log("ALL DONE")
+srv.terminate()
