@@ -112,6 +112,10 @@ JOBS = [
     dict(name="it_ar_oma_s1a_v7s7", seed=7, acfg=2.0, ascale=1.0, image="render/free_lipsync_test/ar/oma_nohands.jpg",
          audio="render/free_lipsync_test/ar/oma_ar_s1a_pad04.wav", prompt="3D Pixar style animated cartoon. A kind grandmother with round glasses and a dusty-pink hijab sits calmly and speaks softly and warmly to her grandchildren, relaxed face, soft lips, small natural mouth movements, lips gently closed in pauses, eyes open with only quick natural blinks, hands resting still, cozy bedroom at night."),
 ]
+# Optional queue override written on Kaggle by the production guardian (no commit needed):
+if os.path.exists("/kaggle/working/jobs.json"):
+    JOBS = json.load(open("/kaggle/working/jobs.json"))
+    log("JOBS from /kaggle/working/jobs.json:", [j["name"] for j in JOBS])
 for j in JOBS:
     for k in ("image", "audio"):
         fn = os.path.basename(j[k])
