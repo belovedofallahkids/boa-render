@@ -107,8 +107,10 @@ os.makedirs(INP, exist_ok=True)
 SEED = 7
 NEG_EYES = ", closed eyes, squinting, eyes shut, sleepy eyes, half-closed eyelids"
 JOBS = [
-    dict(name="it_ar_noah_s1e_v8s7", seed=7, acfg=2.0, ascale=1.0, image="render/free_lipsync_test/ar/noah_puzzled_closed.jpg",
-         audio="render/free_lipsync_test/ar/noah_ar_s1e_pad04.wav", prompt="3D Pixar style animated cartoon. A cute 7-year-old boy with big curly black hair in green star pajamas sits calmly on his bed and speaks softly, relaxed face, soft lips, small natural mouth movements, lips gently closed in pauses, big bright eyes wide open and attentive the whole time, only quick natural blinks, cozy bedroom at night."),
+    dict(name="it_ar_oma_s1a_v7s21", seed=21, acfg=2.0, ascale=1.0, image="render/free_lipsync_test/ar/oma_nohands.jpg",
+         audio="render/free_lipsync_test/ar/oma_ar_s1a_pad04.wav", prompt="3D Pixar style animated cartoon. A kind grandmother with round glasses and a dusty-pink hijab sits calmly and speaks softly and warmly to her grandchildren, relaxed face, soft lips, small natural mouth movements, lips gently closed in pauses, eyes open with only quick natural blinks, hands resting still, cozy bedroom at night."),
+    dict(name="it_ar_oma_s1a_v7s7", seed=7, acfg=2.0, ascale=1.0, image="render/free_lipsync_test/ar/oma_nohands.jpg",
+         audio="render/free_lipsync_test/ar/oma_ar_s1a_pad04.wav", prompt="3D Pixar style animated cartoon. A kind grandmother with round glasses and a dusty-pink hijab sits calmly and speaks softly and warmly to her grandchildren, relaxed face, soft lips, small natural mouth movements, lips gently closed in pauses, eyes open with only quick natural blinks, hands resting still, cozy bedroom at night."),
 ]
 for j in JOBS:
     for k in ("image", "audio"):
