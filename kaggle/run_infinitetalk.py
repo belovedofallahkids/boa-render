@@ -105,10 +105,11 @@ sh("df -h /tmp | tail -1; free -g | head -2; nvidia-smi --query-gpu=name,memory.
 INP = f"{ROOT}/input"
 os.makedirs(INP, exist_ok=True)
 SEED = 7
+NEG_EYES = ", closed eyes, squinting, eyes shut, sleepy eyes, half-closed eyelids"
 JOBS = [
-    dict(name="it_ar_noah_s1e_v6s21", seed=21, acfg=2.0, ascale=1.0, image="render/free_lipsync_test/ar/noah_puzzled_closed.jpg",
-         audio="render/free_lipsync_test/ar/noah_ar_s1e.wav", prompt="3D Pixar style animated cartoon. A cute 7-year-old boy with big curly black hair in green star pajamas sits calmly on his bed and speaks softly, relaxed face, soft lips, small natural mouth movements, lips gently closed in pauses, eyes open, cozy bedroom at night."),
-    dict(name="it_ar_noah_s1e_v6pad", seed=7, acfg=2.0, ascale=1.0, image="render/free_lipsync_test/ar/noah_puzzled_closed.jpg",
+    dict(name="it_ar_noah_s1e_v7s21", seed=21, acfg=2.0, ascale=1.0, neg_extra=NEG_EYES, image="render/free_lipsync_test/ar/noah_puzzled_closed.jpg",
+         audio="render/free_lipsync_test/ar/noah_ar_s1e_pad04.wav", prompt="3D Pixar style animated cartoon. A cute 7-year-old boy with big curly black hair in green star pajamas sits calmly on his bed and speaks softly, relaxed face, soft lips, small natural mouth movements, lips gently closed in pauses, eyes open, cozy bedroom at night."),
+    dict(name="it_ar_noah_s1e_v7s7", seed=7, acfg=2.0, ascale=1.0, neg_extra=NEG_EYES, image="render/free_lipsync_test/ar/noah_puzzled_closed.jpg",
          audio="render/free_lipsync_test/ar/noah_ar_s1e_pad04.wav", prompt="3D Pixar style animated cartoon. A cute 7-year-old boy with big curly black hair in green star pajamas sits calmly on his bed and speaks softly, relaxed face, soft lips, small natural mouth movements, lips gently closed in pauses, eyes open, cozy bedroom at night."),
 ]
 for j in JOBS:
@@ -164,7 +165,7 @@ def run(job):
     a["284"]["inputs"]["image"] = job["image_fn"]
     a["125"]["inputs"]["audio"] = job["audio_fn"]
     a["241"]["inputs"]["positive_prompt"] = job["prompt"]
-    a["241"]["inputs"]["negative_prompt"] = (a["241"]["inputs"].get("negative_prompt") or "") + ", wide grin, big toothy smile, exaggerated mouth, deformed mouth, extra teeth"
+    a["241"]["inputs"]["negative_prompt"] = (a["241"]["inputs"].get("negative_prompt") or "") + ", wide grin, big toothy smile, exaggerated mouth, deformed mouth, extra teeth" + job.get("neg_extra", "")
     a["131"]["inputs"]["filename_prefix"] = job["name"]
     dur = float(subprocess.run(f"ffprobe -v quiet -show_entries format=duration -of csv=p=0 {INP}/{job['audio_fn']}", shell=True, capture_output=True, text=True).stdout.strip())
     import math
