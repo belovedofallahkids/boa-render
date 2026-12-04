@@ -185,6 +185,8 @@ def run(job):
             v["inputs"]["audio_scale"] = job.get("ascale", 1.0)
         if v["class_type"] == "WanVideoSampler":
             v["inputs"]["seed"] = job.get("seed", SEED)
+            if "steps" in job: v["inputs"]["steps"] = job["steps"]
+            if "shift" in job: v["inputs"]["shift"] = job["shift"]
     log(job["name"], "audio", round(dur, 2), "s -> frames", nf, "seed", job.get("seed", SEED), "audio_cfg", job.get("acfg", 4.0), "audio_scale", job.get("ascale", 1.0), "lora lightx2v (no FusionX)")
     # width/height constants feeding the resize node
     for k, v in a.items():
