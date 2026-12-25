@@ -1,0 +1,65 @@
+[
+ {
+  "name": "h15_ilyas_s4b_L_s42",
+  "seed": 42,
+  "acfg": 2.0,
+  "ascale": 1.0,
+  "image": "render/free_lipsync_test/ar/ilyas_blick_oma_closed.jpg",
+  "audio": "render/free_lipsync_test/ar/ilyas_ar_h15_s4b_lead04_pad04.wav",
+  "prompt": "3D Pixar style animated cartoon. A 10-year-old boy with straight messy dark brown hair in blue pajamas with stars and rockets sits calmly on his bed and speaks softly, relaxed face, soft lips, small natural mouth movements, lips gently closed in pauses, eyes open, cozy bedroom at night."
+ },
+ {
+  "name": "h15_ilyas_s4b_L_s42_a15",
+  "seed": 42,
+  "acfg": 2.0,
+  "ascale": 1.5,
+  "image": "render/free_lipsync_test/ar/ilyas_blick_oma_closed.jpg",
+  "audio": "render/free_lipsync_test/ar/ilyas_ar_h15_s4b_lead04_pad04.wav",
+  "prompt": "3D Pixar style animated cartoon. A 10-year-old boy with straight messy dark brown hair in blue pajamas with stars and rockets sits calmly on his bed and speaks softly, relaxed face, soft lips, small natural mouth movements, lips gently closed in pauses, eyes open, cozy bedroom at night."
+ },
+ {
+  "name": "h15_ilyas_s4b_L_s21",
+  "seed": 21,
+  "acfg": 2.0,
+  "ascale": 1.0,
+  "image": "render/free_lipsync_test/ar/ilyas_blick_oma_closed.jpg",
+  "audio": "render/free_lipsync_test/ar/ilyas_ar_h15_s4b_lead04_pad04.wav",
+  "prompt": "3D Pixar style animated cartoon. A 10-year-old boy with straight messy dark brown hair in blue pajamas with stars and rockets sits calmly on his bed and speaks softly, relaxed face, soft lips, small natural mouth movements, lips gently closed in pauses, eyes open, cozy bedroom at night."
+ },
+ {
+  "name": "h15_ilyas_s2b_L_s42",
+  "seed": 42,
+  "acfg": 2.0,
+  "ascale": 1.0,
+  "image": "render/free_lipsync_test/ar/ilyas_blick_oma_closed.jpg",
+  "audio": "render/free_lipsync_test/ar/ilyas_ar_h15_s2b_lead04_pad04.wav",
+  "prompt": "3D Pixar style animated cartoon. A 10-year-old boy with straight messy dark brown hair in blue pajamas with stars and rockets sits calmly on his bed and speaks softly, relaxed face, soft lips, small natural mouth movements, lips gently closed in pauses, eyes open, cozy bedroom at night."
+ },
+ {
+  "name": "h15_ilyas_s2d_L_s42",
+  "seed": 42,
+  "acfg": 2.0,
+  "ascale": 1.0,
+  "image": "render/free_lipsync_test/ar/ilyas_blick_oma_closed.jpg",
+  "audio": "render/free_lipsync_test/ar/ilyas_ar_h15_s2d_lead04_pad04.wav",
+  "prompt": "3D Pixar style animated cartoon. A 10-year-old boy with straight messy dark brown hair in blue pajamas with stars and rockets sits calmly on his bed and speaks softly, relaxed face, soft lips, small natural mouth movements, lips gently closed in pauses, eyes open, cozy bedroom at night."
+ },
+ {
+  "name": "h15_ilyas_s2b_L_s21",
+  "seed": 21,
+  "acfg": 2.0,
+  "ascale": 1.0,
+  "image": "render/free_lipsync_test/ar/ilyas_blick_oma_closed.jpg",
+  "audio": "render/free_lipsync_test/ar/ilyas_ar_h15_s2b_lead04_pad04.wav",
+  "prompt": "3D Pixar style animated cartoon. A 10-year-old boy with straight messy dark brown hair in blue pajamas with stars and rockets sits calmly on his bed and speaks softly, relaxed face, soft lips, small natural mouth movements, lips gently closed in pauses, eyes open, cozy bedroom at night."
+ },
+ {
+  "name": "h15_ilyas_s2d_L_s21",
+  "seed": 21,
+  "acfg": 2.0,
+  "ascale": 1.0,
+  "image": "render/free_lipsync_test/ar/ilyas_blick_oma_closed.jpg",
+  "audio": "render/free_lipsync_test/ar/ilyas_ar_h15_s2d_lead04_pad04.wav",
+  "prompt": "3D Pixar style animated cartoon. A 10-year-old boy with straight messy dark brown hair in blue pajamas with stars and rockets sits calmly on his bed and speaks softly, relaxed face, soft lips, small natural mouth movements, lips gently closed in pauses, eyes open, cozy bedroom at night."
+ }
+]
